@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T16:29:35.866451+00:00",
-  "total_records": 18844,
-  "vendor_evidence_checked_at": "2026-11-27T16:29:20.563265+00:00",
-  "records_with_vendor_products": 8340,
-  "records_with_products": 8733,
+  "generated_at": "2026-11-28T15:28:47.973494+00:00",
+  "total_records": 18876,
+  "vendor_evidence_checked_at": "2026-11-28T15:28:32.490754+00:00",
+  "records_with_vendor_products": 8360,
+  "records_with_products": 8753,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -169353,6 +169353,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/367203"
     },
     {
+      "issue_id": "CVE-2026-107314",
+      "title": "CVE-2026-107314",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-107314"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484810"
+    },
+    {
+      "issue_id": "CVE-2026-107315",
+      "title": "CVE-2026-107315",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-107315"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484802"
+    },
+    {
       "issue_id": "CVE-2026-10732",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-10732",
       "priority": "P1",
@@ -185758,6 +185788,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381881"
     },
     {
+      "issue_id": "CVE-2026-118581",
+      "title": "CVE-2026-118581",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-118581"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484805"
+    },
+    {
       "issue_id": "CVE-2026-118598",
       "title": "CVE-2026-118598",
       "priority": "P3",
@@ -187480,11 +187525,91 @@
       "cves": [
         "CVE-2026-119961"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft windows 10 1607",
+        "microsoft windows 10 1809",
+        "microsoft windows 10 21h2",
+        "microsoft windows 10 22h2",
+        "microsoft windows 11 23h2",
+        "microsoft windows 11 24h2",
+        "microsoft windows 11 25h2",
+        "microsoft windows 11 26h1",
+        "microsoft windows 11 26h2",
+        "microsoft windows server 2016",
+        "microsoft windows server 2019",
+        "microsoft windows server 2022",
+        "microsoft windows server 2025"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft windows 10 1607",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 10 1809",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 10 21h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 10 22h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 11 23h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 11 24h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 11 25h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 11 26h1",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows 11 26h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows server 2016",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows server 2019",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows server 2022",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        },
+        {
+          "product": "microsoft windows server 2025",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119961"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119961"
     },
@@ -188212,6 +188337,27 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/478307"
     },
     {
+      "issue_id": "CVE-2026-120705",
+      "title": "CVE-2026-120705",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-120705"
+      ],
+      "vendor": "OSGeo",
+      "kev_vendor": "OSGeo",
+      "kev_product": "GeoServer",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "GeoServer",
+          "vendor": "OSGeo",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
       "issue_id": "CVE-2026-120749",
       "title": "CVE-2026-120749",
       "priority": "P3",
@@ -188493,6 +188639,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381485"
     },
     {
+      "issue_id": "CVE-2026-121136",
+      "title": "CVE-2026-121136",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-121136"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121136"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484789"
+    },
+    {
       "issue_id": "CVE-2026-121148",
       "title": "CVE-2026-121148",
       "priority": "P3",
@@ -188575,6 +188744,29 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381485"
+    },
+    {
+      "issue_id": "CVE-2026-121202",
+      "title": "CVE-2026-121202",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-121202"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121202"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484799"
     },
     {
       "issue_id": "CVE-2026-121227",
@@ -191850,7 +192042,7 @@
     },
     {
       "issue_id": "CVE-2026-126858",
-      "title": "Chromium CVE-2026-126858: Uninitialized resource",
+      "title": "CVE-2026-126858",
       "priority": "P3",
       "cves": [
         "CVE-2026-126858"
@@ -191870,7 +192062,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126858"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484794"
     },
     {
       "issue_id": "CVE-2026-126859",
@@ -192913,7 +193105,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381547"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484793"
     },
     {
       "issue_id": "CVE-2026-126904",
@@ -194331,6 +194523,90 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/385236"
     },
     {
+      "issue_id": "CVE-2026-129242",
+      "title": "CVE-2026-129242",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-129242"
+      ],
+      "vendor": "OSGeo",
+      "kev_vendor": "OSGeo",
+      "kev_product": "GeoServer",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "GeoServer",
+          "vendor": "OSGeo",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "issue_id": "CVE-2026-129243",
+      "title": "CVE-2026-129243",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-129243"
+      ],
+      "vendor": "OSGeo",
+      "kev_vendor": "OSGeo",
+      "kev_product": "GeoServer",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "GeoServer",
+          "vendor": "OSGeo",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "issue_id": "CVE-2026-129244",
+      "title": "CVE-2026-129244",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-129244"
+      ],
+      "vendor": "OSGeo",
+      "kev_vendor": "OSGeo",
+      "kev_product": "GeoServer",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "GeoServer",
+          "vendor": "OSGeo",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "issue_id": "CVE-2026-129245",
+      "title": "CVE-2026-129245",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-129245"
+      ],
+      "vendor": "OSGeo",
+      "kev_vendor": "OSGeo",
+      "kev_product": "GeoServer",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "GeoServer",
+          "vendor": "OSGeo",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
       "issue_id": "CVE-2026-12927",
       "title": "CVE-2026-12927",
       "priority": "P3",
@@ -194522,6 +194798,36 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/303317"
+    },
+    {
+      "issue_id": "CVE-2026-129931",
+      "title": "CVE-2026-129931",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-129931"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484800"
+    },
+    {
+      "issue_id": "CVE-2026-129933",
+      "title": "CVE-2026-129933",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-129933"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484803"
     },
     {
       "issue_id": "CVE-2026-130020",
@@ -195321,6 +195627,30 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-632/"
     },
     {
+      "issue_id": "CVE-2026-130932",
+      "title": "CVE-2026-130932",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130932"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Android",
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-130932"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484795"
+    },
+    {
       "issue_id": "CVE-2026-13097",
       "title": "CVE-2026-13097",
       "priority": "P2",
@@ -195348,6 +195678,122 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/349627"
+    },
+    {
+      "issue_id": "CVE-2026-130970",
+      "title": "CVE-2026-130970",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130970"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-130970"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484792"
+    },
+    {
+      "issue_id": "CVE-2026-130979",
+      "title": "CVE-2026-130979",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130979"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-130979"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484788"
+    },
+    {
+      "issue_id": "CVE-2026-130984",
+      "title": "CVE-2026-130984",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130984"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-130984"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484796"
+    },
+    {
+      "issue_id": "CVE-2026-131006",
+      "title": "CVE-2026-131006",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-131006"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome",
+        "Microsoft Windows"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131006"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484798"
+    },
+    {
+      "issue_id": "CVE-2026-131048",
+      "title": "CVE-2026-131048",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-131048"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131048"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484791"
     },
     {
       "issue_id": "CVE-2026-13121",
@@ -196727,6 +197173,29 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-111-06.json"
     },
     {
+      "issue_id": "CVE-2026-135736",
+      "title": "CVE-2026-135736",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135736"
+      ],
+      "vendor": "ffmpeg",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Ffmpeg Ffmpeg"
+      ],
+      "product_vendors": [
+        {
+          "product": "Ffmpeg Ffmpeg",
+          "vendor": "ffmpeg",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-135736"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484809"
+    },
+    {
       "issue_id": "CVE-2026-135740",
       "title": "CVE-2026-135740",
       "priority": "P3",
@@ -196748,6 +197217,29 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/482668"
+    },
+    {
+      "issue_id": "CVE-2026-135743",
+      "title": "CVE-2026-135743",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135743"
+      ],
+      "vendor": "ffmpeg",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Ffmpeg Ffmpeg"
+      ],
+      "product_vendors": [
+        {
+          "product": "Ffmpeg Ffmpeg",
+          "vendor": "ffmpeg",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-135743"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484812"
     },
     {
       "issue_id": "CVE-2026-13584",
@@ -196925,6 +197417,34 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/374771"
+    },
+    {
+      "issue_id": "CVE-2026-136716",
+      "title": "CVE-2026-136716",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-136716"
+      ],
+      "vendor": "Drupal",
+      "kev_vendor": "Drupal",
+      "kev_product": "Core",
+      "affected_products": [
+        "Drupal Drupal"
+      ],
+      "product_vendors": [
+        {
+          "product": "Core",
+          "vendor": "Drupal",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Drupal Drupal",
+          "vendor": "drupal",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     },
     {
       "issue_id": "CVE-2026-13676",
@@ -237433,6 +237953,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/303306"
     },
     {
+      "issue_id": "CVE-2026-33343",
+      "title": "CVE-2026-33343",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-33343"
+      ],
+      "vendor": "etcd",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Etcd Etcd"
+      ],
+      "product_vendors": [
+        {
+          "product": "Etcd Etcd",
+          "vendor": "etcd",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-33343"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484807"
+    },
+    {
       "issue_id": "CVE-2026-33367",
       "title": "CVE-2026-33367",
       "priority": "P3",
@@ -237529,6 +238072,29 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/328633"
+    },
+    {
+      "issue_id": "CVE-2026-33413",
+      "title": "CVE-2026-33413",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-33413"
+      ],
+      "vendor": "etcd",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Etcd Etcd"
+      ],
+      "product_vendors": [
+        {
+          "product": "Etcd Etcd",
+          "vendor": "etcd",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-33413"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484808"
     },
     {
       "issue_id": "CVE-2026-33416",
@@ -360100,6 +360666,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/366007"
     },
     {
+      "issue_id": "CVE-2026-88033",
+      "title": "CVE-2026-88033",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-88033"
+      ],
+      "vendor": "mongodb",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Mongodb Java Driver"
+      ],
+      "product_vendors": [
+        {
+          "product": "Mongodb Java Driver",
+          "vendor": "mongodb",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-88033"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484811"
+    },
+    {
       "issue_id": "CVE-2026-88035",
       "title": "CVE-2026-88035",
       "priority": "P3",
@@ -408367,6 +408956,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-1c57769ac44b0945",
+      "title": "ZDI-CAN-36532: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-1c6e78d048b34a1d",
       "title": "ZDI-CAN-32516: Adobe",
       "priority": "P3",
@@ -412131,6 +412733,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-2f0f29f92262d9a3",
+      "title": "ZDI-CAN-36554: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-2f17e2621ba343bc",
       "title": "Fedora 43 : xdg-dbus-proxy (2026-e1cac11588)",
       "priority": "P3",
@@ -412955,6 +413570,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://blog.talosintelligence.com/javascript-obfuscation-from-party-trick-to-phishing-kit/"
+    },
+    {
+      "issue_id": "UNK-33551d81b41a72f1",
+      "title": "ZDI-CAN-36536: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-335c96dd203f13bc",
@@ -415984,6 +416612,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-225-04.json"
     },
     {
+      "issue_id": "UNK-422c22f71012b2f0",
+      "title": "ZDI-CAN-35961: FreeBSD",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-423501662914308a",
       "title": "Photon OS 5.0: Nss PHSA-2026-5.0-90-0965",
       "priority": "P3",
@@ -417067,6 +417708,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://asimily.com/blog/iot-healthcare-solutions/"
+    },
+    {
+      "issue_id": "UNK-47ea4d4b28a83a37",
+      "title": "ZDI-CAN-36562: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-480968195b89b53e",
@@ -427145,6 +427799,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/375060"
+    },
+    {
+      "issue_id": "UNK-734aeee0909baa5e",
+      "title": "ZDI-CAN-35565: Trimble",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-734c0479bbe45756",
@@ -437533,6 +438200,19 @@
       "canonical_link": "https://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2021/76673r-eng.php"
     },
     {
+      "issue_id": "UNK-a542df8ba0ab1eda",
+      "title": "ZDI-CAN-37904: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-a5553000f43d1e0d",
       "title": "Cyber Security Advisory - ANC ABB Network Card Multiple vulnerabilities in ANC",
       "priority": "P3",
@@ -447162,6 +447842,19 @@
     {
       "issue_id": "UNK-d081d7e5204c16fb",
       "title": "ZDI-CAN-33460: Adobe",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-d0895cd04af95847",
+      "title": "ZDI-CAN-35324: FreeBSD",
       "priority": "P3",
       "cves": [],
       "vendor": "",
