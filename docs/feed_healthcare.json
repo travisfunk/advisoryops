@@ -1121,218 +1121,6 @@
     ]
   },
   {
-    "issue_id": "CVE-2026-125130",
-    "issue_type": "cve",
-    "title": "CVE-2026-125130",
-    "summary": "An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
-    "cves": [
-      "CVE-2026-125130"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z",
-      "Tue, 01 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-02T01:17:23.152715+00:00",
-    "last_seen_at": "2026-12-02T01:17:25.875884+00:00",
-    "score": 115,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: medical imaging/PACS (+15)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=115)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-125130, CVE-2026-126500",
-        "patch status: workaround",
-        "severity: critical, high, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "critical",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-125130",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 9.1,
-    "cvss_severity": "CRITICAL",
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "cvss_attack_vector": "network",
-    "remotely_exploitable_no_auth": true,
-    "cwe_ids": [
-      "CWE-862"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
-    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Read More 1 Affected Product OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 9.1 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-126500 Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record. Read More 2 Affected Products OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-187 Partial String Comparison CVSS Version Base Score Base Severity Vector String 3.1 5.9 MEDIUM CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L 4.0 6 MEDIUM CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details Acknowledgments Abhinav Agarwal reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-02T01:25:57.444501+00:00"
-  },
-  {
-    "issue_id": "CVE-2026-126500",
-    "issue_type": "cve",
-    "title": "CVE-2026-126500",
-    "summary": "Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record.",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
-    "cves": [
-      "CVE-2026-126500"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z",
-      "Tue, 01 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-02T01:17:23.152715+00:00",
-    "last_seen_at": "2026-12-02T01:17:25.875884+00:00",
-    "score": 115,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: medical imaging/PACS (+15)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=115)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-125130, CVE-2026-126500",
-        "patch status: workaround",
-        "severity: critical, high, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "medium",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-126500",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 5.9,
-    "cvss_severity": "MEDIUM",
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L",
-    "cvss_attack_vector": "network",
-    "remotely_exploitable_no_auth": false,
-    "cwe_ids": [
-      "CWE-187"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record.",
-    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Read More 1 Affected Product OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 9.1 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-126500 Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record. Read More 2 Affected Products OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-187 Partial String Comparison CVSS Version Base Score Base Severity Vector String 3.1 5.9 MEDIUM CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L 4.0 6 MEDIUM CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details Acknowledgments Abhinav Agarwal reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-02T01:25:57.444501+00:00"
-  },
-  {
     "actions": [
       "ingest",
       "track"
@@ -2262,7 +2050,7 @@
       "2021-01-07T00:00:00.000000Z"
     ],
     "first_seen_at": "2026-11-20T15:10:22.339793+00:00",
-    "last_seen_at": "2026-12-02T01:17:23.152715+00:00",
+    "last_seen_at": "2026-12-03T06:29:16.774687+00:00",
     "score": 102,
     "priority": "P1",
     "actions": [
@@ -26220,326 +26008,6 @@
     ]
   },
   {
-    "issue_id": "CVE-2026-128050",
-    "issue_type": "cve",
-    "title": "CVE-2026-128050",
-    "summary": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
-    "cves": [
-      "CVE-2026-128050"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z",
-      "Tue, 01 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-02T01:17:23.152715+00:00",
-    "last_seen_at": "2026-12-02T01:17:25.875884+00:00",
-    "score": 100,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=100)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-128050, CVE-2026-128061, CVE-2026-128062",
-        "patch status: patch_available, workaround",
-        "severity: critical, high, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "critical",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-128050",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 9.8,
-    "cvss_severity": "CRITICAL",
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "cvss_attack_vector": "network",
-    "remotely_exploitable_no_auth": true,
-    "cwe_ids": [
-      "CWE-1392"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.",
-    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine. Read More 3 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-1392 Use of Default Credentials CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128061 When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image. Read More 5 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Additional Metrics Relevant CWE: CWE-522 Insufficiently Protected Credentials CVSS Version Base Score Base Severity Vector String 3.1 6.4 MEDIUM CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H 4.0 7.1 HIGH CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128062 The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file Read More 8 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-521 Weak Password Requirements CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jeroen van der Ham-de Vos and Gus Verbeek reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-02T01:25:57.444501+00:00"
-  },
-  {
-    "issue_id": "CVE-2026-128061",
-    "issue_type": "cve",
-    "title": "CVE-2026-128061",
-    "summary": "When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image.",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
-    "cves": [
-      "CVE-2026-128061"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z",
-      "Tue, 01 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-02T01:17:23.152715+00:00",
-    "last_seen_at": "2026-12-02T01:17:25.875884+00:00",
-    "score": 100,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=100)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-128050, CVE-2026-128061, CVE-2026-128062",
-        "patch status: patch_available, workaround",
-        "severity: critical, high, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "medium",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-128061",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 6.4,
-    "cvss_severity": "MEDIUM",
-    "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
-    "cvss_attack_vector": "local",
-    "remotely_exploitable_no_auth": false,
-    "cwe_ids": [
-      "CWE-522"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image.",
-    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine. Read More 3 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-1392 Use of Default Credentials CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128061 When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image. Read More 5 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Additional Metrics Relevant CWE: CWE-522 Insufficiently Protected Credentials CVSS Version Base Score Base Severity Vector String 3.1 6.4 MEDIUM CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H 4.0 7.1 HIGH CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128062 The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file Read More 8 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-521 Weak Password Requirements CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jeroen van der Ham-de Vos and Gus Verbeek reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-02T01:25:57.444501+00:00"
-  },
-  {
-    "issue_id": "CVE-2026-128062",
-    "issue_type": "cve",
-    "title": "CVE-2026-128062",
-    "summary": "The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
-    "cves": [
-      "CVE-2026-128062"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z",
-      "Tue, 01 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-02T01:17:23.152715+00:00",
-    "last_seen_at": "2026-12-02T01:17:25.875884+00:00",
-    "score": 100,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=100)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-128050, CVE-2026-128061, CVE-2026-128062",
-        "patch status: patch_available, workaround",
-        "severity: critical, high, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "medium",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-128062",
-        "source": "cisa-icsma"
-      },
-      {
-        "type": "domain",
-        "value": "mirth.properties",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 6.5,
-    "cvss_severity": "MEDIUM",
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-    "cvss_attack_vector": "network",
-    "remotely_exploitable_no_auth": true,
-    "cwe_ids": [
-      "CWE-521"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file",
-    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine. Read More 3 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-1392 Use of Default Credentials CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128061 When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image. Read More 5 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Additional Metrics Relevant CWE: CWE-522 Insufficiently Protected Credentials CVSS Version Base Score Base Severity Vector String 3.1 6.4 MEDIUM CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H 4.0 7.1 HIGH CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128062 The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file Read More 8 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Mitigation BridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect <=4.7.1 Product Status: known_affected Remediations Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Mitigation Users can download the latest official Docker image from the NextGen Healthcare customer portal. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fix If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fix Open Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-521 Weak Password Requirements CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jeroen van der Ham-de Vos and Gus Verbeek reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-02T01:25:57.444501+00:00"
-  },
-  {
     "actions": [
       "track"
     ],
@@ -26780,6 +26248,87 @@
     ]
   },
   {
+    "issue_id": "UNK-01ae0615acfd3839",
+    "issue_type": "unknown",
+    "title": "OFFIS DCMTK (DICOM Toolkit)",
+    "summary": "OFFIS DCMTK (DICOM Toolkit)",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
+    "cves": [],
+    "sources": [
+      "cisa-icsma"
+    ],
+    "published_dates": [
+      "2026-12-01T06:00:00.000000Z"
+    ],
+    "first_seen_at": "2026-12-03T06:29:16.774687+00:00",
+    "last_seen_at": "2026-12-03T06:29:16.774687+00:00",
+    "score": 97,
+    "priority": "P2",
+    "actions": [
+      "track"
+    ],
+    "why": [
+      "base: issue_type!=cve (+2)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: medical imaging/PACS (+15)",
+      "priority: P2 (score=97)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [],
+      "contradicted": [],
+      "unique_contributions": {}
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [],
+    "cvss_score": 0,
+    "cvss_severity": "",
+    "cvss_vector": "",
+    "cvss_attack_vector": null,
+    "remotely_exploitable_no_auth": null,
+    "cwe_ids": [],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "",
+    "source_summary": "",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-03T06:38:24.225238+00:00"
+  },
+  {
     "actions": [
       "track"
     ],
@@ -26948,6 +26497,87 @@
       "device: healthcare context (+10)",
       "priority: P2 (score=92)"
     ]
+  },
+  {
+    "issue_id": "UNK-529e7ddab8fcb2c3",
+    "issue_type": "unknown",
+    "title": "Nextgen Healthcare Mirth Connect",
+    "summary": "Nextgen Healthcare Mirth Connect",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
+    "cves": [],
+    "sources": [
+      "cisa-icsma"
+    ],
+    "published_dates": [
+      "2026-12-01T06:00:00.000000Z"
+    ],
+    "first_seen_at": "2026-12-03T06:29:16.774687+00:00",
+    "last_seen_at": "2026-12-03T06:29:16.774687+00:00",
+    "score": 92,
+    "priority": "P2",
+    "actions": [
+      "track"
+    ],
+    "why": [
+      "base: issue_type!=cve (+2)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: healthcare context (+10)",
+      "priority: P2 (score=92)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [],
+      "contradicted": [],
+      "unique_contributions": {}
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [],
+    "cvss_score": 0,
+    "cvss_severity": "",
+    "cvss_vector": "",
+    "cvss_attack_vector": null,
+    "remotely_exploitable_no_auth": null,
+    "cwe_ids": [],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "",
+    "source_summary": "",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-03T06:38:24.225238+00:00"
   },
   {
     "actions": [
@@ -33810,7 +33440,7 @@
       "Thu, 16 Dec 2021 16:24:31 +0000"
     ],
     "first_seen_at": "2026-03-24T02:56:12.404427+00:00",
-    "last_seen_at": "2026-11-27T16:24:23.827232+00:00",
+    "last_seen_at": "2026-12-03T06:29:17.730088+00:00",
     "score": 60,
     "priority": "P2",
     "actions": [
@@ -35609,7 +35239,7 @@
       "Thu, 15 Oct 2026 11:00:00 +0000"
     ],
     "first_seen_at": "2026-10-17T10:33:01.439192+00:00",
-    "last_seen_at": "2026-12-02T01:22:51.081021+00:00",
+    "last_seen_at": "2026-12-03T06:34:35.704636+00:00",
     "score": 48,
     "priority": "P3",
     "actions": [
@@ -42453,7 +42083,7 @@
       "Mon, 09 Nov 2026 11:25:49 +0000"
     ],
     "first_seen_at": "2026-11-09T15:16:36.120366+00:00",
-    "last_seen_at": "2026-12-02T01:17:59.573762+00:00",
+    "last_seen_at": "2026-12-03T06:29:44.387092+00:00",
     "score": 17,
     "priority": "P3",
     "actions": [
