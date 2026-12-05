@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T07:18:57.362160+00:00",
-  "total_records": 19120,
-  "vendor_evidence_checked_at": "2026-12-04T07:18:40.205683+00:00",
-  "records_with_vendor_products": 8576,
-  "records_with_products": 8969,
+  "generated_at": "2026-12-05T15:38:37.911010+00:00",
+  "total_records": 19168,
+  "vendor_evidence_checked_at": "2026-12-05T15:38:19.565184+00:00",
+  "records_with_vendor_products": 8602,
+  "records_with_products": 8995,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -76928,6 +76928,35 @@
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2022.html"
     },
     {
+      "issue_id": "CVE-2022-1725",
+      "title": "CVE-2022-1725",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-1725"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Apple Macos",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Macos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-1725"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-1725"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394169"
+    },
+    {
       "issue_id": "CVE-2022-1965",
       "title": "CVE-2022-1965",
       "priority": "P1",
@@ -77516,6 +77545,47 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-22-174-01"
     },
     {
+      "issue_id": "CVE-2022-2124",
+      "title": "CVE-2022-2124",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-2124"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Apple Macos",
+        "Debian Debian Linux",
+        "Fedoraproject Fedora",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Macos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2124"
+        },
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2124"
+        },
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2124"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2124"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394167"
+    },
+    {
       "issue_id": "CVE-2022-21500",
       "title": "Oracle Advisory (CVE-2022-21500) -",
       "priority": "P3",
@@ -77649,6 +77719,35 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2022.html"
+    },
+    {
+      "issue_id": "CVE-2022-2207",
+      "title": "CVE-2022-2207",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-2207"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Fedoraproject Fedora",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2207"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2207"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394167"
     },
     {
       "issue_id": "CVE-2022-22127",
@@ -81555,6 +81654,35 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-137900.json"
     },
     {
+      "issue_id": "CVE-2022-2889",
+      "title": "CVE-2022-2889",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-2889"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Fedoraproject Fedora",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2889"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2889"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394165"
+    },
+    {
       "issue_id": "CVE-2022-29162",
       "title": "CVE-2022-29162",
       "priority": "P3",
@@ -81582,6 +81710,64 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381486"
+    },
+    {
+      "issue_id": "CVE-2022-2923",
+      "title": "CVE-2022-2923",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-2923"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "fedoraproject fedora",
+        "vim vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "fedoraproject fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2923"
+        },
+        {
+          "product": "vim vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2923"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394169"
+    },
+    {
+      "issue_id": "CVE-2022-2980",
+      "title": "CVE-2022-2980",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-2980"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Fedoraproject Fedora",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2980"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-2980"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394167"
     },
     {
       "issue_id": "CVE-2022-29862",
@@ -84572,6 +84758,47 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381518"
+    },
+    {
+      "issue_id": "CVE-2022-3705",
+      "title": "CVE-2022-3705",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-3705"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Debian Debian Linux",
+        "Fedoraproject Fedora",
+        "Netapp Active Iq Unified Manager",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-3705"
+        },
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-3705"
+        },
+        {
+          "product": "Netapp Active Iq Unified Manager",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-3705"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-3705"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394167"
     },
     {
       "issue_id": "CVE-2022-37055",
@@ -105407,6 +105634,47 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/349140"
     },
     {
+      "issue_id": "CVE-2023-4750",
+      "title": "CVE-2023-4750",
+      "priority": "P3",
+      "cves": [
+        "CVE-2023-4750"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Apple Macos",
+        "Fedoraproject Fedora",
+        "Neovim Neovim",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Macos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-4750"
+        },
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-4750"
+        },
+        {
+          "product": "Neovim Neovim",
+          "vendor": "neovim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-4750"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-4750"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394167"
+    },
+    {
       "issue_id": "CVE-2023-4762",
       "title": "CVE-2023-4762",
       "priority": "P1",
@@ -108405,6 +108673,35 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/325059"
     },
     {
+      "issue_id": "CVE-2023-5441",
+      "title": "CVE-2023-5441",
+      "priority": "P3",
+      "cves": [
+        "CVE-2023-5441"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Fedoraproject Fedora",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-5441"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-5441"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394169"
+    },
+    {
       "issue_id": "CVE-2023-5678",
       "title": "CVE-2023-5678",
       "priority": "P3",
@@ -110559,7 +110856,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484388"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499859"
     },
     {
       "issue_id": "CVE-2024-22039",
@@ -117521,6 +117818,29 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-24-254-01"
     },
     {
+      "issue_id": "CVE-2024-35176",
+      "title": "CVE-2024-35176",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-35176"
+      ],
+      "vendor": "ruby-lang",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Ruby-Lang Rexml"
+      ],
+      "product_vendors": [
+        {
+          "product": "Ruby-Lang Rexml",
+          "vendor": "ruby-lang",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-35176"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394173"
+    },
+    {
       "issue_id": "CVE-2024-35206",
       "title": "CVE-2024-35206",
       "priority": "P3",
@@ -119746,6 +120066,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
+      "issue_id": "CVE-2024-41123",
+      "title": "CVE-2024-41123",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-41123"
+      ],
+      "vendor": "ruby-lang",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Ruby-Lang Rexml"
+      ],
+      "product_vendors": [
+        {
+          "product": "Ruby-Lang Rexml",
+          "vendor": "ruby-lang",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-41123"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394173"
+    },
+    {
       "issue_id": "CVE-2024-41788",
       "title": "CVE-2024-41788",
       "priority": "P3",
@@ -120895,6 +121238,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/345574"
+    },
+    {
+      "issue_id": "CVE-2024-43398",
+      "title": "CVE-2024-43398",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-43398"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Netapp Bootstrap Os",
+        "Netapp Hci Compute Node",
+        "Ruby-Lang Rexml"
+      ],
+      "product_vendors": [
+        {
+          "product": "Netapp Bootstrap Os",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-43398"
+        },
+        {
+          "product": "Ruby-Lang Rexml",
+          "vendor": "ruby-lang",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-43398"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394173"
     },
     {
       "issue_id": "CVE-2024-43468",
@@ -137787,6 +138160,36 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-222768.json"
     },
     {
+      "issue_id": "CVE-2025-24014",
+      "title": "CVE-2025-24014",
+      "priority": "P3",
+      "cves": [
+        "CVE-2025-24014"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Netapp Hci Compute Node",
+        "Netapp Hci Compute Node Firmware",
+        "Vim Vim"
+      ],
+      "product_vendors": [
+        {
+          "product": "Netapp Hci Compute Node Firmware",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-24014"
+        },
+        {
+          "product": "Vim Vim",
+          "vendor": "vim",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-24014"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394169"
+    },
+    {
       "issue_id": "CVE-2025-24016",
       "title": "CVE-2025-24016",
       "priority": "P0",
@@ -137827,7 +138230,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/478666"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394173"
     },
     {
       "issue_id": "CVE-2025-24316",
@@ -188228,6 +188631,21 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/477847"
     },
     {
+      "issue_id": "CVE-2026-118669",
+      "title": "CVE-2026-118669",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-118669"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394160"
+    },
+    {
       "issue_id": "CVE-2026-118740",
       "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
       "priority": "P3",
@@ -188454,6 +188872,65 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-197-07.json"
     },
     {
+      "issue_id": "CVE-2026-118899",
+      "title": "CVE-2026-118899",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-118899"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118899"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
+    },
+    {
       "issue_id": "CVE-2026-119055",
       "title": "CVE-2026-119055",
       "priority": "P2",
@@ -188587,7 +189064,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/378016"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394160"
     },
     {
       "issue_id": "CVE-2026-119195",
@@ -188602,7 +189079,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/378016"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394160"
     },
     {
       "issue_id": "CVE-2026-119196",
@@ -188617,7 +189094,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/378016"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394160"
     },
     {
       "issue_id": "CVE-2026-119197",
@@ -188632,7 +189109,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/378016"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394160"
     },
     {
       "issue_id": "CVE-2026-119198",
@@ -191303,6 +191780,65 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-872/"
     },
     {
+      "issue_id": "CVE-2026-121810",
+      "title": "CVE-2026-121810",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-121810"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121810"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
+    },
+    {
       "issue_id": "CVE-2026-12184",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12184",
       "priority": "P3",
@@ -192752,6 +193288,201 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/378064"
+    },
+    {
+      "issue_id": "CVE-2026-123633",
+      "title": "CVE-2026-123633",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-123633"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf",
+        "Redhat 3Scale Api Management Platform",
+        "Redhat Enterprise Linux",
+        "Redhat Hardened Images"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "Redhat 3Scale Api Management Platform",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "Redhat Enterprise Linux",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        },
+        {
+          "product": "Redhat Hardened Images",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
+    },
+    {
+      "issue_id": "CVE-2026-123634",
+      "title": "CVE-2026-123634",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-123634"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123634"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
+    },
+    {
+      "issue_id": "CVE-2026-123640",
+      "title": "CVE-2026-123640",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-123640"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123640"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394170"
     },
     {
       "issue_id": "CVE-2026-123655",
@@ -203398,6 +204129,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-138973",
+      "title": "CVE-2026-138973",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-138973"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499868"
+    },
+    {
       "issue_id": "CVE-2026-13898",
       "title": "CVE-2026-13898",
       "priority": "P3",
@@ -204880,6 +205626,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-139601",
+      "title": "CVE-2026-139601",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-139601"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499860"
+    },
+    {
       "issue_id": "CVE-2026-13961",
       "title": "CVE-2026-13961",
       "priority": "P3",
@@ -205665,18 +206426,31 @@
     },
     {
       "issue_id": "CVE-2026-139934",
-      "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
-      "priority": "P3",
+      "title": "CVE-2026-139934",
+      "priority": "P0",
       "cves": [
         "CVE-2026-139934"
       ],
-      "vendor": "",
-      "kev_vendor": "",
-      "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "vendor": "Microsoft",
+      "kev_vendor": "Microsoft",
+      "kev_product": "Azure API Management (APIM)",
+      "affected_products": [
+        "Microsoft Azure Api Management"
+      ],
+      "product_vendors": [
+        {
+          "product": "Azure API Management (APIM)",
+          "vendor": "Microsoft",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Microsoft Azure Api Management",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+        }
+      ],
       "affected_versions": [],
-      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
     {
       "issue_id": "CVE-2026-13994",
@@ -209751,6 +210525,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-444/"
+    },
+    {
+      "issue_id": "CVE-2026-142872",
+      "title": "CVE-2026-142872",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142872"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499861"
     },
     {
       "issue_id": "CVE-2026-14355",
@@ -217683,7 +218472,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367733"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394171"
     },
     {
       "issue_id": "CVE-2026-19667",
@@ -246269,6 +247058,65 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/328622"
     },
     {
+      "issue_id": "CVE-2026-40460",
+      "title": "CVE-2026-40460",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-40460"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-40460"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394170"
+    },
+    {
       "issue_id": "CVE-2026-40528",
       "title": "CVE-2026-40528",
       "priority": "P3",
@@ -248646,7 +249494,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-42271"
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-48710"
     },
     {
       "issue_id": "CVE-2026-42307",
@@ -249146,7 +249994,8 @@
         "F5 Nginx Ingress Controller",
         "F5 Nginx Open Source",
         "F5 Nginx Plus",
-        "F5 Waf"
+        "F5 Waf",
+        "debian debian linux"
       ],
       "product_vendors": [
         {
@@ -249172,6 +250021,11 @@
         {
           "product": "F5 Waf",
           "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42533"
+        },
+        {
+          "product": "debian debian linux",
+          "vendor": "debian",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42533"
         }
       ],
@@ -249676,6 +250530,65 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-204-04.json"
+    },
+    {
+      "issue_id": "CVE-2026-42934",
+      "title": "CVE-2026-42934",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-42934"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-42934"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394170"
     },
     {
       "issue_id": "CVE-2026-42945",
@@ -268323,7 +269236,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/323136"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394170"
     },
     {
       "issue_id": "CVE-2026-48172",
@@ -349678,7 +350591,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381883"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394172"
     },
     {
       "issue_id": "CVE-2026-78376",
@@ -349796,16 +350709,22 @@
       "cves": [
         "CVE-2026-78465"
       ],
-      "vendor": "gimp",
+      "vendor": "",
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "Gimp Gimp"
+        "Gimp Gimp",
+        "redhat enterprise linux"
       ],
       "product_vendors": [
         {
           "product": "Gimp Gimp",
           "vendor": "gimp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-78465"
+        },
+        {
+          "product": "redhat enterprise linux",
+          "vendor": "redhat",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-78465"
         }
       ],
@@ -351558,7 +352477,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345799"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394173"
     },
     {
       "issue_id": "CVE-2026-80225",
@@ -351688,7 +352607,63 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367733"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394171"
+    },
+    {
+      "issue_id": "CVE-2026-80325",
+      "title": "CVE-2026-80325",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-80325"
+      ],
+      "vendor": "Ping Identity",
+      "kev_vendor": "Ping Identity",
+      "kev_product": "PingIDM",
+      "affected_products": [
+        "Pingidentity Pingidm"
+      ],
+      "product_vendors": [
+        {
+          "product": "PingIDM",
+          "vendor": "Ping Identity",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Pingidentity Pingidm",
+          "vendor": "pingidentity",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "issue_id": "CVE-2026-80326",
+      "title": "CVE-2026-80326",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-80326"
+      ],
+      "vendor": "Ping Identity",
+      "kev_vendor": "Ping Identity",
+      "kev_product": "PingIDM",
+      "affected_products": [
+        "Pingidentity Pingidm"
+      ],
+      "product_vendors": [
+        {
+          "product": "PingIDM",
+          "vendor": "Ping Identity",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Pingidentity Pingidm",
+          "vendor": "pingidentity",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
     },
     {
       "issue_id": "CVE-2026-8037",
@@ -360518,6 +361493,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/482649"
+    },
+    {
+      "issue_id": "CVE-2026-84837",
+      "title": "CVE-2026-84837",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-84837"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394172"
     },
     {
       "issue_id": "CVE-2026-84854",
@@ -379326,8 +380316,28 @@
       "vendor": "",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "gimp gimp",
+        "redhat enterprise linux",
+        "redhat enterprise linux update services for sap solutions"
+      ],
+      "product_vendors": [
+        {
+          "product": "gimp gimp",
+          "vendor": "gimp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90947"
+        },
+        {
+          "product": "redhat enterprise linux",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90947"
+        },
+        {
+          "product": "redhat enterprise linux update services for sap solutions",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90947"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/348350"
     },
@@ -379341,8 +380351,28 @@
       "vendor": "",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "gimp gimp",
+        "redhat enterprise linux",
+        "redhat enterprise linux update services for sap solutions"
+      ],
+      "product_vendors": [
+        {
+          "product": "gimp gimp",
+          "vendor": "gimp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90948"
+        },
+        {
+          "product": "redhat enterprise linux",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90948"
+        },
+        {
+          "product": "redhat enterprise linux update services for sap solutions",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-90948"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/348350"
     },
@@ -394154,7 +395184,7 @@
     {
       "issue_id": "CVE-2026-96442",
       "title": "CVE-2026-96442",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-96442"
       ],
@@ -394164,7 +395194,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367217"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394163"
     },
     {
       "issue_id": "CVE-2026-9648",
@@ -395155,7 +396185,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385878"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
     },
     {
       "issue_id": "CVE-2026-97212",
@@ -397598,6 +398628,65 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/362907"
+    },
+    {
+      "issue_id": "CVE-2026-97629",
+      "title": "CVE-2026-97629",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97629"
+      ],
+      "vendor": "f5",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "F5 Dos",
+        "F5 Nginx Gateway Fabric",
+        "F5 Nginx Ingress Controller",
+        "F5 Nginx Instance Manager",
+        "F5 Nginx Open Source",
+        "F5 Nginx Plus",
+        "F5 Waf"
+      ],
+      "product_vendors": [
+        {
+          "product": "F5 Dos",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Nginx Gateway Fabric",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Nginx Ingress Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Nginx Instance Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Nginx Open Source",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Nginx Plus",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        },
+        {
+          "product": "F5 Waf",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-97629"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394170"
     },
     {
       "issue_id": "CVE-2026-97631",
@@ -402743,6 +403832,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
+      "issue_id": "CVE-2026-98684",
+      "title": "CVE-2026-98684",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-98684"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499873"
+    },
+    {
       "issue_id": "CVE-2026-98686",
       "title": "CVE-2026-98686",
       "priority": "P3",
@@ -406433,6 +407537,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
+      "issue_id": "CVE-2026-99307",
+      "title": "CVE-2026-99307",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99307"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499864"
+    },
+    {
       "issue_id": "CVE-2026-99320",
       "title": "CVE-2026-99320",
       "priority": "P3",
@@ -406445,7 +407564,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484385"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499869"
     },
     {
       "issue_id": "CVE-2026-99337",
@@ -406476,6 +407595,36 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484389"
+    },
+    {
+      "issue_id": "CVE-2026-99367",
+      "title": "CVE-2026-99367",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99367"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499865"
+    },
+    {
+      "issue_id": "CVE-2026-99368",
+      "title": "CVE-2026-99368",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99368"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499867"
     },
     {
       "issue_id": "CVE-2026-99369",
@@ -406521,6 +407670,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-998/"
+    },
+    {
+      "issue_id": "CVE-2026-99415",
+      "title": "CVE-2026-99415",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99415"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499857"
     },
     {
       "issue_id": "CVE-2026-99493",
@@ -406575,6 +407739,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-9950"
+    },
+    {
+      "issue_id": "CVE-2026-99507",
+      "title": "CVE-2026-99507",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99507"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499862"
     },
     {
       "issue_id": "CVE-2026-9951",
@@ -406862,7 +408041,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/484388"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499859"
     },
     {
       "issue_id": "CVE-2026-9960",
@@ -407030,6 +408209,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-9965"
+    },
+    {
+      "issue_id": "CVE-2026-99654",
+      "title": "CVE-2026-99654",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99654"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499863"
     },
     {
       "issue_id": "CVE-2026-9966",
@@ -407264,6 +408458,21 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484386"
     },
     {
+      "issue_id": "CVE-2026-99739",
+      "title": "CVE-2026-99739",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99739"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499858"
+    },
+    {
       "issue_id": "CVE-2026-9974",
       "title": "CVE-2026-9974",
       "priority": "P3",
@@ -407314,6 +408523,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-9975"
+    },
+    {
+      "issue_id": "CVE-2026-99751",
+      "title": "CVE-2026-99751",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99751"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499866"
     },
     {
       "issue_id": "CVE-2026-9976",
@@ -408304,6 +409528,21 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-9988"
     },
     {
+      "issue_id": "CVE-2026-99885",
+      "title": "CVE-2026-99885",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99885"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499856"
+    },
+    {
       "issue_id": "CVE-2026-9989",
       "title": "CVE-2026-9989",
       "priority": "P3",
@@ -408402,6 +409641,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-9992"
+    },
+    {
+      "issue_id": "CVE-2026-99920",
+      "title": "CVE-2026-99920",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99920"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/499871"
     },
     {
       "issue_id": "CVE-2026-9993",
@@ -412676,6 +413930,19 @@
     {
       "issue_id": "UNK-0f90f59187016468",
       "title": "ZDI-CAN-33064: LangGenius",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-0f92398bf2a36d8f",
+      "title": "ZDI-CAN-33180: Schneider Electric",
       "priority": "P3",
       "cves": [],
       "vendor": "",
@@ -420632,6 +421899,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-35e26d14f7fe430e",
+      "title": "ZDI-CAN-36564: Microsoft",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-35edd7e91b46e5c0",
       "title": "ZDI-CAN-28746: DriveLock",
       "priority": "P3",
@@ -424560,6 +425840,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://compliancejunction.com/american-hospital-association-urges-organizations-to-review-microsoft-malware-warning/"
+    },
+    {
+      "issue_id": "UNK-492be70c24ba077a",
+      "title": "ZDI-CAN-35223: llama.cpp",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-493c023cd98edbc8",
@@ -437296,6 +438589,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"28455\""
     },
     {
+      "issue_id": "UNK-80a7c91b976ef2a6",
+      "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+    },
+    {
       "issue_id": "UNK-80a99cb7ea12741e",
       "title": "Mitsubishi Electric CC-Link IE TSN Communication Protocol",
       "priority": "P3",
@@ -440016,6 +441322,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-8c7dfea21eb14feb",
+      "title": "Debian dla-4966 : heif-gdk-pixbuf - security update",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394162"
     },
     {
       "issue_id": "UNK-8c8178f38e67e940",
@@ -447275,6 +448594,19 @@
       "canonical_link": ""
     },
     {
+      "issue_id": "UNK-ad53815e79c51bce",
+      "title": "ZDI-CAN-34047: Quest",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-ad5663b8c17eb100",
       "title": "EVIS EXERA II COLONOVIDEOSCOPE — Poor Quality Image",
       "priority": "P2",
@@ -448564,6 +449896,19 @@
     {
       "issue_id": "UNK-b2ddd6adadc42ebc",
       "title": "ZDI-CAN-28092: verl",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-b3097c4e98002191",
+      "title": "ZDI-CAN-38324: Oracle",
       "priority": "P3",
       "cves": [],
       "vendor": "",
@@ -453454,6 +454799,19 @@
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0089-2026\""
     },
     {
+      "issue_id": "UNK-c97844fcbfe2d688",
+      "title": "ZDI-CAN-34424: Oracle",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-c9857b1bdd4acf38",
       "title": "ZDI-CAN-32157: Netdata",
       "priority": "P3",
@@ -453558,6 +454916,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-288-02.json"
+    },
+    {
+      "issue_id": "UNK-c9dae1a84ffc645e",
+      "title": "Debian dla-4967 : libapache2-mod-shib - security update",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394161"
     },
     {
       "issue_id": "UNK-c9daed41292d5f45",
