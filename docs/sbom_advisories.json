@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T15:38:37.911010+00:00",
-  "total_records": 19168,
-  "vendor_evidence_checked_at": "2026-12-05T15:38:19.565184+00:00",
-  "records_with_vendor_products": 8602,
-  "records_with_products": 8995,
+  "generated_at": "2026-12-06T15:36:49.159697+00:00",
+  "total_records": 19220,
+  "vendor_evidence_checked_at": "2026-12-06T15:36:30.671609+00:00",
+  "records_with_vendor_products": 8607,
+  "records_with_products": 9000,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -33194,6 +33194,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381519"
     },
     {
+      "issue_id": "CVE-2018-7160",
+      "title": "CVE-2018-7160",
+      "priority": "P3",
+      "cves": [
+        "CVE-2018-7160"
+      ],
+      "vendor": "nodejs",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Nodejs Node.Js"
+      ],
+      "product_vendors": [
+        {
+          "product": "Nodejs Node.Js",
+          "vendor": "nodejs",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-7160"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394418"
+    },
+    {
       "issue_id": "CVE-2018-7169",
       "title": "CVE-2018-7169",
       "priority": "P3",
@@ -61580,6 +61603,47 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2021-23758"
     },
     {
+      "issue_id": "CVE-2021-24112",
+      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2021-24112"
+      ],
+      "vendor": "microsoft",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Microsoft .Net",
+        "Microsoft .Net Core",
+        "Microsoft Mono",
+        "Microsoft Visual Studio 2019"
+      ],
+      "product_vendors": [
+        {
+          "product": "Microsoft .Net",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-24112"
+        },
+        {
+          "product": "Microsoft .Net Core",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-24112"
+        },
+        {
+          "product": "Microsoft Mono",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-24112"
+        },
+        {
+          "product": "Microsoft Visual Studio 2019",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-24112"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112"
+    },
+    {
       "issue_id": "CVE-2021-25173",
       "title": "CVE-2021-25173",
       "priority": "P2",
@@ -86249,6 +86313,64 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-076-01"
+    },
+    {
+      "issue_id": "CVE-2022-42328",
+      "title": "CVE-2022-42328",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-42328"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Debian Debian Linux",
+        "Linux Linux Kernel"
+      ],
+      "product_vendors": [
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42328"
+        },
+        {
+          "product": "Linux Linux Kernel",
+          "vendor": "linux",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42328"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394409"
+    },
+    {
+      "issue_id": "CVE-2022-42329",
+      "title": "CVE-2022-42329",
+      "priority": "P3",
+      "cves": [
+        "CVE-2022-42329"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Debian Debian Linux",
+        "Linux Linux Kernel"
+      ],
+      "product_vendors": [
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42329"
+        },
+        {
+          "product": "Linux Linux Kernel",
+          "vendor": "linux",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42329"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394409"
     },
     {
       "issue_id": "CVE-2022-42475",
@@ -223398,6 +223520,29 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-155-01.json"
+    },
+    {
+      "issue_id": "CVE-2026-21413",
+      "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-21413"
+      ],
+      "vendor": "libraw",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Libraw Libraw"
+      ],
+      "product_vendors": [
+        {
+          "product": "Libraw Libraw",
+          "vendor": "libraw",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-21413"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413"
     },
     {
       "issue_id": "CVE-2026-21509",
@@ -364155,7 +364300,7 @@
     {
       "issue_id": "CVE-2026-8674",
       "title": "CVE-2026-8674",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-8674"
       ],
@@ -364165,12 +364310,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/473598"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394421"
     },
     {
       "issue_id": "CVE-2026-86805",
       "title": "CVE-2026-86805",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-86805"
       ],
@@ -364180,7 +364325,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/473591"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394421"
     },
     {
       "issue_id": "CVE-2026-86845",
@@ -368011,7 +368156,7 @@
     {
       "issue_id": "CVE-2026-89092",
       "title": "CVE-2026-89092",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-89092"
       ],
@@ -368021,7 +368166,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/473592"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394421"
     },
     {
       "issue_id": "CVE-2026-89133",
@@ -393198,7 +393343,7 @@
     {
       "issue_id": "CVE-2026-95818",
       "title": "CVE-2026-95818",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-95818"
       ],
@@ -393208,7 +393353,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/473596"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394421"
     },
     {
       "issue_id": "CVE-2026-9586",
@@ -411841,6 +411986,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/348243"
     },
     {
+      "issue_id": "UNK-05abb47815effdec",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004232)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394386"
+    },
+    {
       "issue_id": "UNK-05b02a429fc39db2",
       "title": "Recall: One lot of Riva-Risperidone 0.25 mg tablets recalled due to a packaging error",
       "priority": "P3",
@@ -415181,6 +415339,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-195-01.json"
     },
     {
+      "issue_id": "UNK-154f0eae1cc221de",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004235)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394391"
+    },
+    {
       "issue_id": "UNK-155c28a63e69265a",
       "title": "ZDI-CAN-28749: aeon",
       "priority": "P3",
@@ -415322,6 +415493,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-15dacf5a164d3068",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050195)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394374"
     },
     {
       "issue_id": "UNK-15e9a9c50036f076",
@@ -415666,6 +415850,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/pro-russia-influence-ecosystem/"
+    },
+    {
+      "issue_id": "UNK-17a8a8120ae7fd80",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004217)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394382"
     },
     {
       "issue_id": "UNK-17a91b5ad09d5118",
@@ -416029,6 +416226,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-1991725b0157a616",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004246)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394397"
     },
     {
       "issue_id": "UNK-199f63501a2591f6",
@@ -418544,6 +418754,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-2659a3794bf90d6e",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004231)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394415"
     },
     {
       "issue_id": "UNK-265c754514bfee6b",
@@ -421271,6 +421494,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1012/"
     },
     {
+      "issue_id": "UNK-32a6fc1ec91407b5",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004223)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394379"
+    },
+    {
       "issue_id": "UNK-32d0fba2f0239b11",
       "title": "Access:7 PTC Axeda Advisory (Multiple CVE’s)",
       "priority": "P3",
@@ -422694,6 +422930,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/380852"
     },
     {
+      "issue_id": "UNK-3941d3fcc5a6c063",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004236)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394377"
+    },
+    {
       "issue_id": "UNK-396ad2b176c689c7",
       "title": "NASA Core Flight System (cFS) Health & Safety (HS) Application",
       "priority": "P3",
@@ -422874,6 +423123,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-188-03.json"
+    },
+    {
+      "issue_id": "UNK-3a315bb9bc3ec6fc",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004201)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394399"
     },
     {
       "issue_id": "UNK-3a37040c324c6d16",
@@ -425957,6 +426219,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.nist.gov/blogs/cybersecurity-insights/staff-stories-spotlight-series-cybersecurity-awareness-month-2024-2"
+    },
+    {
+      "issue_id": "UNK-49743bf6bc403436",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004237)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394378"
     },
     {
       "issue_id": "UNK-497e141436a2a80d",
@@ -429194,6 +429469,19 @@
       "canonical_link": ""
     },
     {
+      "issue_id": "UNK-56d85b85d9f1b82f",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004195)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394411"
+    },
+    {
       "issue_id": "UNK-56e206936cb5d657",
       "title": "Product spotlight on analytics",
       "priority": "P3",
@@ -431298,6 +431586,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-352-01.json"
     },
     {
+      "issue_id": "UNK-5fd5f61707ee6f57",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004252)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394387"
+    },
+    {
       "issue_id": "UNK-600067737d09333e",
       "title": "Cyber Security Notification - My Control System 26.5 – Disk space exhaustion due to incorrect temporary file cleanup after XML conversion",
       "priority": "P3",
@@ -431322,6 +431623,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-60081c9b3a3c313f",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2026-147307)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394375"
     },
     {
       "issue_id": "UNK-600f286f02d20828",
@@ -431833,6 +432147,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://blog.talosintelligence.com/tp-link-photoshop-openvpn-norton-vpn-vulnerabilities/"
+    },
+    {
+      "issue_id": "UNK-62007b3b7af01043",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004180)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394420"
     },
     {
       "issue_id": "UNK-62027d5eb6c4bd54",
@@ -433214,6 +433541,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-197-07.json"
     },
     {
+      "issue_id": "UNK-68460275d74ec318",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004251)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394393"
+    },
+    {
       "issue_id": "UNK-684d5e2bbbc51545",
       "title": "Wiper Malware Attacks by Iranian Threat Actors on the Rise According to DHS",
       "priority": "P3",
@@ -433305,6 +433645,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"28762\""
+    },
+    {
+      "issue_id": "UNK-68927c89ecd52fe8",
+      "title": "Unity Linux 20.1050a Security Update: kernel (UTSA-2026-143655)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394383"
     },
     {
       "issue_id": "UNK-68a3b81ca056108c",
@@ -434459,6 +434812,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.fiercehealthcare.com/sponsored/how-ai-changing-what-healthcare-buyers-really-want"
+    },
+    {
+      "issue_id": "UNK-6d73d99a4828ee2b",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004293)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394405"
     },
     {
       "issue_id": "UNK-6d7b6a7ad61159c2",
@@ -435619,6 +435985,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-202-07.json"
     },
     {
+      "issue_id": "UNK-724bc667e39b52b5",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004253)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394407"
+    },
+    {
       "issue_id": "UNK-727920a3bc1fcf7f",
       "title": "RSLinx Classic Third-Party Vulnerability",
       "priority": "P3",
@@ -436093,6 +436472,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.compliancejunction.com/reports-ransomware-attacks-rise-as-healthcare-sector-is-heaviest-hit/"
+    },
+    {
+      "issue_id": "UNK-741f6e816bb7ff11",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004238)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394389"
     },
     {
       "issue_id": "UNK-7427bf5523912b13",
@@ -438161,6 +438553,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0035-2013\""
+    },
+    {
+      "issue_id": "UNK-7e9d5cb1f08b605b",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004194)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394413"
     },
     {
       "issue_id": "UNK-7ea2112f2688e3dc",
@@ -440344,6 +440749,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1027/"
     },
     {
+      "issue_id": "UNK-88722e11a8f97936",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004222)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394400"
+    },
+    {
       "issue_id": "UNK-8877f4d8871780fa",
       "title": "Asset Discovery: How to Find Every Device on Your Network",
       "priority": "P3",
@@ -440355,6 +440773,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://asimily.com/blog/asset-discovery/"
+    },
+    {
+      "issue_id": "UNK-8879e3aae7570a9e",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004315)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394373"
     },
     {
       "issue_id": "UNK-88980ff5a2cebbc3",
@@ -441848,6 +442279,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-8f574ae5af413641",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004109)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394410"
+    },
+    {
       "issue_id": "UNK-8f694ef55fcdc5cb",
       "title": "Siemens Siemens Engineering Platforms",
       "priority": "P3",
@@ -442309,6 +442753,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0107-2025\""
+    },
+    {
+      "issue_id": "UNK-9192673574f81077",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004216)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394392"
     },
     {
       "issue_id": "UNK-919973d00391155b",
@@ -443253,6 +443710,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-204-06.json"
     },
     {
+      "issue_id": "UNK-961f3cefda32772e",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004215)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394416"
+    },
+    {
       "issue_id": "UNK-9631b2f12c344efd",
       "title": "Geutebrück GmbH E2 Series IP Cameras",
       "priority": "P3",
@@ -443292,6 +443762,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0076-2017\""
+    },
+    {
+      "issue_id": "UNK-964c4efa38e6032b",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004254)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394390"
     },
     {
       "issue_id": "UNK-966a97a91274d96b",
@@ -445685,6 +446168,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-a1114a16c10e0d02",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004245)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394404"
+    },
+    {
       "issue_id": "UNK-a14134a3461820be",
       "title": "ZDI-CAN-33757: X.Org",
       "priority": "P3",
@@ -447235,6 +447731,19 @@
       "canonical_link": "https://compliancejunction.com/lack-of-hipaa-cybersecurity-training-contributes-towards-350000-violation-settlement/"
     },
     {
+      "issue_id": "UNK-a7dd8fa68246d04c",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050042)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394385"
+    },
+    {
       "issue_id": "UNK-a7f565234cdf506e",
       "title": "Philips PageWriter TC Series (16-August-2018)",
       "priority": "P3",
@@ -448737,6 +449246,19 @@
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2020.html"
     },
     {
+      "issue_id": "UNK-adb20efab23c8f21",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004221)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394398"
+    },
+    {
       "issue_id": "UNK-adb93116224d833b",
       "title": "Siemens Siveillance Control",
       "priority": "P3",
@@ -449684,6 +450206,19 @@
       "canonical_link": "https://www.fiercehealthcare.com/sponsored/how-evaluate-clinical-ai-beyond-demo"
     },
     {
+      "issue_id": "UNK-b1ebcb846e3e8b92",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004200)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394412"
+    },
+    {
       "issue_id": "UNK-b1f0d400a21a4e00",
       "title": "ZDI-CAN-32034: Apple",
       "priority": "P3",
@@ -449736,6 +450271,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/"
+    },
+    {
+      "issue_id": "UNK-b20eb390d752c3f2",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004226)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394396"
     },
     {
       "issue_id": "UNK-b222c18e75b5d2cf",
@@ -450492,6 +451040,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/alerts/2026/03/18/cisa-urges-endpoint-management-system-hardening-after-cyberattack-against-us-organization"
+    },
+    {
+      "issue_id": "UNK-b58dd406b135f975",
+      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-146182)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394406"
     },
     {
       "issue_id": "UNK-b5964fc3be2ef1c3",
@@ -451910,6 +452471,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-bbabffb0359d4de7",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004239)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394408"
+    },
+    {
       "issue_id": "UNK-bbb2d18e60c2b099",
       "title": "Hitachi Energy TRO600 series products",
       "priority": "P3",
@@ -452456,6 +453030,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380818"
+    },
+    {
+      "issue_id": "UNK-be0eb55e3bea4884",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-032280)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394417"
     },
     {
       "issue_id": "UNK-be31c3e195986424",
@@ -453224,6 +453811,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/303310"
     },
     {
+      "issue_id": "UNK-c1c94f92a097d2ad",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: xdg-desktop-portal (UTSA-2026-175596)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394388"
+    },
+    {
       "issue_id": "UNK-c1d3ebc91916c977",
       "title": "Philips IntelliSpace Portal Vulnerabilities (26-FEB-2018) (Updated 18-APR-2018)",
       "priority": "P3",
@@ -453369,6 +453969,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-c28bdaaeb6f9d128",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004274)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394394"
     },
     {
       "issue_id": "UNK-c2a73c61fdb1a281",
@@ -456070,6 +456683,19 @@
       "canonical_link": "https://research.checkpoint.com/2026/23rd-march-threat-intelligence-report/"
     },
     {
+      "issue_id": "UNK-cf27930ef61e47a6",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004249)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394401"
+    },
+    {
       "issue_id": "UNK-cf2c74bc36d9e797",
       "title": "Siemens Healthineers to drop ‘Siemens’, starts diagnostics carve-out",
       "priority": "P3",
@@ -456960,6 +457586,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.bioworld.com/articles/727660-bayosthiti-ai-to-build-india-specific-rna-sequencing-ecosystem"
+    },
+    {
+      "issue_id": "UNK-d3651e3c697cd9b9",
+      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-050198)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394372"
     },
     {
       "issue_id": "UNK-d36e9832998e93f8",
@@ -458557,6 +459196,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-db4c17dddb7af607",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004265)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394403"
+    },
+    {
       "issue_id": "UNK-db4c978a6eb1d74e",
       "title": "HPH Sector Warned of Targeted Ransomware Attacks by North Korean State-sponsored Hackers",
       "priority": "P3",
@@ -459619,6 +460271,19 @@
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access/"
     },
     {
+      "issue_id": "UNK-e028c53ee8dc89e0",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004250)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394380"
+    },
+    {
       "issue_id": "UNK-e03553a67367c783",
       "title": "Calculator/Data Processing Module, For Clinical Use recall (Sunquest Information Systems)",
       "priority": "P3",
@@ -459632,6 +460297,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"25162\""
+    },
+    {
+      "issue_id": "UNK-e037f7b83b51ce44",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004126)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394395"
     },
     {
       "issue_id": "UNK-e047140f0416dcba",
@@ -460894,6 +461572,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-900/"
+    },
+    {
+      "issue_id": "UNK-e524a2fcdc71a36b",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004247)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394419"
     },
     {
       "issue_id": "UNK-e530775658f64389",
@@ -463284,6 +463975,19 @@
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2018.html"
     },
     {
+      "issue_id": "UNK-ee5420301f23e45f",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004197)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394402"
+    },
+    {
       "issue_id": "UNK-ee54bdf4aee7deeb",
       "title": "ZDI-CAN-28463: NI",
       "priority": "P3",
@@ -463425,6 +464129,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/303343"
+    },
+    {
+      "issue_id": "UNK-ef56f091e2a79cc0",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004114)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394384"
     },
     {
       "issue_id": "UNK-ef64bda7e0e44237",
@@ -464931,6 +465648,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://hitconsultant.net/2026/01/14/security-high-impact-healthcare-cybersecurity-ttx-best-practices/"
+    },
+    {
+      "issue_id": "UNK-f569818989d6a5c4",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004113)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394414"
     },
     {
       "issue_id": "UNK-f56b5dc4b30d4fd9",
@@ -466636,6 +467366,19 @@
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/ai-assisted-vulnerability-management/"
     },
     {
+      "issue_id": "UNK-fb0a0a62623f8cb8",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004129)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394381"
+    },
+    {
       "issue_id": "UNK-fb0b79284628cd23",
       "title": "How the eClinicalWorks AI-Native Hospital EHR Is Advancing the Next Frontier of Patient Care",
       "priority": "P3",
@@ -467043,6 +467786,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326378"
+    },
+    {
+      "issue_id": "UNK-fcbedcaf84f55e15",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004112)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394376"
     },
     {
       "issue_id": "UNK-fcc240c3e16d3502",
