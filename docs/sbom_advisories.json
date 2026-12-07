@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T15:36:49.159697+00:00",
-  "total_records": 19220,
-  "vendor_evidence_checked_at": "2026-12-06T15:36:30.671609+00:00",
-  "records_with_vendor_products": 8607,
-  "records_with_products": 9000,
+  "generated_at": "2026-12-07T18:38:23.752445+00:00",
+  "total_records": 19268,
+  "vendor_evidence_checked_at": "2026-12-07T18:38:05.027201+00:00",
+  "records_with_vendor_products": 8619,
+  "records_with_products": 9012,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -119398,6 +119398,21 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-170375.json"
     },
     {
+      "issue_id": "CVE-2024-38517",
+      "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-38517"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517"
+    },
+    {
       "issue_id": "CVE-2024-38519",
       "title": "CVE-2024-38519",
       "priority": "P3",
@@ -119774,6 +119789,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/323251"
+    },
+    {
+      "issue_id": "CVE-2024-39684",
+      "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-39684"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684"
     },
     {
       "issue_id": "CVE-2024-39689",
@@ -164154,7 +164184,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/374758"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394593"
     },
     {
       "issue_id": "CVE-2026-101278",
@@ -166242,7 +166272,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/374758"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394593"
     },
     {
       "issue_id": "CVE-2026-103262",
@@ -170870,7 +170900,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367205"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394590"
     },
     {
       "issue_id": "CVE-2026-106584",
@@ -171397,7 +171427,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-107378",
@@ -171585,7 +171615,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394586"
     },
     {
       "issue_id": "CVE-2026-107777",
@@ -171623,7 +171653,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-107815",
@@ -171768,7 +171798,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-107928",
@@ -174660,6 +174690,81 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/365501"
     },
     {
+      "issue_id": "CVE-2026-109092",
+      "title": "CVE-2026-109092",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109092"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
+      "issue_id": "CVE-2026-109093",
+      "title": "CVE-2026-109093",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109093"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
+      "issue_id": "CVE-2026-109094",
+      "title": "CVE-2026-109094",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109094"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
+      "issue_id": "CVE-2026-109095",
+      "title": "CVE-2026-109095",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109095"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
+      "issue_id": "CVE-2026-109096",
+      "title": "CVE-2026-109096",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109096"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
       "issue_id": "CVE-2026-109097",
       "title": "CVE-2026-109097",
       "priority": "P2",
@@ -175435,6 +175540,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/477462"
+    },
+    {
+      "issue_id": "CVE-2026-109903",
+      "title": "CVE-2026-109903",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109903"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
+    },
+    {
+      "issue_id": "CVE-2026-109904",
+      "title": "CVE-2026-109904",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-109904"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394577"
     },
     {
       "issue_id": "CVE-2026-109908",
@@ -176807,6 +176942,29 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-295-01.json"
     },
     {
+      "issue_id": "CVE-2026-110830",
+      "title": "CVE-2026-110830",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-110830"
+      ],
+      "vendor": "freerdp",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Freerdp Freerdp"
+      ],
+      "product_vendors": [
+        {
+          "product": "Freerdp Freerdp",
+          "vendor": "freerdp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-110830"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394575"
+    },
+    {
       "issue_id": "CVE-2026-110857",
       "title": "CVE-2026-110857",
       "priority": "P2",
@@ -177330,7 +177488,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-111497",
@@ -178431,7 +178589,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112315",
@@ -178446,7 +178604,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112316",
@@ -178461,7 +178619,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112317",
@@ -178476,7 +178634,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112318",
@@ -178491,7 +178649,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112319",
@@ -178506,7 +178664,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112320",
@@ -178521,7 +178679,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112321",
@@ -178536,7 +178694,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112322",
@@ -178551,7 +178709,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112323",
@@ -178566,7 +178724,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-112390",
@@ -183460,11 +183618,19 @@
       "cves": [
         "CVE-2026-116306"
       ],
-      "vendor": "",
+      "vendor": "postgresql",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "postgresql postgresql"
+      ],
+      "product_vendors": [
+        {
+          "product": "postgresql postgresql",
+          "vendor": "postgresql",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-116306"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381537"
     },
@@ -183490,11 +183656,19 @@
       "cves": [
         "CVE-2026-116309"
       ],
-      "vendor": "",
+      "vendor": "postgresql",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "postgresql postgresql"
+      ],
+      "product_vendors": [
+        {
+          "product": "postgresql postgresql",
+          "vendor": "postgresql",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-116309"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381533"
     },
@@ -183535,11 +183709,19 @@
       "cves": [
         "CVE-2026-116317"
       ],
-      "vendor": "",
+      "vendor": "postgresql",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "postgresql postgresql"
+      ],
+      "product_vendors": [
+        {
+          "product": "postgresql postgresql",
+          "vendor": "postgresql",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-116317"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380005"
     },
@@ -183565,11 +183747,19 @@
       "cves": [
         "CVE-2026-116319"
       ],
-      "vendor": "",
+      "vendor": "postgresql",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "postgresql postgresql"
+      ],
+      "product_vendors": [
+        {
+          "product": "postgresql postgresql",
+          "vendor": "postgresql",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-116319"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380001"
     },
@@ -183774,6 +183964,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/478586"
+    },
+    {
+      "issue_id": "CVE-2026-116592",
+      "title": "CVE-2026-116592",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-116592"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
       "issue_id": "CVE-2026-116606",
@@ -188175,7 +188380,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-11850",
@@ -188744,11 +188949,19 @@
       "cves": [
         "CVE-2026-118653"
       ],
-      "vendor": "",
+      "vendor": "labstack",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "labstack echo"
+      ],
+      "product_vendors": [
+        {
+          "product": "labstack echo",
+          "vendor": "labstack",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118653"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/477847"
     },
@@ -188834,11 +189047,19 @@
       "cves": [
         "CVE-2026-118746"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft .net"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft .net",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118746"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118746"
     },
@@ -189080,7 +189301,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-119123",
@@ -190040,11 +190261,79 @@
       "cves": [
         "CVE-2026-119824"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft windows 10 1809",
+        "microsoft windows 10 21h2",
+        "microsoft windows 10 22h2",
+        "microsoft windows 11 23h2",
+        "microsoft windows 11 24h2",
+        "microsoft windows 11 25h2",
+        "microsoft windows 11 26h1",
+        "microsoft windows 11 26h2",
+        "microsoft windows server 2019",
+        "microsoft windows server 2022",
+        "microsoft windows server 2025"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft windows 10 1809",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 10 21h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 10 22h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 11 23h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 11 24h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 11 25h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 11 26h1",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows 11 26h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows server 2019",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows server 2022",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        },
+        {
+          "product": "microsoft windows server 2025",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-119824"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-967/"
     },
@@ -191211,11 +191500,19 @@
       "cves": [
         "CVE-2026-120796"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft .net"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft .net",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-120796"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120796"
     },
@@ -191588,7 +191885,7 @@
     {
       "issue_id": "CVE-2026-121392",
       "title": "CVE-2026-121392",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-121392"
       ],
@@ -191606,7 +191903,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381513"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394575"
     },
     {
       "issue_id": "CVE-2026-12151",
@@ -191978,7 +192275,7 @@
     {
       "issue_id": "CVE-2026-121953",
       "title": "CVE-2026-121953",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-121953"
       ],
@@ -191996,7 +192293,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381513"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394575"
     },
     {
       "issue_id": "CVE-2026-121954",
@@ -192022,9 +192319,32 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381513"
     },
     {
+      "issue_id": "CVE-2026-121957",
+      "title": "CVE-2026-121957",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-121957"
+      ],
+      "vendor": "freerdp",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Freerdp Freerdp"
+      ],
+      "product_vendors": [
+        {
+          "product": "Freerdp Freerdp",
+          "vendor": "freerdp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-121957"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394575"
+    },
+    {
       "issue_id": "CVE-2026-121964",
       "title": "CVE-2026-121964",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-121964"
       ],
@@ -192042,7 +192362,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381513"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394575"
     },
     {
       "issue_id": "CVE-2026-121968",
@@ -193699,7 +194019,7 @@
     {
       "issue_id": "CVE-2026-123863",
       "title": "CVE-2026-123863",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-123863"
       ],
@@ -193709,12 +194029,27 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/479024"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
+    },
+    {
+      "issue_id": "CVE-2026-123864",
+      "title": "CVE-2026-123864",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-123864"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
       "issue_id": "CVE-2026-123865",
       "title": "CVE-2026-123865",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-123865"
       ],
@@ -193724,12 +194059,27 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/479024"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
+    },
+    {
+      "issue_id": "CVE-2026-123866",
+      "title": "CVE-2026-123866",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-123866"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
       "issue_id": "CVE-2026-123872",
       "title": "CVE-2026-123872",
-      "priority": "P3",
+      "priority": "P2",
       "cves": [
         "CVE-2026-123872"
       ],
@@ -193739,7 +194089,22 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/479024"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
+    },
+    {
+      "issue_id": "CVE-2026-123874",
+      "title": "CVE-2026-123874",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-123874"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
       "issue_id": "CVE-2026-123875",
@@ -194100,6 +194465,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/380023"
     },
     {
+      "issue_id": "CVE-2026-124851",
+      "title": "CVE-2026-124851",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-124851"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394574"
+    },
+    {
       "issue_id": "CVE-2026-124852",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-124852",
       "priority": "P3",
@@ -194444,6 +194824,21 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
     },
     {
+      "issue_id": "CVE-2026-125396",
+      "title": "CVE-2026-125396",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-125396"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394593"
+    },
+    {
       "issue_id": "CVE-2026-12562",
       "title": "CVE-2026-12562",
       "priority": "P3",
@@ -194508,6 +194903,21 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-12569"
     },
     {
+      "issue_id": "CVE-2026-125712",
+      "title": "CVE-2026-125712",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-125712"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394578"
+    },
+    {
       "issue_id": "CVE-2026-125734",
       "title": "CVE-2026-125734",
       "priority": "P3",
@@ -194536,6 +194946,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-404/"
+    },
+    {
+      "issue_id": "CVE-2026-126051",
+      "title": "CVE-2026-126051",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126051"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
       "issue_id": "CVE-2026-126083",
@@ -200349,6 +200774,21 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-114/"
     },
     {
+      "issue_id": "CVE-2026-133730",
+      "title": "CVE-2026-133730",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-133730"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394584"
+    },
+    {
       "issue_id": "CVE-2026-133968",
       "title": "CVE-2026-133968",
       "priority": "P0",
@@ -200714,6 +201154,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-111-06.json"
+    },
+    {
+      "issue_id": "CVE-2026-135412",
+      "title": "CVE-2026-135412",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135412"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
     },
     {
       "issue_id": "CVE-2026-135736",
@@ -201109,6 +201564,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/334411"
+    },
+    {
+      "issue_id": "CVE-2026-137197",
+      "title": "CVE-2026-137197",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-137197"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400000"
     },
     {
       "issue_id": "CVE-2026-13720",
@@ -210399,6 +210869,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-141514",
+      "title": "CVE-2026-141514",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141514"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400002"
+    },
+    {
       "issue_id": "CVE-2026-14152",
       "title": "CVE-2026-14152",
       "priority": "P3",
@@ -210581,6 +211066,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/334428"
     },
     {
+      "issue_id": "CVE-2026-141999",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-141999",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141999"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394562"
+    },
+    {
+      "issue_id": "CVE-2026-142094",
+      "title": "CVE-2026-142094",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142094"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
+    },
+    {
       "issue_id": "CVE-2026-14227",
       "title": "CVE-2026-14227",
       "priority": "P3",
@@ -210594,6 +211109,36 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-211-01.json"
+    },
+    {
+      "issue_id": "CVE-2026-142447",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142447",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142447"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394566"
+    },
+    {
+      "issue_id": "CVE-2026-142449",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142449",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142449"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394565"
     },
     {
       "issue_id": "CVE-2026-14257",
@@ -210878,6 +211423,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-143879",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-143879",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143879"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394570"
     },
     {
       "issue_id": "CVE-2026-14388",
@@ -211853,6 +212413,36 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-14429"
     },
     {
+      "issue_id": "CVE-2026-144293",
+      "title": "CVE-2026-144293",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144293"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400611"
+    },
+    {
+      "issue_id": "CVE-2026-144294",
+      "title": "CVE-2026-144294",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144294"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400003"
+    },
+    {
       "issue_id": "CVE-2026-14430",
       "title": "Chromium: CVE-2026-14430 Integer overflow in V8",
       "priority": "P3",
@@ -211874,6 +212464,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-14430"
+    },
+    {
+      "issue_id": "CVE-2026-144302",
+      "title": "CVE-2026-144302",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144302"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400656"
+    },
+    {
+      "issue_id": "CVE-2026-144303",
+      "title": "CVE-2026-144303",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144303"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/400001"
     },
     {
       "issue_id": "CVE-2026-14431",
@@ -212028,6 +212648,66 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-190-01.json"
     },
     {
+      "issue_id": "CVE-2026-145353",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145353",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145353"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394569"
+    },
+    {
+      "issue_id": "CVE-2026-145354",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145354",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145354"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394567"
+    },
+    {
+      "issue_id": "CVE-2026-145362",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145362",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145362"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394563"
+    },
+    {
+      "issue_id": "CVE-2026-145363",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145363",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145363"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394568"
+    },
+    {
       "issue_id": "CVE-2026-14544",
       "title": "CVE-2026-14544",
       "priority": "P3",
@@ -212041,6 +212721,42 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325313"
+    },
+    {
+      "issue_id": "CVE-2026-145492",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145492",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145492"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394564"
+    },
+    {
+      "issue_id": "CVE-2026-145693",
+      "title": "CVE-2026-145693",
+      "priority": "P1",
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "vendor": "Microsoft",
+      "kev_vendor": "Microsoft",
+      "kev_product": "Exchange Server",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "Exchange Server",
+          "vendor": "Microsoft",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     },
     {
       "issue_id": "CVE-2026-14570",
@@ -246484,7 +247200,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/362904"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394593"
     },
     {
       "issue_id": "CVE-2026-39987",
@@ -288454,7 +289170,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/323243"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394589"
     },
     {
       "issue_id": "CVE-2026-55204",
@@ -288477,7 +289193,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/323243"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394589"
     },
     {
       "issue_id": "CVE-2026-55213",
@@ -334902,7 +335618,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-71200",
@@ -334917,7 +335633,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/385886"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
     },
     {
       "issue_id": "CVE-2026-71211",
@@ -360973,6 +361689,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/349628"
     },
     {
+      "issue_id": "CVE-2026-84471",
+      "title": "CVE-2026-84471",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-84471"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
+    },
+    {
       "issue_id": "CVE-2026-84474",
       "title": "CVE-2026-84474",
       "priority": "P1",
@@ -361561,7 +362292,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/346802"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
     },
     {
       "issue_id": "CVE-2026-84782",
@@ -361637,7 +362368,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/482649"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
     },
     {
       "issue_id": "CVE-2026-84837",
@@ -362281,7 +363012,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345569"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394578"
     },
     {
       "issue_id": "CVE-2026-85197",
@@ -364112,7 +364843,7 @@
     {
       "issue_id": "CVE-2026-86409",
       "title": "CVE-2026-86409",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-86409"
       ],
@@ -364122,7 +364853,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-86410",
@@ -364142,7 +364873,7 @@
     {
       "issue_id": "CVE-2026-86412",
       "title": "CVE-2026-86412",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-86412"
       ],
@@ -364152,7 +364883,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-86414",
@@ -364191,6 +364922,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/346782"
+    },
+    {
+      "issue_id": "CVE-2026-86469",
+      "title": "CVE-2026-86469",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-86469"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394572"
     },
     {
       "issue_id": "CVE-2026-86520",
@@ -366470,7 +367216,7 @@
     {
       "issue_id": "CVE-2026-87862",
       "title": "CVE-2026-87862",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-87862"
       ],
@@ -366480,12 +367226,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-87863",
       "title": "CVE-2026-87863",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-87863"
       ],
@@ -366495,12 +367241,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-87864",
       "title": "CVE-2026-87864",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-87864"
       ],
@@ -366510,7 +367256,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-87865",
@@ -381275,11 +382021,37 @@
       "cves": [
         "CVE-2026-91403"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380037"
     },
@@ -384869,7 +385641,7 @@
     {
       "issue_id": "CVE-2026-92386",
       "title": "CVE-2026-92386",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-92386"
       ],
@@ -384879,12 +385651,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-92387",
       "title": "CVE-2026-92387",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-92387"
       ],
@@ -384894,12 +385666,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-92388",
       "title": "CVE-2026-92388",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-92388"
       ],
@@ -384909,12 +385681,12 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-92389",
       "title": "CVE-2026-92389",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-92389"
       ],
@@ -384924,7 +385696,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-92390",
@@ -384944,7 +385716,7 @@
     {
       "issue_id": "CVE-2026-92391",
       "title": "CVE-2026-92391",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-92391"
       ],
@@ -384954,7 +385726,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/367202"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394559"
     },
     {
       "issue_id": "CVE-2026-92392",
@@ -425816,6 +426588,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"27883\""
     },
     {
+      "issue_id": "UNK-47ca39677bde8383",
+      "title": "Fedora 45 : gimp (2026-e55621607b)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394560"
+    },
+    {
       "issue_id": "UNK-47db32828650e768",
       "title": "EVIS EXERA III COLONOVIDEOSCOPE — Device Reprocessing Problem",
       "priority": "P2",
@@ -428203,6 +428988,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0098-2026\""
+    },
+    {
+      "issue_id": "UNK-522b18cb3a70e0aa",
+      "title": "Microsoft Azure IoT C SDK Installed (Linux / Unix)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394595"
     },
     {
       "issue_id": "UNK-522ddc8b638b584c",
@@ -436716,6 +437514,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"30427\""
     },
     {
+      "issue_id": "UNK-752b6d1dcb5e52d4",
+      "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144"
+    },
+    {
       "issue_id": "UNK-752f35644b7ab9e2",
       "title": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use recall (Abbott Laboratories, Inc)",
       "priority": "P3",
@@ -444502,6 +445313,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-321-08.json"
     },
     {
+      "issue_id": "UNK-99a0c0a28471f8c9",
+      "title": "ZDI-CAN-35946: XWiki.org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-99afd72bdcccc07e",
       "title": "Mitsubishi Electric Multiple FA Engineering Software Products (Update E)",
       "priority": "P3",
@@ -446257,6 +447081,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": ""
+    },
+    {
+      "issue_id": "UNK-a19dffa78479a5ce",
+      "title": "One person, multiple records: The hidden cost of fragmented identity in healthcare",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.fiercehealthcare.com/sponsored/one-person-multiple-records-hidden-cost-fragmented-identity-healthcare"
     },
     {
       "issue_id": "UNK-a1b1800642d3b0ee",
@@ -453575,6 +454412,19 @@
       "canonical_link": "https://fortifiedhealthsecurity.com/blog/bias-an-overlooked-keystone-to-your-cybersecurity-program/"
     },
     {
+      "issue_id": "UNK-c0cb340dbfce976d",
+      "title": "ZDI-CAN-31704: Inductive Automation",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-c0cbed75f41aab30",
       "title": "ZDI-CAN-34538: UDisks",
       "priority": "P3",
@@ -455568,6 +456418,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-ca07ee3eb8a9b56d",
+      "title": "Microsoft Azure IoT C SDK Installed (Windows)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/394596"
     },
     {
       "issue_id": "UNK-ca0e2db3593d6301",
@@ -465087,6 +465950,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/"
+    },
+    {
+      "issue_id": "UNK-f2fb29b04009da04",
+      "title": "A Vulnerability in Microsoft Exchange Server Could Allow for Arbitrary Code Execution",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-exchange-server-could-allow-for-arbitrary-code-execution_2026-145"
     },
     {
       "issue_id": "UNK-f301907a66a81735",
