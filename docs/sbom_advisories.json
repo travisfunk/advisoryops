@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:26:20.075857+00:00",
-  "total_records": 19440,
-  "vendor_evidence_checked_at": "2026-12-09T20:26:04.658544+00:00",
-  "records_with_vendor_products": 8679,
-  "records_with_products": 9072,
+  "generated_at": "2026-12-10T22:24:56.875125+00:00",
+  "total_records": 19601,
+  "vendor_evidence_checked_at": "2026-12-10T22:24:40.587301+00:00",
+  "records_with_vendor_products": 8696,
+  "records_with_products": 9089,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -7351,6 +7351,29 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02"
+    },
+    {
+      "issue_id": "CVE-2005-1849",
+      "title": "CVE-2005-1849",
+      "priority": "P3",
+      "cves": [
+        "CVE-2005-1849"
+      ],
+      "vendor": "zlib",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Zlib Zlib"
+      ],
+      "product_vendors": [
+        {
+          "product": "Zlib Zlib",
+          "vendor": "zlib",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2005-1849"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
     },
     {
       "issue_id": "CVE-2005-2096",
@@ -70943,6 +70966,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/362899"
     },
     {
+      "issue_id": "CVE-2021-36380",
+      "title": "CVE-2021-36380",
+      "priority": "P2",
+      "cves": [
+        "CVE-2021-36380"
+      ],
+      "vendor": "sunhillo",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Sunhillo Sureline"
+      ],
+      "product_vendors": [
+        {
+          "product": "Sunhillo Sureline",
+          "vendor": "sunhillo",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-36380"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+    },
+    {
       "issue_id": "CVE-2021-36386",
       "title": "CVE-2021-36386",
       "priority": "P2",
@@ -105932,7 +105978,7 @@
     {
       "issue_id": "CVE-2023-4863",
       "title": "CVE-2023-4863",
-      "priority": "P1",
+      "priority": "P3",
       "cves": [
         "CVE-2023-4863"
       ],
@@ -106016,7 +106062,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-300-02"
+      "canonical_link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
     },
     {
       "issue_id": "CVE-2023-48788",
@@ -149477,7 +149523,7 @@
     {
       "issue_id": "CVE-2025-42884",
       "title": "CVE-2025-42884",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2025-42884"
       ],
@@ -160691,6 +160737,92 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322"
     },
     {
+      "issue_id": "CVE-2026-0342",
+      "title": "CVE-2026-0342",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "vendor": "Palo Alto Networks",
+      "kev_vendor": "Palo Alto Networks",
+      "kev_product": "PAN-OS",
+      "affected_products": [
+        "Paloaltonetworks Pa-1410",
+        "Paloaltonetworks Pa-1420",
+        "Paloaltonetworks Pa-3410",
+        "Paloaltonetworks Pa-3420",
+        "Paloaltonetworks Pa-3430",
+        "Paloaltonetworks Pa-3440",
+        "Paloaltonetworks Pa-410",
+        "Paloaltonetworks Pa-410R",
+        "Paloaltonetworks Pa-410R-5G",
+        "Paloaltonetworks Pa-415",
+        "Paloaltonetworks Pa-415-5G",
+        "Paloaltonetworks Pa-440",
+        "Paloaltonetworks Pa-445",
+        "Paloaltonetworks Pa-450",
+        "Paloaltonetworks Pa-450R",
+        "Paloaltonetworks Pa-450R-5G",
+        "Paloaltonetworks Pa-455",
+        "Paloaltonetworks Pa-455-5G",
+        "Paloaltonetworks Pa-455R-5G",
+        "Paloaltonetworks Pa-460",
+        "Paloaltonetworks Pa-501",
+        "Paloaltonetworks Pa-505",
+        "Paloaltonetworks Pa-510",
+        "Paloaltonetworks Pa-520",
+        "Paloaltonetworks Pa-540",
+        "Paloaltonetworks Pa-5410",
+        "Paloaltonetworks Pa-5420",
+        "Paloaltonetworks Pa-5430",
+        "Paloaltonetworks Pa-5440",
+        "Paloaltonetworks Pa-5445",
+        "Paloaltonetworks Pa-545-Poe",
+        "Paloaltonetworks Pa-5450",
+        "Paloaltonetworks Pa-550",
+        "Paloaltonetworks Pa-5540",
+        "Paloaltonetworks Pa-555-Poe",
+        "Paloaltonetworks Pa-5550",
+        "Paloaltonetworks Pa-5560",
+        "Paloaltonetworks Pa-5570",
+        "Paloaltonetworks Pa-5580",
+        "Paloaltonetworks Pa-560",
+        "Paloaltonetworks Pa-7500",
+        "Paloaltonetworks Pa-7500-Dpc-A",
+        "Paloaltonetworks Pan-Os",
+        "Paloaltonetworks Panorama M-200",
+        "Paloaltonetworks Panorama M-300",
+        "Paloaltonetworks Panorama M-500",
+        "Paloaltonetworks Panorama M-600",
+        "Paloaltonetworks Panorama M-700",
+        "Paloaltonetworks Prisma Access",
+        "Paloaltonetworks Vm-100",
+        "Paloaltonetworks Vm-300",
+        "Paloaltonetworks Vm-50",
+        "Paloaltonetworks Vm-500",
+        "Paloaltonetworks Vm-700"
+      ],
+      "product_vendors": [
+        {
+          "product": "PAN-OS",
+          "vendor": "Palo Alto Networks",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Paloaltonetworks Pan-Os",
+          "vendor": "paloaltonetworks",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+        },
+        {
+          "product": "Paloaltonetworks Prisma Access",
+          "vendor": "paloaltonetworks",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+    },
+    {
       "issue_id": "CVE-2026-0603",
       "title": "CVE-2026-0603",
       "priority": "P2",
@@ -167191,6 +167323,27 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/366006"
     },
     {
+      "issue_id": "CVE-2026-105519",
+      "title": "CVE-2026-105519",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "vendor": "Microsoft",
+      "kev_vendor": "Microsoft",
+      "kev_product": "Windows",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "Windows",
+          "vendor": "Microsoft",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    },
+    {
       "issue_id": "CVE-2026-105544",
       "title": "CVE-2026-105544 .NET VSTest Elevation of Privilege Vulnerability",
       "priority": "P3",
@@ -168611,6 +168764,21 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-195-04.json"
     },
     {
+      "issue_id": "CVE-2026-105819",
+      "title": "CVE-2026-105819",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-105819"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+    },
+    {
       "issue_id": "CVE-2026-105860",
       "title": "CVE-2026-105860",
       "priority": "P3",
@@ -168677,6 +168845,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381494"
+    },
+    {
+      "issue_id": "CVE-2026-106072",
+      "title": "CVE-2026-106072",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-106072"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
     },
     {
       "issue_id": "CVE-2026-106087",
@@ -174736,6 +174919,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/365501"
     },
     {
+      "issue_id": "CVE-2026-108985",
+      "title": "CVE-2026-108985",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-108985"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402810"
+    },
+    {
       "issue_id": "CVE-2026-109092",
       "title": "CVE-2026-109092",
       "priority": "P3",
@@ -175173,7 +175371,7 @@
     },
     {
       "issue_id": "CVE-2026-109475",
-      "title": "CVE-2026-109475 .NET Denial of Service Vulnerability",
+      "title": "CVE-2026-109475",
       "priority": "P3",
       "cves": [
         "CVE-2026-109475"
@@ -175182,17 +175380,19 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "microsoft .net"
+        "Apple Macos",
+        "Linux Linux Kernel",
+        "Microsoft .Net"
       ],
       "product_vendors": [
         {
-          "product": "microsoft .net",
+          "product": "Microsoft .Net",
           "vendor": "microsoft",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-109475"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109475"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402832"
     },
     {
       "issue_id": "CVE-2026-109476",
@@ -178800,6 +179000,75 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
+    },
+    {
+      "issue_id": "CVE-2026-112350",
+      "title": "CVE-2026-112350",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-112350"
+      ],
+      "vendor": "sunhillo",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Sunhillo Sureline"
+      ],
+      "product_vendors": [
+        {
+          "product": "Sunhillo Sureline",
+          "vendor": "sunhillo",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-112350"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+    },
+    {
+      "issue_id": "CVE-2026-112351",
+      "title": "CVE-2026-112351",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-112351"
+      ],
+      "vendor": "sunhillo",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Sunhillo Sureline"
+      ],
+      "product_vendors": [
+        {
+          "product": "Sunhillo Sureline",
+          "vendor": "sunhillo",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-112351"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+    },
+    {
+      "issue_id": "CVE-2026-112352",
+      "title": "CVE-2026-112352",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-112352"
+      ],
+      "vendor": "sunhillo",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Sunhillo Sureline"
+      ],
+      "product_vendors": [
+        {
+          "product": "Sunhillo Sureline",
+          "vendor": "sunhillo",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-112352"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
     },
     {
       "issue_id": "CVE-2026-112390",
@@ -187069,6 +187338,36 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118148"
     },
     {
+      "issue_id": "CVE-2026-118155",
+      "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-118155"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155"
+    },
+    {
+      "issue_id": "CVE-2026-118158",
+      "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-118158"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158"
+    },
+    {
       "issue_id": "CVE-2026-118174",
       "title": "CVE-2026-118174",
       "priority": "P2",
@@ -189241,11 +189540,19 @@
       "cves": [
         "CVE-2026-118743"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft copilot"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft copilot",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743"
     },
@@ -190510,6 +190817,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381494"
+    },
+    {
+      "issue_id": "CVE-2026-119676",
+      "title": "CVE-2026-119676",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-119676"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
     },
     {
       "issue_id": "CVE-2026-119741",
@@ -191865,6 +192187,21 @@
       "canonical_link": "https://www.tenable.com/plugins/ot/506508"
     },
     {
+      "issue_id": "CVE-2026-120992",
+      "title": "CVE-2026-120992",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-120992"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-02.json"
+    },
+    {
       "issue_id": "CVE-2026-121007",
       "title": "CVE-2026-121007",
       "priority": "P3",
@@ -192807,6 +193144,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/376796"
     },
     {
+      "issue_id": "CVE-2026-121991",
+      "title": "CVE-2026-121991",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-121991"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402818"
+    },
+    {
       "issue_id": "CVE-2026-122006",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-122006",
       "priority": "P3",
@@ -192895,6 +193247,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/376803"
+    },
+    {
+      "issue_id": "CVE-2026-122215",
+      "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-122215"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215"
     },
     {
       "issue_id": "CVE-2026-12249",
@@ -193246,6 +193613,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326509"
+    },
+    {
+      "issue_id": "CVE-2026-123004",
+      "title": "CVE-2026-123004",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-123004"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-02.json"
     },
     {
       "issue_id": "CVE-2026-123007",
@@ -194519,6 +194901,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/394594"
     },
     {
+      "issue_id": "CVE-2026-123867",
+      "title": "CVE-2026-123867",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-123867"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
+    },
+    {
       "issue_id": "CVE-2026-123872",
       "title": "CVE-2026-123872",
       "priority": "P2",
@@ -195463,6 +195860,66 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-404/"
+    },
+    {
+      "issue_id": "CVE-2026-125935",
+      "title": "CVE-2026-125935",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-125935"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+    },
+    {
+      "issue_id": "CVE-2026-125936",
+      "title": "CVE-2026-125936",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-125936"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+    },
+    {
+      "issue_id": "CVE-2026-125937",
+      "title": "CVE-2026-125937",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-125937"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+    },
+    {
+      "issue_id": "CVE-2026-125938",
+      "title": "CVE-2026-125938",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-125938"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
     },
     {
       "issue_id": "CVE-2026-126051",
@@ -197724,6 +198181,81 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381547"
     },
     {
+      "issue_id": "CVE-2026-126927",
+      "title": "CVE-2026-126927",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126927"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+    },
+    {
+      "issue_id": "CVE-2026-126928",
+      "title": "CVE-2026-126928",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126928"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+    },
+    {
+      "issue_id": "CVE-2026-126929",
+      "title": "CVE-2026-126929",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126929"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+    },
+    {
+      "issue_id": "CVE-2026-126930",
+      "title": "CVE-2026-126930",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126930"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+    },
+    {
+      "issue_id": "CVE-2026-126959",
+      "title": "CVE-2026-126959",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-126959"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/"
+    },
+    {
       "issue_id": "CVE-2026-126962",
       "title": "CVE-2026-126962",
       "priority": "P2",
@@ -198475,6 +199007,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/385248"
     },
     {
+      "issue_id": "CVE-2026-128145",
+      "title": "CVE-2026-128145",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-128145"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402831"
+    },
+    {
       "issue_id": "CVE-2026-128173",
       "title": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
       "priority": "P2",
@@ -198578,6 +199125,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://kb.cert.org/vuls/id/553437"
+    },
+    {
+      "issue_id": "CVE-2026-128881",
+      "title": "CVE-2026-128881",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-128881"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402822"
     },
     {
       "issue_id": "CVE-2026-12893",
@@ -199142,6 +199704,21 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03"
     },
     {
+      "issue_id": "CVE-2026-129747",
+      "title": "CVE-2026-129747",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-129747"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-01.json"
+    },
+    {
       "issue_id": "CVE-2026-1299",
       "title": "CVE-2026-1299",
       "priority": "P3",
@@ -199163,11 +199740,19 @@
       "cves": [
         "CVE-2026-129931"
       ],
-      "vendor": "",
+      "vendor": "mongodb",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "mongodb java driver"
+      ],
+      "product_vendors": [
+        {
+          "product": "mongodb java driver",
+          "vendor": "mongodb",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-129931"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484800"
     },
@@ -199178,11 +199763,19 @@
       "cves": [
         "CVE-2026-129933"
       ],
-      "vendor": "",
+      "vendor": "mongodb",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "mongodb java driver"
+      ],
+      "product_vendors": [
+        {
+          "product": "mongodb java driver",
+          "vendor": "mongodb",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-129933"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484803"
     },
@@ -199976,6 +200569,66 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/482168"
     },
     {
+      "issue_id": "CVE-2026-130807",
+      "title": "CVE-2026-130807",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130807"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402825"
+    },
+    {
+      "issue_id": "CVE-2026-130825",
+      "title": "CVE-2026-130825",
+      "priority": "P1",
+      "cves": [
+        "CVE-2026-130825"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+    },
+    {
+      "issue_id": "CVE-2026-130826",
+      "title": "CVE-2026-130826",
+      "priority": "P1",
+      "cves": [
+        "CVE-2026-130826"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+    },
+    {
+      "issue_id": "CVE-2026-130827",
+      "title": "CVE-2026-130827",
+      "priority": "P1",
+      "cves": [
+        "CVE-2026-130827"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+    },
+    {
       "issue_id": "CVE-2026-13084",
       "title": "CVE-2026-13084",
       "priority": "P3",
@@ -200012,6 +200665,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-632/"
+    },
+    {
+      "issue_id": "CVE-2026-130902",
+      "title": "CVE-2026-130902",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-130902"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402816"
     },
     {
       "issue_id": "CVE-2026-130932",
@@ -200357,8 +201025,25 @@
       "vendor": "Cisco",
       "kev_vendor": "Cisco",
       "kev_product": "Secure Email Gateway",
-      "affected_products": [],
+      "affected_products": [
+        "Cisco Asyncos",
+        "Cisco Secure Email Gateway C190",
+        "Cisco Secure Email Gateway C195",
+        "Cisco Secure Email Gateway C390",
+        "Cisco Secure Email Gateway C395",
+        "Cisco Secure Email Gateway C690",
+        "Cisco Secure Email Gateway C690X",
+        "Cisco Secure Email Gateway C695",
+        "Cisco Secure Email Gateway Virtual Appliance C100V",
+        "Cisco Secure Email Gateway Virtual Appliance C300V",
+        "Cisco Secure Email Gateway Virtual Appliance C600V"
+      ],
       "product_vendors": [
+        {
+          "product": "Cisco Asyncos",
+          "vendor": "cisco",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+        },
         {
           "product": "Secure Email Gateway",
           "vendor": "Cisco",
@@ -200758,12 +201443,24 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "Perl Perl"
+        "Perl Perl",
+        "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+        "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware"
       ],
       "product_vendors": [
         {
           "product": "Perl Perl",
           "vendor": "perl",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-13221"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-13221"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware",
+          "vendor": "siemens",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-13221"
         }
       ],
@@ -200773,7 +201470,7 @@
     {
       "issue_id": "CVE-2026-132224",
       "title": "CVE-2026-132224",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-132224"
       ],
@@ -200820,6 +201517,141 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review/"
+    },
+    {
+      "issue_id": "CVE-2026-132569",
+      "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-132569"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569"
+    },
+    {
+      "issue_id": "CVE-2026-132570",
+      "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132570"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570"
+    },
+    {
+      "issue_id": "CVE-2026-132571",
+      "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132571"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571"
+    },
+    {
+      "issue_id": "CVE-2026-132572",
+      "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-132572"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572"
+    },
+    {
+      "issue_id": "CVE-2026-132573",
+      "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132573"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573"
+    },
+    {
+      "issue_id": "CVE-2026-132575",
+      "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-132575"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575"
+    },
+    {
+      "issue_id": "CVE-2026-132576",
+      "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132576"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576"
+    },
+    {
+      "issue_id": "CVE-2026-132577",
+      "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132577"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577"
+    },
+    {
+      "issue_id": "CVE-2026-132578",
+      "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-132578"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578"
     },
     {
       "issue_id": "CVE-2026-13268",
@@ -201127,6 +201959,66 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
     },
     {
+      "issue_id": "CVE-2026-133284",
+      "title": "CVE-2026-133284",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-133284"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402828"
+    },
+    {
+      "issue_id": "CVE-2026-133296",
+      "title": "CVE-2026-133296",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-133296"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402828"
+    },
+    {
+      "issue_id": "CVE-2026-133298",
+      "title": "CVE-2026-133298",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-133298"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402828"
+    },
+    {
+      "issue_id": "CVE-2026-133299",
+      "title": "CVE-2026-133299",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-133299"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402828"
+    },
+    {
       "issue_id": "CVE-2026-1333",
       "title": "CVE-2026-1333",
       "priority": "P2",
@@ -201156,11 +202048,19 @@
       "cves": [
         "CVE-2026-133300"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft azure center for sap solutions"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft azure center for sap solutions",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300"
     },
@@ -202075,7 +202975,7 @@
     {
       "issue_id": "CVE-2026-134624",
       "title": "CVE-2026-134624",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-134624"
       ],
@@ -202154,6 +203054,21 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
     },
     {
+      "issue_id": "CVE-2026-134908",
+      "title": "CVE-2026-134908",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-134908"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-01.json"
+    },
+    {
       "issue_id": "CVE-2026-13506",
       "title": "CVE-2026-13506",
       "priority": "P3",
@@ -202187,6 +203102,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/345808"
+    },
+    {
+      "issue_id": "CVE-2026-135118",
+      "title": "CVE-2026-135118",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135118"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402809"
     },
     {
       "issue_id": "CVE-2026-135177",
@@ -202400,7 +203330,7 @@
     },
     {
       "issue_id": "CVE-2026-135317",
-      "title": "CVE-2026-135317 Windows App Client for Windows Desktop Information Disclosure Vulnerability",
+      "title": "CVE-2026-135317",
       "priority": "P3",
       "cves": [
         "CVE-2026-135317"
@@ -202810,6 +203740,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/374771"
     },
     {
+      "issue_id": "CVE-2026-136558",
+      "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-136558"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+    },
+    {
+      "issue_id": "CVE-2026-136581",
+      "title": "CVE-2026-136581",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-136581"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402828"
+    },
+    {
       "issue_id": "CVE-2026-136716",
       "title": "CVE-2026-136716",
       "priority": "P0",
@@ -202859,6 +203819,49 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/445121"
+    },
+    {
+      "issue_id": "CVE-2026-136817",
+      "title": "CVE-2026-136817",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-136817"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/"
+    },
+    {
+      "issue_id": "CVE-2026-136858",
+      "title": "CVE-2026-136858",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "vendor": "JetBrains",
+      "kev_vendor": "JetBrains",
+      "kev_product": "TeamCity",
+      "affected_products": [
+        "Jetbrains Teamcity"
+      ],
+      "product_vendors": [
+        {
+          "product": "Jetbrains Teamcity",
+          "vendor": "jetbrains",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+        },
+        {
+          "product": "TeamCity",
+          "vendor": "JetBrains",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
     {
       "issue_id": "CVE-2026-13697",
@@ -203328,6 +204331,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-137827",
+      "title": "CVE-2026-137827",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-137827"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402823"
+    },
+    {
       "issue_id": "CVE-2026-13783",
       "title": "CVE-2026-13783",
       "priority": "P3",
@@ -203776,6 +204794,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-138018",
+      "title": "CVE-2026-138018",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-138018"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/"
+    },
+    {
       "issue_id": "CVE-2026-13802",
       "title": "CVE-2026-13802",
       "priority": "P3",
@@ -203797,6 +204830,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-138020",
+      "title": "CVE-2026-138020",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-138020"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/"
+    },
+    {
+      "issue_id": "CVE-2026-138022",
+      "title": "CVE-2026-138022",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-138022"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/"
     },
     {
       "issue_id": "CVE-2026-13803",
@@ -205625,6 +206688,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-138782",
+      "title": "CVE-2026-138782",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-138782"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402814"
+    },
+    {
+      "issue_id": "CVE-2026-138785",
+      "title": "CVE-2026-138785",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-138785"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402812"
     },
     {
       "issue_id": "CVE-2026-13879",
@@ -208375,6 +209468,21 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913"
     },
     {
+      "issue_id": "CVE-2026-139917",
+      "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-139917"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917"
+    },
+    {
       "issue_id": "CVE-2026-13992",
       "title": "CVE-2026-13992",
       "priority": "P3",
@@ -208397,6 +209505,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-139921",
+      "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-139921"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921"
     },
     {
       "issue_id": "CVE-2026-13993",
@@ -208423,6 +209546,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-139933",
+      "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-139933"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
     },
     {
       "issue_id": "CVE-2026-139934",
@@ -208772,6 +209910,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140061",
+      "title": "CVE-2026-140061",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140061"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/"
+    },
+    {
       "issue_id": "CVE-2026-14007",
       "title": "CVE-2026-14007",
       "priority": "P3",
@@ -208938,6 +210091,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140137",
+      "title": "CVE-2026-140137",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140137"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/"
+    },
+    {
       "issue_id": "CVE-2026-14014",
       "title": "CVE-2026-14014",
       "priority": "P3",
@@ -208959,6 +210127,81 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-140140",
+      "title": "CVE-2026-140140",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140140"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/"
+    },
+    {
+      "issue_id": "CVE-2026-140141",
+      "title": "CVE-2026-140141",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140141"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1230/"
+    },
+    {
+      "issue_id": "CVE-2026-140143",
+      "title": "CVE-2026-140143",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140143"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/"
+    },
+    {
+      "issue_id": "CVE-2026-140146",
+      "title": "CVE-2026-140146",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140146"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1232/"
+    },
+    {
+      "issue_id": "CVE-2026-140149",
+      "title": "CVE-2026-140149",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140149"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1233/"
     },
     {
       "issue_id": "CVE-2026-14015",
@@ -208985,6 +210228,66 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140151",
+      "title": "CVE-2026-140151",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140151"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1234/"
+    },
+    {
+      "issue_id": "CVE-2026-140154",
+      "title": "CVE-2026-140154",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140154"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1235/"
+    },
+    {
+      "issue_id": "CVE-2026-140157",
+      "title": "CVE-2026-140157",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140157"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1236/"
+    },
+    {
+      "issue_id": "CVE-2026-140158",
+      "title": "CVE-2026-140158",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140158"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/"
+    },
+    {
       "issue_id": "CVE-2026-14016",
       "title": "CVE-2026-14016",
       "priority": "P3",
@@ -209008,6 +210311,66 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140161",
+      "title": "CVE-2026-140161",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140161"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1238/"
+    },
+    {
+      "issue_id": "CVE-2026-140164",
+      "title": "CVE-2026-140164",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140164"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1239/"
+    },
+    {
+      "issue_id": "CVE-2026-140167",
+      "title": "CVE-2026-140167",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140167"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/"
+    },
+    {
+      "issue_id": "CVE-2026-140169",
+      "title": "CVE-2026-140169",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140169"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/"
+    },
+    {
       "issue_id": "CVE-2026-14017",
       "title": "CVE-2026-14017",
       "priority": "P3",
@@ -209029,6 +210392,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-140172",
+      "title": "CVE-2026-140172",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140172"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/"
+    },
+    {
+      "issue_id": "CVE-2026-140178",
+      "title": "CVE-2026-140178",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140178"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/"
     },
     {
       "issue_id": "CVE-2026-14018",
@@ -209070,6 +210463,36 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
     },
     {
+      "issue_id": "CVE-2026-140185",
+      "title": "CVE-2026-140185",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140185"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/"
+    },
+    {
+      "issue_id": "CVE-2026-140188",
+      "title": "CVE-2026-140188",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140188"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/"
+    },
+    {
       "issue_id": "CVE-2026-14019",
       "title": "CVE-2026-14019",
       "priority": "P3",
@@ -209093,6 +210516,51 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140192",
+      "title": "CVE-2026-140192",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-140192"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/"
+    },
+    {
+      "issue_id": "CVE-2026-140195",
+      "title": "CVE-2026-140195",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140195"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/"
+    },
+    {
+      "issue_id": "CVE-2026-140198",
+      "title": "CVE-2026-140198",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140198"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/"
+    },
+    {
       "issue_id": "CVE-2026-14020",
       "title": "CVE-2026-14020",
       "priority": "P3",
@@ -209114,6 +210582,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-140208",
+      "title": "CVE-2026-140208",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-140208"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/"
     },
     {
       "issue_id": "CVE-2026-14021",
@@ -211376,6 +212859,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-141128",
+      "title": "CVE-2026-141128",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141128"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402830"
+    },
+    {
       "issue_id": "CVE-2026-14113",
       "title": "CVE-2026-14113",
       "priority": "P3",
@@ -211398,6 +212896,51 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
+    },
+    {
+      "issue_id": "CVE-2026-141132",
+      "title": "CVE-2026-141132",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141132"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402830"
+    },
+    {
+      "issue_id": "CVE-2026-141133",
+      "title": "CVE-2026-141133",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141133"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402830"
+    },
+    {
+      "issue_id": "CVE-2026-141135",
+      "title": "CVE-2026-141135",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-141135"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402830"
     },
     {
       "issue_id": "CVE-2026-14114",
@@ -212609,6 +214152,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/394565"
     },
     {
+      "issue_id": "CVE-2026-142466",
+      "title": "CVE-2026-142466",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142466"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-06.json"
+    },
+    {
       "issue_id": "CVE-2026-14257",
       "title": "CVE-2026-14257",
       "priority": "P3",
@@ -212671,12 +214229,31 @@
       "vendor": "Microsoft",
       "kev_vendor": "Microsoft",
       "kev_product": ".NET Framework",
-      "affected_products": [],
+      "affected_products": [
+        "Microsoft .Net Framework",
+        "Microsoft Windows 10 1607",
+        "Microsoft Windows 10 1809",
+        "Microsoft Windows 10 21H2",
+        "Microsoft Windows 10 22H2",
+        "Microsoft Windows 11 24H2",
+        "Microsoft Windows 11 25H2",
+        "Microsoft Windows 11 26H1",
+        "Microsoft Windows 11 26H2",
+        "Microsoft Windows Server 2016",
+        "Microsoft Windows Server 2019",
+        "Microsoft Windows Server 2022",
+        "Microsoft Windows Server 2025"
+      ],
       "product_vendors": [
         {
           "product": ".NET Framework",
           "vendor": "Microsoft",
           "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Microsoft .Net Framework",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
         }
       ],
       "affected_versions": [],
@@ -213188,6 +214765,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-143938",
+      "title": "CVE-2026-143938",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143938"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
+    },
+    {
       "issue_id": "CVE-2026-14394",
       "title": "Chromium: CVE-2026-14394 Use after free in V8",
       "priority": "P3",
@@ -213209,6 +214801,66 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-14394"
+    },
+    {
+      "issue_id": "CVE-2026-143941",
+      "title": "CVE-2026-143941",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143941"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
+    },
+    {
+      "issue_id": "CVE-2026-143942",
+      "title": "CVE-2026-143942",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143942"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
+    },
+    {
+      "issue_id": "CVE-2026-143943",
+      "title": "CVE-2026-143943",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143943"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
+    },
+    {
+      "issue_id": "CVE-2026-143946",
+      "title": "CVE-2026-143946",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-143946"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402829"
     },
     {
       "issue_id": "CVE-2026-14395",
@@ -214183,19 +215835,32 @@
     {
       "issue_id": "CVE-2026-144435",
       "title": "CVE-2026-144435",
-      "priority": "P1",
+      "priority": "P0",
       "cves": [
         "CVE-2026-144435"
       ],
       "vendor": "F5",
       "kev_vendor": "F5",
       "kev_product": "AI Guardrails and Red Team",
-      "affected_products": [],
+      "affected_products": [
+        "F5 Ai Guardrails",
+        "F5 Ai Red Team"
+      ],
       "product_vendors": [
         {
           "product": "AI Guardrails and Red Team",
           "vendor": "F5",
           "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "F5 Ai Guardrails",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+        },
+        {
+          "product": "F5 Ai Red Team",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
         }
       ],
       "affected_versions": [],
@@ -214537,21 +216202,73 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709"
     },
     {
+      "issue_id": "CVE-2026-145711",
+      "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145711"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711"
+    },
+    {
+      "issue_id": "CVE-2026-145712",
+      "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145712"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712"
+    },
+    {
+      "issue_id": "CVE-2026-145713",
+      "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145713"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713"
+    },
+    {
       "issue_id": "CVE-2026-145717",
       "title": "CVE-2026-145717",
-      "priority": "P1",
+      "priority": "P0",
       "cves": [
         "CVE-2026-145717"
       ],
       "vendor": "F5",
       "kev_vendor": "F5",
       "kev_product": "BIG-IP APM",
-      "affected_products": [],
+      "affected_products": [
+        "F5 Big-Ip Access Policy Manager"
+      ],
       "product_vendors": [
         {
           "product": "BIG-IP APM",
           "vendor": "F5",
           "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "F5 Big-Ip Access Policy Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
         }
       ],
       "affected_versions": [],
@@ -215092,6 +216809,46 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/325337"
     },
     {
+      "issue_id": "CVE-2026-147577",
+      "title": "CVE-2026-147577",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "vendor": "Fortinet",
+      "kev_vendor": "Fortinet",
+      "kev_product": "FortiAnalyzer and FortiManager",
+      "affected_products": [
+        "Fortinet Fortianalyzer",
+        "Fortinet Fortianalyzer Cloud",
+        "Fortinet Fortimanager"
+      ],
+      "product_vendors": [
+        {
+          "product": "FortiAnalyzer and FortiManager",
+          "vendor": "Fortinet",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Fortinet Fortianalyzer",
+          "vendor": "fortinet",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        },
+        {
+          "product": "Fortinet Fortianalyzer Cloud",
+          "vendor": "fortinet",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        },
+        {
+          "product": "Fortinet Fortimanager",
+          "vendor": "fortinet",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    },
+    {
       "issue_id": "CVE-2026-14758",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-14758",
       "priority": "P3",
@@ -215531,6 +217288,81 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/474619"
+    },
+    {
+      "issue_id": "CVE-2026-149719",
+      "title": "CVE-2026-149719",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149719"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/"
+    },
+    {
+      "issue_id": "CVE-2026-149720",
+      "title": "CVE-2026-149720",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149720"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/"
+    },
+    {
+      "issue_id": "CVE-2026-149721",
+      "title": "CVE-2026-149721",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149721"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1254/"
+    },
+    {
+      "issue_id": "CVE-2026-149722",
+      "title": "CVE-2026-149722",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149722"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/"
+    },
+    {
+      "issue_id": "CVE-2026-149743",
+      "title": "CVE-2026-149743",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149743"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/"
     },
     {
       "issue_id": "CVE-2026-14978",
@@ -232267,6 +234099,40 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23760"
     },
     {
+      "issue_id": "CVE-2026-23871",
+      "title": "CVE-2026-23871",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "vendor": "Meta Platforms",
+      "kev_vendor": "Meta Platforms",
+      "kev_product": "WhatsApp",
+      "affected_products": [
+        "Whatsapp Whatsapp",
+        "Whatsapp Whatsapp Business"
+      ],
+      "product_vendors": [
+        {
+          "product": "WhatsApp",
+          "vendor": "Meta Platforms",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Whatsapp Whatsapp",
+          "vendor": "whatsapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+        },
+        {
+          "product": "Whatsapp Whatsapp Business",
+          "vendor": "whatsapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
       "issue_id": "CVE-2026-2399",
       "title": "CVE-2026-2399",
       "priority": "P3",
@@ -236833,6 +238699,59 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/322849"
     },
     {
+      "issue_id": "CVE-2026-28920",
+      "title": "CVE-2026-28920",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-28920"
+      ],
+      "vendor": "apple",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Apple Ipados",
+        "Apple Iphone Os",
+        "Apple Macos",
+        "Apple Tvos",
+        "Apple Visionos",
+        "Apple Watchos"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Ipados",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        },
+        {
+          "product": "Apple Iphone Os",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        },
+        {
+          "product": "Apple Macos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        },
+        {
+          "product": "Apple Tvos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        },
+        {
+          "product": "Apple Visionos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        },
+        {
+          "product": "Apple Watchos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-28920"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+    },
+    {
       "issue_id": "CVE-2026-28942",
       "title": "CVE-2026-28942",
       "priority": "P3",
@@ -237641,6 +239560,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://kb.cert.org/vuls/id/777338"
+    },
+    {
+      "issue_id": "CVE-2026-30656",
+      "title": "CVE-2026-30656",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-30656"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/402815"
     },
     {
       "issue_id": "CVE-2026-3081",
@@ -280553,25 +282487,57 @@
     {
       "issue_id": "CVE-2026-52910",
       "title": "CVE-2026-52910",
-      "priority": "P2",
+      "priority": "P0",
       "cves": [
         "CVE-2026-52910"
       ],
-      "vendor": "linux",
-      "kev_vendor": "",
-      "kev_product": "",
+      "vendor": "Linux",
+      "kev_vendor": "Linux",
+      "kev_product": "Kernel",
       "affected_products": [
-        "Linux Linux Kernel"
+        "Linux Linux Kernel",
+        "Redhat Enterprise Linux",
+        "Siemens Simatic S7-1500 Cpu 1518-4 Pn\\/Dp Mfp",
+        "Siemens Simatic S7-1500 Cpu 1518-4 Pn\\/Dp Mfp Firmware",
+        "Siemens Simatic S7-1500 Cpu 1518F-4 Pn\\/Dp Mfp",
+        "Siemens Simatic S7-1500 Cpu 1518F-4 Pn\\/Dp Mfp Firmware",
+        "Siemens Simatic S7-1500 Tm Mfp",
+        "Siemens Simatic S7-1500 Tm Mfp Firmware"
       ],
       "product_vendors": [
+        {
+          "product": "Kernel",
+          "vendor": "Linux",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
         {
           "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        },
+        {
+          "product": "Redhat Enterprise Linux",
+          "vendor": "redhat",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        },
+        {
+          "product": "Siemens Simatic S7-1500 Cpu 1518-4 Pn\\/Dp Mfp Firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        },
+        {
+          "product": "Siemens Simatic S7-1500 Cpu 1518F-4 Pn\\/Dp Mfp Firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        },
+        {
+          "product": "Siemens Simatic S7-1500 Tm Mfp Firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11"
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
     },
     {
       "issue_id": "CVE-2026-52911",
@@ -292840,15 +294806,22 @@
     {
       "issue_id": "CVE-2026-56164",
       "title": "CVE-2026-56164",
-      "priority": "P1",
+      "priority": "P0",
       "cves": [
         "CVE-2026-56164"
       ],
       "vendor": "Microsoft",
       "kev_vendor": "Microsoft",
       "kev_product": "SharePoint Server",
-      "affected_products": [],
+      "affected_products": [
+        "Microsoft Sharepoint Server"
+      ],
       "product_vendors": [
+        {
+          "product": "Microsoft Sharepoint Server",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-56164"
+        },
         {
           "product": "SharePoint Server",
           "vendor": "Microsoft",
@@ -295843,12 +297816,24 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "Perl Perl"
+        "Perl Perl",
+        "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+        "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware"
       ],
       "product_vendors": [
         {
           "product": "Perl Perl",
           "vendor": "perl",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-57432"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-57432"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware",
+          "vendor": "siemens",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-57432"
         }
       ],
@@ -295944,7 +297929,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1185/"
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/"
     },
     {
       "issue_id": "CVE-2026-57479",
@@ -295959,7 +297944,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1186/"
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/"
     },
     {
       "issue_id": "CVE-2026-5768",
@@ -332588,11 +334573,19 @@
       "cves": [
         "CVE-2026-69515"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft azure portal"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft azure portal",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-69515"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515"
     },
@@ -351920,7 +353913,7 @@
     {
       "issue_id": "CVE-2026-76466",
       "title": "CVE-2026-76466",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-76466"
       ],
@@ -362226,12 +364219,24 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "Perl Perl"
+        "Perl Perl",
+        "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+        "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware"
       ],
       "product_vendors": [
         {
           "product": "Perl Perl",
           "vendor": "perl",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-8376"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518-4 pn/dp mfp firmware",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-8376"
+        },
+        {
+          "product": "siemens simatic s7-1500 cpu 1518f-4 pn/dp mfp firmware",
+          "vendor": "siemens",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-8376"
         }
       ],
@@ -384140,6 +386145,21 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-265-02.json"
     },
     {
+      "issue_id": "CVE-2026-91031",
+      "title": "CVE-2026-91031",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-91031"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+    },
+    {
       "issue_id": "CVE-2026-9108",
       "title": "CVE-2026-9108",
       "priority": "P2",
@@ -399298,11 +401318,19 @@
       "cves": [
         "CVE-2026-96749"
       ],
-      "vendor": "",
+      "vendor": "mongodb",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "mongodb python driver"
+      ],
+      "product_vendors": [
+        {
+          "product": "mongodb python driver",
+          "vendor": "mongodb",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-96749"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/473577"
     },
@@ -415178,6 +417206,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-03588b4edd672b56",
+      "title": "ZDI-CAN-37843: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-039fb64e4af5108d",
       "title": "Edan Diagnostics — Brand Name: EDAN\nProduct Name: Patient Monitor\nModel/Catalog Number: elite V5, e",
       "priority": "P1",
@@ -415769,6 +417810,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.imdrf.org/news-events/consultation-clinical-evidence-ivd-medical-devices-definitions-and-principles-performance-evaluation"
+    },
+    {
+      "issue_id": "UNK-05e76c0fc4a7d7a8",
+      "title": "ZDI-CAN-36423: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-05f47023f2ae8743",
@@ -417884,6 +419938,19 @@
       "canonical_link": "https://blog.talosintelligence.com/microsoft-adobe-apple-and-foxit-vulnerabilities/"
     },
     {
+      "issue_id": "UNK-0fefdcb287b39675",
+      "title": "ZDI-CAN-36760: FreeBSD",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-0ff12f14c2161469",
       "title": "Edan Diagnostics — Brand Name: EDAN\r\nProduct Name: Vital Signs Monitor\r\nModel/Catalog Number: iM3s,",
       "priority": "P1",
@@ -418990,6 +421057,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://asimily.com/blog/navigating-the-2026-hipaa-security-rule-changes-what-network-segmentation-requirements-mean-for-healthcare-iot-security/"
+    },
+    {
+      "issue_id": "UNK-14e0c1a2eff1b21c",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
     },
     {
       "issue_id": "UNK-14e4575699f48d01",
@@ -422212,6 +424292,19 @@
       "canonical_link": "https://www.ncsc.gov.uk/blogs/when-cyber-attacks-happen-helping-organisations-recover"
     },
     {
+      "issue_id": "UNK-2381e33cc61274e6",
+      "title": "ZDI-CAN-36443: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-2397f6097404046a",
       "title": "Savannah lwIP SMTP client",
       "priority": "P3",
@@ -423520,6 +425613,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-2a925212fe6a0fb7",
+      "title": "ZDI-CAN-34512: LG",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-2aaf1da2b09eae40",
       "title": "Fedora 44 : mingw-gstreamer1 / mingw-gstreamer1-plugins-bad-free / etc (2026-d5e9ea2b8c)",
       "priority": "P3",
@@ -424427,6 +426533,19 @@
       "canonical_link": "https://www.nist.gov/blogs/cybersecurity-insights/securing-water-and-wastewater-operational-technology-environments"
     },
     {
+      "issue_id": "UNK-2eb124a2de1ec13a",
+      "title": "ZDI-CAN-36643: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-2eb5d11ee1929a9f",
       "title": "Fedora 45 : GraphicsMagick / ImageMagick / OpenImageIO / OpenImageIO2.5 / etc (2026-823e06dfcf)",
       "priority": "P3",
@@ -425013,6 +427132,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325078"
+    },
+    {
+      "issue_id": "UNK-30bcff3c67d65a3d",
+      "title": "ZDI-CAN-37688: Dell",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-30d857d74b055c57",
@@ -427767,6 +429899,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"99957\""
     },
     {
+      "issue_id": "UNK-3d3237ce32ca1237",
+      "title": "ZDI-CAN-34514: LG",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-3d398af730084ae9",
       "title": "Cyber Security Advisory - BnR APROL SSH service vulnerable to Terrapin attack",
       "priority": "P3",
@@ -428488,6 +430633,19 @@
       "canonical_link": "https://research.checkpoint.com/2026/thus-spoke-the-gentlemen/"
     },
     {
+      "issue_id": "UNK-41a6cd8fd08fe528",
+      "title": "ZDI-CAN-36529: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-41be31677d76dd6d",
       "title": "Detector And Alarm, Arrhythmia recall (General Electric Medical Systems Information Technology)",
       "priority": "P1",
@@ -428527,6 +430685,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-41eead5ce6b42fdc",
+      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/"
     },
     {
       "issue_id": "UNK-41f96e6cfeedd381",
@@ -429026,6 +431197,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
+      "issue_id": "UNK-4401419150e5ff0e",
+      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-153"
     },
     {
       "issue_id": "UNK-4401934babcf1307",
@@ -431590,6 +433774,19 @@
       "canonical_link": "https://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2021/76691r-eng.php"
     },
     {
+      "issue_id": "UNK-4fc14b13dc3d5fdd",
+      "title": "ZDI-CAN-36690: Linux",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-4fcab5077325c1ee",
       "title": "Fedora 45 : kryoptic / mir / rust-ashpd / rust-busd / rust-gtk4-macros / etc (2026-bc3a541ebd)",
       "priority": "P3",
@@ -432235,6 +434432,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325771"
+    },
+    {
+      "issue_id": "UNK-52832036e7b1daa0",
+      "title": "ZDI-CAN-33495: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-529a537faced70f1",
@@ -435395,6 +437605,19 @@
       "canonical_link": "https://www.bioworld.com/articles/731875-children-overlooked-as-pediatric-innovation-struggles-for-funding"
     },
     {
+      "issue_id": "UNK-5f1a6f960cbb3da0",
+      "title": "ZDI-CAN-37844: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-5f23fd51ea4e9f56",
       "title": "Fedora 44 : python3.15 (2026-1419522981)",
       "priority": "P3",
@@ -436181,6 +438404,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-244-06.json"
     },
     {
+      "issue_id": "UNK-62167c9de22e1946",
+      "title": "Nextgen Healthcare Mirth Connect (Update A)",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json"
+    },
+    {
       "issue_id": "UNK-623ab41ed5347360",
       "title": "ZDI-CAN-33843: Medixant",
       "priority": "P3",
@@ -436754,6 +438990,19 @@
       "canonical_link": "https://research.checkpoint.com/2026/4th-may-threat-intelligence-report/"
     },
     {
+      "issue_id": "UNK-649110132fc07dcd",
+      "title": "ZDI-CAN-36230: Linux",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-6495ecfa08a4400c",
       "title": "CD70-directed radiotheranostics for clear cell renal cell carcinoma",
       "priority": "P3",
@@ -437246,6 +439495,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/303358"
+    },
+    {
+      "issue_id": "UNK-6650893afb7ca663",
+      "title": "ZDI-CAN-33685: Meta",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-665673fdc09e8683",
@@ -441495,6 +443757,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/380813"
     },
     {
+      "issue_id": "UNK-792e872b1ffbd9a7",
+      "title": "ZDI-CAN-36816: MariaDB",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-7932235fccf58eb0",
       "title": "I turned my Moto Razr into a tiny workstation - and wrote this entire story on it",
       "priority": "P3",
@@ -441703,6 +443978,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-028"
+    },
+    {
+      "issue_id": "UNK-79f340fa8d60f8fa",
+      "title": "ZDI-CAN-36769: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-79fa0ea3b46cdd73",
@@ -442034,6 +444322,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381521"
     },
     {
+      "issue_id": "UNK-7b82e22995ae3bbc",
+      "title": "ZDI-CAN-38303: Adobe",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-7b84540b391265c4",
       "title": "Fedora 43 : composer (2026-3017b1bec1)",
       "priority": "P3",
@@ -442183,6 +444484,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"26080\""
     },
     {
+      "issue_id": "UNK-7c064be222b3044f",
+      "title": "ZDI-CAN-37827: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-7c1a9a563b2e9e12",
       "title": "ZDI-CAN-32599: Adobe",
       "priority": "P3",
@@ -442222,6 +444536,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-7c387fbefae51419",
+      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json"
     },
     {
       "issue_id": "UNK-7c3a0312e5745302",
@@ -442356,6 +444683,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=7PAA020125&LanguageCode=en&DocumentPartId=&Action=Launch"
+    },
+    {
+      "issue_id": "UNK-7d2b8b9b617bd346",
+      "title": "ZDI-CAN-32879: LibreOffice",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-7d4f136855c7449c",
@@ -442596,6 +444936,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"90160\""
+    },
+    {
+      "issue_id": "UNK-7e47bcf0dfcb143c",
+      "title": "ZDI-CAN-36724: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-7e5dbccb17b6e125",
@@ -442862,6 +445215,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"93736\""
+    },
+    {
+      "issue_id": "UNK-7f825682dbc23c10",
+      "title": "ZDI-CAN-33506: Unraid",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-7f90172d915c760c",
@@ -443734,6 +446100,19 @@
       "canonical_link": "https://isc.sans.edu/diary/rss/33400"
     },
     {
+      "issue_id": "UNK-83ae1ea36bbfee4d",
+      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/"
+    },
+    {
       "issue_id": "UNK-83b6e7d589c75b58",
       "title": "2919069-2008-00379",
       "priority": "P2",
@@ -444139,6 +446518,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.fiercehealthcare.com/resource/2026-2027-top-10-heor-trends"
+    },
+    {
+      "issue_id": "UNK-858b480e8f03675a",
+      "title": "ZDI-CAN-36687: Linux",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-8598d2680068197f",
@@ -445943,6 +448335,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-8c6996dfdee68383",
+      "title": "ZDI-CAN-32998: Parallels",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-8c7dfea21eb14feb",
       "title": "Debian dla-4966 : heif-gdk-pixbuf - security update",
       "priority": "P3",
@@ -446125,6 +448530,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-8d874175d6aaaf07",
+      "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
     },
     {
       "issue_id": "UNK-8d9c3aed164b442f",
@@ -446452,6 +448870,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A4462&LanguageCode=en&DocumentPartId=PDF&Action=Launch"
+    },
+    {
+      "issue_id": "UNK-8f4a07e80a25addc",
+      "title": "ZDI-CAN-32863: LibreOffice",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-8f4c82916ba4fde8",
@@ -447255,6 +449686,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/06/29/chromium-extension-uses-airelated-branding-redirect-browser-search/"
+    },
+    {
+      "issue_id": "UNK-9307ca3066dc0d7d",
+      "title": "ZDI-CAN-33336: Linux",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-9310e803f746b054",
@@ -449895,6 +452339,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"97879\""
     },
     {
+      "issue_id": "UNK-9ec2e90fc2f72157",
+      "title": "ZDI-CAN-35587: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-9eccdba806af1103",
       "title": "Unity Linux 20.1070e Security Update: firefox (UTSA-2026-154023)",
       "priority": "P3",
@@ -451789,6 +454246,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-a741919852a217c1",
+      "title": "ZDI-CAN-33815: Oracle",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-a74546d058450b6a",
       "title": "ZDI-CAN-35234: Tencent",
       "priority": "P3",
@@ -451813,6 +454283,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-029"
+    },
+    {
+      "issue_id": "UNK-a751cadba849e16d",
+      "title": "ZDI-CAN-34513: LG",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-a75ba88f05dec569",
@@ -456278,6 +458761,19 @@
       "canonical_link": "https://www.bioworld.com/articles/727223-crescom-wins-fda-clearance-for-bone-analysis"
     },
     {
+      "issue_id": "UNK-b963e021bfa52760",
+      "title": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-152"
+    },
+    {
       "issue_id": "UNK-b9646e10150bb1d2",
       "title": "Medical Device Supply Chain Security: What to Know",
       "priority": "P3",
@@ -458616,6 +461112,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-c3f8e44c3aa4a236",
+      "title": "ZDI-CAN-34218: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-c416eb063c8619fe",
       "title": "ZDI-CAN-34282: Foxit",
       "priority": "P3",
@@ -460804,6 +463313,19 @@
       "canonical_link": ""
     },
     {
+      "issue_id": "UNK-cdee5427b745c8e3",
+      "title": "ZDI-CAN-35578: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-cdf3a5d238d3516f",
       "title": "ZDI-CAN-38156: VMware",
       "priority": "P3",
@@ -461196,6 +463718,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-cf68411c3be3d555",
+      "title": "ZDI-CAN-37829: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-cf84357b6dc6a6fd",
       "title": "ZDI-CAN-32666: Foxit",
       "priority": "P3",
@@ -461317,6 +463852,19 @@
     {
       "issue_id": "UNK-d038a20bcaf072ad",
       "title": "ZDI-CAN-33213: KiCad",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-d039ce3c9a8ebc3b",
+      "title": "ZDI-CAN-35169: NVIDIA",
       "priority": "P3",
       "cves": [],
       "vendor": "",
@@ -461800,6 +464348,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0015-2018\""
+    },
+    {
+      "issue_id": "UNK-d2957984df8449d5",
+      "title": "ZDI-CAN-36597: LibreOffice",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-d299b3e3a5665b77",
@@ -463741,6 +466302,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2025.html"
+    },
+    {
+      "issue_id": "UNK-dbe6e302a66a1ffc",
+      "title": "ZDI-CAN-37845: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-dbfcf0601288611d",
@@ -466141,6 +468715,19 @@
       "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=4TLB000837&LanguageCode=en&DocumentPartId=&Action=Launch"
     },
     {
+      "issue_id": "UNK-e5a717924a772757",
+      "title": "ZDI-CAN-36358: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-e5cdf353dfba8ad3",
       "title": "Vendor Incidents Affected 85% of Healthcare Practices in the Past 12 Months",
       "priority": "P3",
@@ -466569,6 +469156,19 @@
     {
       "issue_id": "UNK-e76c1caeabb0fbb3",
       "title": "ZDI-CAN-36579: Meta",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-e76d947479211f7e",
+      "title": "ZDI-CAN-37848: NVIDIA",
       "priority": "P3",
       "cves": [],
       "vendor": "",
@@ -468332,6 +470932,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-edeb38ff0ecbfb69",
+      "title": "ZDI-CAN-36360: X.Org",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-ee008e163e0a94a1",
       "title": "ZDI-CAN-28445: Digilent",
       "priority": "P3",
@@ -468747,6 +471360,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-eff98bc0fd856d7a",
+      "title": "ZDI-CAN-37831: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-effc11cb71531f8a",
       "title": "26231: Roche Diagnostics Corp.",
       "priority": "P3",
@@ -468838,6 +471464,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.darkreading.com/vulnerabilities-threats/max-severity-ssrf-flaw-sonicwall-sma-devices-under-attack"
+    },
+    {
+      "issue_id": "UNK-f07013292d744cba",
+      "title": "Time slipping away to reconcile stopgap US spending bills",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.bioworld.com/articles/735806-time-slipping-away-to-reconcile-stopgap-us-spending-bills"
     },
     {
       "issue_id": "UNK-f081f22df84da523",
@@ -469773,6 +472412,19 @@
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2023.html"
     },
     {
+      "issue_id": "UNK-f3fcfc71a5891199",
+      "title": "ZDI-CAN-35367: Adobe",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-f420f25bbb8712db",
       "title": "Siemens Desigo CC family",
       "priority": "P3",
@@ -470397,6 +473049,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": ""
+    },
+    {
+      "issue_id": "UNK-f634758106a6f178",
+      "title": "ZDI-CAN-36590: LibreOffice",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-f640fadd127b8075",
@@ -472219,6 +474884,19 @@
       "canonical_link": "https://www.securitymagazine.com/articles/100837-product-spotlight-on-access-control"
     },
     {
+      "issue_id": "UNK-fc4b202726b64c4f",
+      "title": "ZDI-CAN-36748: Linux",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-fc60e479964338a8",
       "title": "UAT-10147: Chinese-speaking adversary integrates agentic AI into post-compromise operations",
       "priority": "P3",
@@ -472539,6 +475217,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-fde79f46bf1276c1",
+      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses"
+    },
+    {
       "issue_id": "UNK-fdefb408f62ff66e",
       "title": "Mitsubishi Electric MELSOFT Update Manager SW1DND-UDM-M",
       "priority": "P3",
@@ -472608,6 +475299,19 @@
     {
       "issue_id": "UNK-fe4347be920150b1",
       "title": "ZDI-CAN-36601: S44 Energy",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-fe4e2962a3e9abcd",
+      "title": "ZDI-CAN-36737: X.Org",
       "priority": "P3",
       "cves": [],
       "vendor": "",
