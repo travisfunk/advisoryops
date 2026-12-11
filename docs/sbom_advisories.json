@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T22:24:56.875125+00:00",
-  "total_records": 19601,
-  "vendor_evidence_checked_at": "2026-12-10T22:24:40.587301+00:00",
-  "records_with_vendor_products": 8696,
-  "records_with_products": 9089,
+  "generated_at": "2026-12-11T23:24:04.134501+00:00",
+  "total_records": 19697,
+  "vendor_evidence_checked_at": "2026-12-11T23:23:30.041557+00:00",
+  "records_with_vendor_products": 8704,
+  "records_with_products": 9097,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -91842,7 +91842,7 @@
     {
       "issue_id": "CVE-2023-25914",
       "title": "CVE-2023-25914",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2023-25914"
       ],
@@ -91871,7 +91871,7 @@
     {
       "issue_id": "CVE-2023-25915",
       "title": "CVE-2023-25915",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2023-25915"
       ],
@@ -110128,6 +110128,30 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-24-151-02"
     },
     {
+      "issue_id": "CVE-2024-12847",
+      "title": "CVE-2024-12847",
+      "priority": "P2",
+      "cves": [
+        "CVE-2024-12847"
+      ],
+      "vendor": "netgear",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Netgear Dgn1000",
+        "Netgear Dgn1000 Firmware"
+      ],
+      "product_vendors": [
+        {
+          "product": "Netgear Dgn1000 Firmware",
+          "vendor": "netgear",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-12847"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://isc.sans.edu/diary/rss/33604"
+    },
+    {
       "issue_id": "CVE-2024-12909",
       "title": "CVE-2024-12909",
       "priority": "P1",
@@ -110636,6 +110660,29 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a"
+    },
+    {
+      "issue_id": "CVE-2024-20289",
+      "title": "Cisco NX-OS OS Command Injection (CVE-2024-20289)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-20289"
+      ],
+      "vendor": "cisco",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Cisco Nx-Os"
+      ],
+      "product_vendors": [
+        {
+          "product": "Cisco Nx-Os",
+          "vendor": "cisco",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-20289"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506552"
     },
     {
       "issue_id": "CVE-2024-20329",
@@ -118523,7 +118570,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/346776"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403734"
     },
     {
       "issue_id": "CVE-2024-36881",
@@ -149389,7 +149436,7 @@
     {
       "issue_id": "CVE-2025-41450",
       "title": "CVE-2025-41450",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2025-41450"
       ],
@@ -166439,7 +166486,7 @@
     {
       "issue_id": "CVE-2026-103406",
       "title": "CVE-2026-103406",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-103406"
       ],
@@ -167332,8 +167379,81 @@
       "vendor": "Microsoft",
       "kev_vendor": "Microsoft",
       "kev_product": "Windows",
-      "affected_products": [],
+      "affected_products": [
+        "Microsoft Windows 10 1607",
+        "Microsoft Windows 10 1809",
+        "Microsoft Windows 10 21H2",
+        "Microsoft Windows 10 22H2",
+        "Microsoft Windows 11 24H2",
+        "Microsoft Windows 11 25H2",
+        "Microsoft Windows 11 26H1",
+        "Microsoft Windows 11 26H2",
+        "Microsoft Windows Server 2016",
+        "Microsoft Windows Server 2019",
+        "Microsoft Windows Server 2022",
+        "Microsoft Windows Server 2025"
+      ],
       "product_vendors": [
+        {
+          "product": "Microsoft Windows 10 1607",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 10 1809",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 10 21H2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 10 22H2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 11 24H2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 11 25H2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 11 26H1",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows 11 26H2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows Server 2016",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows Server 2019",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows Server 2022",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
+        {
+          "product": "Microsoft Windows Server 2025",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        },
         {
           "product": "Windows",
           "vendor": "Microsoft",
@@ -168776,7 +168896,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-105860",
@@ -177770,8 +177890,7 @@
       "kev_vendor": "Google",
       "kev_product": "Brotli",
       "affected_products": [
-        "7-Zip P7Zip",
-        "7-zip-project p7zip-zstd",
+        "7-Zip-Project P7Zip-Zstd",
         "Andybalholm Brotli",
         "Anthropic Bun",
         "Apache Arrow",
@@ -177836,12 +177955,7 @@
       ],
       "product_vendors": [
         {
-          "product": "7-Zip P7Zip",
-          "vendor": "7-zip",
-          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-        },
-        {
-          "product": "7-zip-project p7zip-zstd",
+          "product": "7-Zip-Project P7Zip-Zstd",
           "vendor": "7-zip-project",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
         },
@@ -179022,7 +179136,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-112351",
@@ -179045,7 +179159,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-112352",
@@ -179068,7 +179182,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-112390",
@@ -190831,7 +190945,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-119741",
@@ -192199,7 +192313,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-02.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
     },
     {
       "issue_id": "CVE-2026-121007",
@@ -193249,6 +193363,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/376803"
     },
     {
+      "issue_id": "CVE-2026-122187",
+      "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-122187"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187"
+    },
+    {
       "issue_id": "CVE-2026-122215",
       "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
       "priority": "P2",
@@ -193627,7 +193756,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-02.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
     },
     {
       "issue_id": "CVE-2026-123007",
@@ -195753,6 +195882,21 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568"
     },
     {
+      "issue_id": "CVE-2026-125590",
+      "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-125590"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590"
+    },
+    {
       "issue_id": "CVE-2026-12562",
       "title": "CVE-2026-12562",
       "priority": "P3",
@@ -195874,7 +196018,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     },
     {
       "issue_id": "CVE-2026-125936",
@@ -195889,7 +196033,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     },
     {
       "issue_id": "CVE-2026-125937",
@@ -195904,7 +196048,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     },
     {
       "issue_id": "CVE-2026-125938",
@@ -195919,7 +196063,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     },
     {
       "issue_id": "CVE-2026-126051",
@@ -196184,6 +196328,21 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
     },
     {
+      "issue_id": "CVE-2026-126522",
+      "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-126522"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522"
+    },
+    {
       "issue_id": "CVE-2026-12659",
       "title": "CVE-2026-12659",
       "priority": "P3",
@@ -196257,6 +196416,29 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/379998"
+    },
+    {
+      "issue_id": "CVE-2026-126835",
+      "title": "CVE-2026-126835",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-126835"
+      ],
+      "vendor": "mongodb",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Mongodb Node.Js Driver"
+      ],
+      "product_vendors": [
+        {
+          "product": "Mongodb Node.Js Driver",
+          "vendor": "mongodb",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126835"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403833"
     },
     {
       "issue_id": "CVE-2026-126840",
@@ -198193,7 +198375,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     },
     {
       "issue_id": "CVE-2026-126928",
@@ -198208,7 +198390,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     },
     {
       "issue_id": "CVE-2026-126929",
@@ -198223,7 +198405,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     },
     {
       "issue_id": "CVE-2026-126930",
@@ -198238,7 +198420,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     },
     {
       "issue_id": "CVE-2026-126959",
@@ -198539,6 +198721,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380000"
+    },
+    {
+      "issue_id": "CVE-2026-127148",
+      "title": "Schneider Electric Modicon Controllers Out-of-Bounds Write (CVE-2026-127148)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-127148"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506553"
     },
     {
       "issue_id": "CVE-2026-127280",
@@ -199716,7 +199913,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-01.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
     },
     {
       "issue_id": "CVE-2026-1299",
@@ -200586,47 +200783,107 @@
     {
       "issue_id": "CVE-2026-130825",
       "title": "CVE-2026-130825",
-      "priority": "P1",
+      "priority": "P2",
       "cves": [
         "CVE-2026-130825"
       ],
-      "vendor": "",
+      "vendor": "Mindray",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "Mindray TE5",
+        "Mindray TE7",
+        "Mindray TE7 Max"
+      ],
+      "product_vendors": [
+        {
+          "product": "Mindray TE5",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7 Max",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        }
+      ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
     },
     {
       "issue_id": "CVE-2026-130826",
       "title": "CVE-2026-130826",
-      "priority": "P1",
+      "priority": "P2",
       "cves": [
         "CVE-2026-130826"
       ],
-      "vendor": "",
+      "vendor": "Mindray",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "Mindray TE5",
+        "Mindray TE7",
+        "Mindray TE7 Max"
+      ],
+      "product_vendors": [
+        {
+          "product": "Mindray TE5",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7 Max",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        }
+      ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
     },
     {
       "issue_id": "CVE-2026-130827",
       "title": "CVE-2026-130827",
-      "priority": "P1",
+      "priority": "P2",
       "cves": [
         "CVE-2026-130827"
       ],
-      "vendor": "",
+      "vendor": "Mindray",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "Mindray TE5",
+        "Mindray TE7",
+        "Mindray TE7 Max"
+      ],
+      "product_vendors": [
+        {
+          "product": "Mindray TE5",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        },
+        {
+          "product": "Mindray TE7 Max",
+          "vendor": "Mindray",
+          "source": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        }
+      ],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
     },
     {
       "issue_id": "CVE-2026-13084",
@@ -201933,7 +202190,7 @@
     {
       "issue_id": "CVE-2026-133275",
       "title": "CVE-2026-133275",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133275"
       ],
@@ -202067,7 +202324,7 @@
     {
       "issue_id": "CVE-2026-133303",
       "title": "CVE-2026-133303",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133303"
       ],
@@ -202095,7 +202352,7 @@
     {
       "issue_id": "CVE-2026-133311",
       "title": "CVE-2026-133311",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133311"
       ],
@@ -202123,7 +202380,7 @@
     {
       "issue_id": "CVE-2026-133323",
       "title": "CVE-2026-133323",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133323"
       ],
@@ -202151,7 +202408,7 @@
     {
       "issue_id": "CVE-2026-133324",
       "title": "CVE-2026-133324",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133324"
       ],
@@ -202232,7 +202489,7 @@
     {
       "issue_id": "CVE-2026-133469",
       "title": "CVE-2026-133469",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-133469"
       ],
@@ -203066,7 +203323,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-01.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
     },
     {
       "issue_id": "CVE-2026-13506",
@@ -209995,6 +210252,27 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-140097",
+      "title": "CVE-2026-140097",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "vendor": "Vite",
+      "kev_vendor": "Vite",
+      "kev_product": "Vite",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "Vite",
+          "vendor": "Vite",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
+    {
       "issue_id": "CVE-2026-14010",
       "title": "CVE-2026-14010",
       "priority": "P3",
@@ -214107,6 +214385,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/394571"
     },
     {
+      "issue_id": "CVE-2026-142234",
+      "title": "CVE-2026-142234",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142234"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403773"
+    },
+    {
       "issue_id": "CVE-2026-14227",
       "title": "CVE-2026-14227",
       "priority": "P3",
@@ -214164,7 +214457,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-06.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
     },
     {
       "issue_id": "CVE-2026-14257",
@@ -214242,7 +214535,11 @@
         "Microsoft Windows Server 2016",
         "Microsoft Windows Server 2019",
         "Microsoft Windows Server 2022",
-        "Microsoft Windows Server 2025"
+        "Microsoft Windows Server 2025",
+        "Siemens Desigo Cc",
+        "Siemens Sipass",
+        "Siemens Siport",
+        "Siemens Siveillance Video"
       ],
       "product_vendors": [
         {
@@ -214253,6 +214550,26 @@
         {
           "product": "Microsoft .Net Framework",
           "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "product": "Siemens Desigo Cc",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "product": "Siemens Sipass",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "product": "Siemens Siport",
+          "vendor": "siemens",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "product": "Siemens Siveillance Video",
+          "vendor": "siemens",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
         }
       ],
@@ -215833,6 +216150,29 @@
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363"
     },
     {
+      "issue_id": "CVE-2026-144406",
+      "title": "CVE-2026-144406",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144406"
+      ],
+      "vendor": "intlify",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Intlify Vue-I18N"
+      ],
+      "product_vendors": [
+        {
+          "product": "Intlify Vue-I18N",
+          "vendor": "intlify",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-144406"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403845"
+    },
+    {
       "issue_id": "CVE-2026-144435",
       "title": "CVE-2026-144435",
       "priority": "P0",
@@ -217350,6 +217690,171 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/"
     },
     {
+      "issue_id": "CVE-2026-149724",
+      "title": "CVE-2026-149724",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149724"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1256/"
+    },
+    {
+      "issue_id": "CVE-2026-149725",
+      "title": "CVE-2026-149725",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149725"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1257/"
+    },
+    {
+      "issue_id": "CVE-2026-149726",
+      "title": "CVE-2026-149726",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149726"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1258/"
+    },
+    {
+      "issue_id": "CVE-2026-149727",
+      "title": "CVE-2026-149727",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149727"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1259/"
+    },
+    {
+      "issue_id": "CVE-2026-149728",
+      "title": "CVE-2026-149728",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149728"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1260/"
+    },
+    {
+      "issue_id": "CVE-2026-149729",
+      "title": "CVE-2026-149729",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149729"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/"
+    },
+    {
+      "issue_id": "CVE-2026-149730",
+      "title": "CVE-2026-149730",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149730"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/"
+    },
+    {
+      "issue_id": "CVE-2026-149731",
+      "title": "CVE-2026-149731",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149731"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/"
+    },
+    {
+      "issue_id": "CVE-2026-149733",
+      "title": "CVE-2026-149733",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149733"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/"
+    },
+    {
+      "issue_id": "CVE-2026-149734",
+      "title": "CVE-2026-149734",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-149734"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/"
+    },
+    {
+      "issue_id": "CVE-2026-149741",
+      "title": "CVE-2026-149741",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149741"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/"
+    },
+    {
       "issue_id": "CVE-2026-149743",
       "title": "CVE-2026-149743",
       "priority": "P2",
@@ -217363,6 +217868,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/"
+    },
+    {
+      "issue_id": "CVE-2026-149744",
+      "title": "CVE-2026-149744",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-149744"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/"
     },
     {
       "issue_id": "CVE-2026-14978",
@@ -244912,7 +245432,7 @@
     {
       "issue_id": "CVE-2026-3219",
       "title": "CVE-2026-3219",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-3219"
       ],
@@ -244922,7 +245442,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/323246"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403735"
     },
     {
       "issue_id": "CVE-2026-32201",
@@ -263677,7 +264197,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/346776"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403734"
     },
     {
       "issue_id": "CVE-2026-4541",
@@ -365848,7 +366368,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/374768"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403719"
     },
     {
       "issue_id": "CVE-2026-84307",
@@ -366123,7 +366643,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/350829"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403737"
     },
     {
       "issue_id": "CVE-2026-84446",
@@ -386157,7 +386677,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+      "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
       "issue_id": "CVE-2026-9108",
@@ -401874,6 +402394,36 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/482653"
     },
     {
+      "issue_id": "CVE-2026-97037",
+      "title": "CVE-2026-97037",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97037"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403762"
+    },
+    {
+      "issue_id": "CVE-2026-97040",
+      "title": "CVE-2026-97040",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97040"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403718"
+    },
+    {
       "issue_id": "CVE-2026-97041",
       "title": "CVE-2026-97041",
       "priority": "P3",
@@ -401887,6 +402437,96 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484384"
+    },
+    {
+      "issue_id": "CVE-2026-97044",
+      "title": "CVE-2026-97044",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97044"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403837"
+    },
+    {
+      "issue_id": "CVE-2026-97047",
+      "title": "CVE-2026-97047",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97047"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403777"
+    },
+    {
+      "issue_id": "CVE-2026-97048",
+      "title": "CVE-2026-97048",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97048"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403765"
+    },
+    {
+      "issue_id": "CVE-2026-97049",
+      "title": "CVE-2026-97049",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97049"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403832"
+    },
+    {
+      "issue_id": "CVE-2026-97050",
+      "title": "CVE-2026-97050",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97050"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403772"
+    },
+    {
+      "issue_id": "CVE-2026-97053",
+      "title": "CVE-2026-97053",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-97053"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403836"
     },
     {
       "issue_id": "CVE-2026-9712",
@@ -413464,6 +414104,21 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484389"
     },
     {
+      "issue_id": "CVE-2026-99362",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-99362)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-99362"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506555"
+    },
+    {
       "issue_id": "CVE-2026-99367",
       "title": "CVE-2026-99367",
       "priority": "P3",
@@ -416536,6 +417191,19 @@
       "canonical_link": "https://www.ncsc.gov.uk/collection/myncsc-help-centre/vms-myncsc"
     },
     {
+      "issue_id": "UNK-00d25e0be8d3281c",
+      "title": "Nucleus CI632 Profile Plus with Slim Modiolar Electrode — Appropriate Device Problem Term/Code Not Available",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-00eac1c4a96f72fe",
       "title": "Fedora 43 : roundcubemail (2026-821349f438)",
       "priority": "P3",
@@ -417193,6 +417861,19 @@
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-088"
     },
     {
+      "issue_id": "UNK-0335a153940687ce",
+      "title": "Precision Spectra — Inappropriate/Inadequate Shock/Stimulation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-03452dc64dde0237",
       "title": "ZDI-CAN-34495: Clam AntiVirus",
       "priority": "P3",
@@ -417360,6 +418041,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/330051"
+    },
+    {
+      "issue_id": "UNK-045839e21fe2c93b",
+      "title": "Dynon SkyView HDX EFIS",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-03.json"
     },
     {
       "issue_id": "UNK-045921c907542e32",
@@ -417639,6 +418333,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-038"
+    },
+    {
+      "issue_id": "UNK-0555ee8210b737f3",
+      "title": "ZDI-CAN-37836: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-056209e122b74e4c",
@@ -418154,6 +418861,19 @@
       "canonical_link": "https://asimily.com/blog/unlocking-connected-device-visibility-with-asimily/"
     },
     {
+      "issue_id": "UNK-07313ff254cff1ac",
+      "title": "Bardex® All-Silicone Foley Catheter — Material Rupture",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-074f28046f4c7156",
       "title": "ZDI-CAN-33415: Autodesk",
       "priority": "P3",
@@ -418561,6 +419281,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-938/"
+    },
+    {
+      "issue_id": "UNK-08e3279b439bda7c",
+      "title": "MEDLINE — Key or Button Unresponsive/not Working",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-08ebb63d568ea6f3",
@@ -420555,6 +421288,19 @@
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-004"
     },
     {
+      "issue_id": "UNK-1257a6dacc4caf02",
+      "title": "Octrode Lead Kit, 60cm Length — Migration",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-126b0f72cec40c7b",
       "title": "Philips IntelliSpace Cardiovascular (ISCV)",
       "priority": "P3",
@@ -422052,6 +422798,19 @@
       "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/07/16/least-privilege-for-ai-agents-identity-access-and-tool-binding/"
     },
     {
+      "issue_id": "UNK-1931692c0034f051",
+      "title": "A Vulnerability in Palo Alto Networks PAN-OS Could Allow for Denial of Service",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service_2026-156"
+    },
+    {
       "issue_id": "UNK-1937e0837b58a729",
       "title": "Schneider Electric NetBotz 5 750/755",
       "priority": "P3",
@@ -422717,6 +423476,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-1c71a7250ae03077",
+      "title": "Vercise Gevia¿ — Inappropriate/Inadequate Shock/Stimulation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-1c75cb0546933868",
@@ -424424,6 +425196,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-24495b1870bb79a8",
+      "title": "EVIS EXERA II ULTRASONIC BRONCHOFIBERVIDEOSCOPE — Material Fragmentation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-244cac9ebaf6ec79",
       "title": "Edan Diagnostics — Brand Name: EDAN\r\nProduct Name: Telemetry Transmitter\r\nModel/Catalog Number: iT2",
       "priority": "P1",
@@ -425756,6 +426541,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-2b3ee18b01d551b7",
+      "title": "PowerPort M.R.I. Implantable Port, ChronoFlex Single-Lumen, 8F — Fracture",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-2b3fc4448b8fbbba",
@@ -427424,6 +428222,19 @@
       "canonical_link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
     },
     {
+      "issue_id": "UNK-322c75133738e696",
+      "title": "ZDI-CAN-36919: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-3242f127eb143441",
       "title": "CISO Brief August 2026: Cybersecurity Threat Recap & Key Insights",
       "priority": "P3",
@@ -427689,6 +428500,19 @@
       "issue_id": "UNK-33986407554a0f82",
       "title": "2954323-2020-02928",
       "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
+      "issue_id": "UNK-33a6e9452784b431",
+      "title": "t:slim X2 Insulin Pump with Control-IQ Technology — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P1",
       "cves": [],
       "vendor": "",
       "kev_vendor": "",
@@ -428741,6 +429565,19 @@
       "canonical_link": "https://asimily.com/blog/why-healthcare-is-prime-target-for-cyberattacks/"
     },
     {
+      "issue_id": "UNK-388fdd57eef4373f",
+      "title": "EVIS LUCERA ULTRASOUND GASTROVIDEOSCOPE — Material Separation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-3890d2c075fceadf",
       "title": "MiniMed 780G OUS System BLE Connect 3.0 mmol/L — Circuit Failure",
       "priority": "P2",
@@ -429092,6 +429929,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2021/76707r-eng.php"
+    },
+    {
+      "issue_id": "UNK-39ff2303380b21dd",
+      "title": "MEDLINE — Fluid/Blood Leak",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-3a025cf53f27644c",
@@ -429780,6 +430630,19 @@
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0025-2025\""
     },
     {
+      "issue_id": "UNK-3cbc609aa99b15c0",
+      "title": "Sungrow Logger1000A",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-04.json"
+    },
+    {
       "issue_id": "UNK-3cc0b64bf6a06343",
       "title": "ZDI-CAN-28695: Apple",
       "priority": "P3",
@@ -429988,6 +430851,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-3d96a3c08be02786",
+      "title": "Alaris System — Device Sensing Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-3d97993370f3d950",
@@ -430566,6 +431442,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"26388\""
+    },
+    {
+      "issue_id": "UNK-4152f343e4af6724",
+      "title": "Implanted Port — Device Appears to Trigger Rejection",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-4169dede9beaa630",
@@ -431396,6 +432285,19 @@
       "canonical_link": "https://compliancejunction.com/22-healthcare-organizations-ransomware-increased-patient-mortality/"
     },
     {
+      "issue_id": "UNK-44aaa1a98447f38b",
+      "title": "Systerel S2OPC",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-06.json"
+    },
+    {
       "issue_id": "UNK-44df949eb36d414a",
       "title": "Helping small businesses with free, hands-on cyber consultancy",
       "priority": "P3",
@@ -432188,6 +433090,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-4936cae439203132",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-01.json"
     },
     {
       "issue_id": "UNK-493c023cd98edbc8",
@@ -433430,6 +434345,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-4e6ea06e985c14a9",
+      "title": "VISERA CYSTO-NEPHRO VIDEOSCOPE — Material Deformation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-4e823eea72233953",
       "title": "Pulmonary inflammation unveils three severe pneumonia subtypes",
       "priority": "P3",
@@ -433508,6 +434436,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/enforcement.json?search=recall_number:\"Z-0133-2022\""
+    },
+    {
+      "issue_id": "UNK-4edb60b2a7bfaeba",
+      "title": "EVIS LUCERA ULTRASOUND GASTROVIDEOSCOPE — Material Fragmentation",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-4ee5b15c6a87cf86",
@@ -433798,6 +434739,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325102"
+    },
+    {
+      "issue_id": "UNK-4fd0a129171bed4a",
+      "title": "GORE® TAG® Thoracic Branch Endoprosthesis — Difficult to Remove",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-4fd45e494b02548d",
@@ -434218,6 +435172,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"26366\""
+    },
+    {
+      "issue_id": "UNK-51507bea0223cad1",
+      "title": "Cyber Security Notification - ABB Ability™ OPTIMAX® NGINX2Root",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=4JXD000128&LanguageCode=en&DocumentPartId=&Action=Launch"
     },
     {
       "issue_id": "UNK-516ba83010d4f896",
@@ -439523,6 +440490,19 @@
       "canonical_link": "https://www.fiercehealthcare.com/premium/webinar/1381878"
     },
     {
+      "issue_id": "UNK-665af5362c1fbd61",
+      "title": "Medline — Loose or Intermittent Connection",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-666b251abde6cef6",
       "title": "WolfSSL, GeoVision, VTK vulnerabilities",
       "priority": "P3",
@@ -439534,6 +440514,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://blog.talosintelligence.com/wolfssl-vulnerabilities/"
+    },
+    {
+      "issue_id": "UNK-667515d9f6cc8826",
+      "title": "Alaris System — Break",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-66949c97ea341f7b",
@@ -439820,6 +440813,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/394393"
+    },
+    {
+      "issue_id": "UNK-6849dece15c3a473",
+      "title": "ZDI-CAN-38777: Git",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-684d5e2bbbc51545",
@@ -441370,6 +442376,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-035-06.json"
     },
     {
+      "issue_id": "UNK-6e70ec91454fe107",
+      "title": "SENSOR MMT-7040A GUARDIAN4 5PK US — Incorrect, Inadequate or Imprecise Result or Readings",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-6e75ba3fab4c08d7",
       "title": "Cyber Security Advisory - Busch-Welcome® 2 wire Door opener actuator by default in compatibility mode",
       "priority": "P3",
@@ -441775,6 +442794,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-197-02.json"
     },
     {
+      "issue_id": "UNK-702279e8c66ea7b5",
+      "title": "Unknown NGP — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-7023a462040fc628",
       "title": "Siemens Engineering Platforms",
       "priority": "P3",
@@ -441799,6 +442831,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/was/115274"
+    },
+    {
+      "issue_id": "UNK-706c4088eeba2760",
+      "title": "PowerPort ClearVUE isp Implantable Port, ChronoFlex Single-Lumen, 8F — Device Appears to Trigger Rejection",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-70802729b5fb11ae",
@@ -442290,6 +443335,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/394407"
+    },
+    {
+      "issue_id": "UNK-72547c912446652b",
+      "title": "ZDI-CAN-36926: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-727920a3bc1fcf7f",
@@ -443179,6 +444237,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-7668d068c5ec522f",
+      "title": "MiniMed 780G US System BLE Connect 3.0 mg/dL — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-768fe353c08cead1",
@@ -444802,6 +445873,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/385873"
+    },
+    {
+      "issue_id": "UNK-7dbbf56299d3c6cf",
+      "title": "ZDI-CAN-37838: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-7dc6dc65f91e76dd",
@@ -446985,6 +448069,19 @@
       "canonical_link": ""
     },
     {
+      "issue_id": "UNK-86e824e58c630aba",
+      "title": "Pump MMT-1886 780G OUS BLE Pump mg/dL — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-8701b6d824fe06ee",
       "title": "Product spotlight on mobile solutions",
       "priority": "P3",
@@ -448413,6 +449510,19 @@
       "canonical_link": "https://www.bioworld.com/articles/734985-68ganym-184-improves-imaging-of-cxcr4-positive-tumors"
     },
     {
+      "issue_id": "UNK-8cf3fb64a4ddc791",
+      "title": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155"
+    },
+    {
       "issue_id": "UNK-8d107f833aea3506",
       "title": "ENDOEYE FLEX DEFLECTABLE VIDEOSCOPE — Residue After Decontamination",
       "priority": "P2",
@@ -448924,6 +450034,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-347-05.json"
     },
     {
+      "issue_id": "UNK-8f70da72b7545cce",
+      "title": "GORE® TAG® Thoracic Branch Endoprosthesis — Difficult to Advance",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-8f7204bd5e9aecdc",
       "title": "Fedora 43 : mysql9.7 (2026-a8e910e972)",
       "priority": "P3",
@@ -449212,6 +450335,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-125"
+    },
+    {
+      "issue_id": "UNK-90d7e05670306e2c",
+      "title": "GORE® TAG® Thoracic Branch Endoprosthesis — Positioning Failure",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-90e028aa02de0c76",
@@ -451796,6 +452932,19 @@
       "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/10/06/ciso-perspectives-on-managing-vulnerability-risks-in-the-age-of-ai/"
     },
     {
+      "issue_id": "UNK-9c571b945e82023d",
+      "title": "MEDLINE — Material Twisted/Bent",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-9c6c1ddf1d4b53c9",
       "title": "Fedora 44 : rust-hickory-net / rust-hickory-proto / rust-hickory-resolver (2026-3c1acd5a65)",
       "priority": "P3",
@@ -451928,6 +453077,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"35077\""
+    },
+    {
+      "issue_id": "UNK-9d0addb35e8ed555",
+      "title": "ZDI-CAN-37839: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-9d0b16b65999054e",
@@ -452229,6 +453391,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2023.html"
+    },
+    {
+      "issue_id": "UNK-9e8bcd861a6a6c62",
+      "title": "EVIS LUCERA ELITE BRONCHOVIDEOSCOPE — No Display/Image",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-9e9f622b7d75e701",
@@ -453153,6 +454328,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.compliancejunction.com/new-guidance-on-securing-iot-devices-published-by-nist/"
+    },
+    {
+      "issue_id": "UNK-a28d5ab3aae7c7ad",
+      "title": "PENTARAY NAV — Obstruction of Flow",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-a2a3af3ade97f02e",
@@ -454415,6 +455603,19 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/445372"
     },
     {
+      "issue_id": "UNK-a7bb1bb95a284f35",
+      "title": "PureWick Flex Female External Catheter — Fluid/Blood Leak",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-a7be577bc01463d9",
       "title": "HUGO TM RAS — Break",
       "priority": "P2",
@@ -454863,6 +456064,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-a948e3ce9ace727c",
+      "title": "AIRWAY MOBILESCOPE — Communication or Transmission Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-a96e492d66eb1993",
@@ -457988,6 +459202,19 @@
       "canonical_link": ""
     },
     {
+      "issue_id": "UNK-b62856826e83777a",
+      "title": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154"
+    },
+    {
       "issue_id": "UNK-b62c1d5d0b6be971",
       "title": "Draegar Medical Systems, Inc. — Omega Systems\n\nThese devices are intended to be used in the environment where pa",
       "priority": "P2",
@@ -459846,6 +461073,19 @@
       "canonical_link": "https://asimily.com/blog/post-quantum-cryptography-iot-ot-devices/"
     },
     {
+      "issue_id": "UNK-be36b01e34471f94",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://isc.sans.edu/diary/rss/33616"
+    },
+    {
       "issue_id": "UNK-be397552896e3dd6",
       "title": "TANDEM MOBI INSULIN PUMP WITH CONTROL-IQ+ TECHNOLOGY — Obstruction of Flow",
       "priority": "P1",
@@ -460309,6 +461549,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/385870"
+    },
+    {
+      "issue_id": "UNK-c08b787e8c2ac41e",
+      "title": "PureWick Flex Female External Catheter — Product Quality Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-c090c1fc4ab4c30d",
@@ -461700,6 +462953,19 @@
       "canonical_link": "https://cyberscoop.com/hhs-aspr-cybersecurity-risc-toolkit-update/"
     },
     {
+      "issue_id": "UNK-c6c75b99de535473",
+      "title": "MiniMed 780G OUS System BLE Connect 3.0 mmol/L — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-c6e6c958f9d8962d",
       "title": "Improving security posture across the Microsoft partner ecosystem",
       "priority": "P3",
@@ -463025,6 +464291,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-254-09.json"
     },
     {
+      "issue_id": "UNK-cc72abb316789163",
+      "title": "Medline — Tear, Rip or Hole in Device Packaging",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-cc732b1822e57845",
       "title": "Monitor, Cardiac (Incl. Cardiotachometer & Rate Alarm) recall (Datascope Corp)",
       "priority": "P1",
@@ -463430,6 +464709,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-ce3b40754eefd598",
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
     },
     {
       "issue_id": "UNK-ce5716e9701f2cad",
@@ -463874,6 +465166,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-d03ddc83d9dbd0b4",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
     },
     {
       "issue_id": "UNK-d03e2115e5758a67",
@@ -464623,6 +465928,32 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-d3cac57079a41104",
+      "title": "PowerPort ClearVUE isp Implantable Port, ChronoFlex Single-Lumen, 8F — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
+      "issue_id": "UNK-d3d0c26057eb29af",
+      "title": "PureWick Female External Catheter — Fluid/Blood Leak",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-d3f52051a46b0892",
       "title": "ZDI-26-935: (0Day) Meta fairseq FConvModelSelfAtt YAML File Parsing Code Injection Remote Code Execution Vulnerability",
       "priority": "P2",
@@ -465350,6 +466681,19 @@
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"31212\""
     },
     {
+      "issue_id": "UNK-d762077a48215554",
+      "title": "CISO Brief December 2026: Cybersecurity Threat Recap & Key Insights",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://fortifiedhealthsecurity.com/blog/ciso-brief-december-2026-cybersecurity-threat-recap-key-insights/"
+    },
+    {
       "issue_id": "UNK-d76635efb4e54620",
       "title": "InterStim X — Migration or Expulsion of Device",
       "priority": "P2",
@@ -465504,6 +466848,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-937/"
+    },
+    {
+      "issue_id": "UNK-d87354a2f5775238",
+      "title": "ZDI-CAN-36928: VMware",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-d879a3c1f23f982a",
@@ -466278,6 +467635,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-db87f7b4fd0afa6c",
+      "title": "Novum IQ — Protective Measures Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-db8a0961d65d6dda",
       "title": "30397: Coherent, Inc.",
       "priority": "P3",
@@ -466289,6 +467659,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"30397\""
+    },
+    {
+      "issue_id": "UNK-dbc5a6c9c698f08b",
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-02.json"
     },
     {
       "issue_id": "UNK-dbce4323b081c8c7",
@@ -467254,6 +468637,19 @@
       "canonical_link": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation"
     },
     {
+      "issue_id": "UNK-e025f38ae69785b0",
+      "title": "CYSTO-NEPHRO VIDEOSCOPE — Detachment of Device or Device Component",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-e028982625cafdd2",
       "title": "GTIG AI Threat Tracker: Adversaries Leverage AI for Vulnerability Exploitation, Augmented Operations, and Initial Access",
       "priority": "P2",
@@ -467531,6 +468927,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-052"
+    },
+    {
+      "issue_id": "UNK-e127b038b0e0b2c0",
+      "title": "ZDI-CAN-37847: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-e1419d291331e928",
@@ -470560,6 +471969,19 @@
       "canonical_link": "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking"
     },
     {
+      "issue_id": "UNK-ec829a9eaf39c406",
+      "title": "Sunhillo Sureline",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-344-05.json"
+    },
+    {
       "issue_id": "UNK-ec92da357160ea5a",
       "title": "Mint Pharmaceuticals Mint-Losartan/HCTZ product recall (2021-10-25)",
       "priority": "P2",
@@ -470720,6 +472142,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/348265"
+    },
+    {
+      "issue_id": "UNK-ed31c9eedcb4e0fa",
+      "title": "Patient Retention Starts Before the First Clinical Trial Visit",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://medtechintelligence.com/feature_article/patient-retention-starts-before-the-first-clinical-trial-visit/"
     },
     {
       "issue_id": "UNK-ed4a3bf910b8d0d4",
@@ -471270,6 +472705,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
+      "issue_id": "UNK-efa9d0d75c80eff3",
+      "title": "Alaris System — Communication or Transmission Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-efad931725674c99",
@@ -472999,6 +474447,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-908/"
     },
     {
+      "issue_id": "UNK-f5fd85f73fd329b9",
+      "title": "Alaris System — Circuit Failure",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-f6063f2ee4714a6f",
       "title": "ZDI-CAN-33105: TrendAI",
       "priority": "P3",
@@ -473324,6 +474785,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.ncsc.gov.uk/blogs/cyber-shield-the-path-to-an-agentic-ai-future-for-cyber-defence"
+    },
+    {
+      "issue_id": "UNK-f6f423ea9d3d5258",
+      "title": "ZDI-CAN-37830: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-f6fa81cd566d0b58",
@@ -474066,6 +475540,19 @@
       "canonical_link": "https://medtechintelligence.com/news_article/17-spine-surgery-firsts-in-q1/"
     },
     {
+      "issue_id": "UNK-f9af93d68a61750e",
+      "title": "MiniMed 740G OUS System BLE Connect 3.0 mg/dL — Date/Time-Related Software Problem",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
+    },
+    {
       "issue_id": "UNK-f9b5e497af05899b",
       "title": "ZDI-CAN-32803: TrendAI",
       "priority": "P3",
@@ -474789,6 +476276,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-794/"
+    },
+    {
+      "issue_id": "UNK-fbf167e21e946546",
+      "title": "PowerPort isp M.R.I. Implantable Port, ChronoFlex Single-Lumen, 8F — Adverse Event Without Identified Device or Use Problem",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": ""
     },
     {
       "issue_id": "UNK-fc11f22dc6b879c6",
