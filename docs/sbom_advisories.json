@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T21:59:51.644792+00:00",
-  "total_records": 19721,
-  "vendor_evidence_checked_at": "2026-12-12T21:59:35.786958+00:00",
-  "records_with_vendor_products": 8709,
-  "records_with_products": 9102,
+  "generated_at": "2026-12-13T21:21:16.944089+00:00",
+  "total_records": 19729,
+  "vendor_evidence_checked_at": "2026-12-13T21:21:01.013116+00:00",
+  "records_with_vendor_products": 8710,
+  "records_with_products": 9103,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -118593,7 +118593,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403734"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407219"
     },
     {
       "issue_id": "CVE-2024-36881",
@@ -129505,7 +129505,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407147"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407167"
     },
     {
       "issue_id": "CVE-2024-9832",
@@ -165647,6 +165647,21 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/478648"
     },
     {
+      "issue_id": "CVE-2026-102554",
+      "title": "CVE-2026-102554",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-102554"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407215"
+    },
+    {
       "issue_id": "CVE-2026-102556",
       "title": "CVE-2026-102556",
       "priority": "P3",
@@ -171968,6 +171983,21 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
     },
     {
+      "issue_id": "CVE-2026-107655",
+      "title": "CVE-2026-107655",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-107655"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407227"
+    },
+    {
       "issue_id": "CVE-2026-107656",
       "title": "CVE-2026-107656",
       "priority": "P3",
@@ -172194,6 +172224,29 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/394573"
+    },
+    {
+      "issue_id": "CVE-2026-107885",
+      "title": "CVE-2026-107885",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-107885"
+      ],
+      "vendor": "openprinting",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Openprinting Cups"
+      ],
+      "product_vendors": [
+        {
+          "product": "Openprinting Cups",
+          "vendor": "openprinting",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-107885"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407227"
     },
     {
       "issue_id": "CVE-2026-107928",
@@ -190044,6 +190097,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/394166"
     },
     {
+      "issue_id": "CVE-2026-118978",
+      "title": "CVE-2026-118978",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-118978"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407227"
+    },
+    {
       "issue_id": "CVE-2026-119055",
       "title": "CVE-2026-119055",
       "priority": "P2",
@@ -199535,6 +199603,21 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-176-03.json"
     },
     {
+      "issue_id": "CVE-2026-129109",
+      "title": "CVE-2026-129109",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-129109"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407216"
+    },
+    {
       "issue_id": "CVE-2026-12921",
       "title": "CVE-2026-12921",
       "priority": "P2",
@@ -203585,6 +203668,36 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484822"
+    },
+    {
+      "issue_id": "CVE-2026-135214",
+      "title": "CVE-2026-135214",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135214"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407213"
+    },
+    {
+      "issue_id": "CVE-2026-135216",
+      "title": "CVE-2026-135216",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-135216"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407194"
     },
     {
       "issue_id": "CVE-2026-135278",
@@ -219171,7 +219284,7 @@
     {
       "issue_id": "CVE-2026-15337",
       "title": "CVE-2026-15337",
-      "priority": "P2",
+      "priority": "P3",
       "cves": [
         "CVE-2026-15337"
       ],
@@ -219179,17 +219292,17 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "djangoproject django"
+        "Djangoproject Django"
       ],
       "product_vendors": [
         {
-          "product": "djangoproject django",
+          "product": "Djangoproject Django",
           "vendor": "djangoproject",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-15337"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/445846"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407220"
     },
     {
       "issue_id": "CVE-2026-15340",
@@ -264485,7 +264598,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/403734"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407219"
     },
     {
       "issue_id": "CVE-2026-4541",
@@ -399797,6 +399910,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/394421"
     },
     {
+      "issue_id": "CVE-2026-95837",
+      "title": "CVE-2026-95837",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-95837"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407209"
+    },
+    {
       "issue_id": "CVE-2026-9586",
       "title": "CVE-2026-9586",
       "priority": "P0",
@@ -401912,7 +402040,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/394163"
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/407218"
     },
     {
       "issue_id": "CVE-2026-9648",
