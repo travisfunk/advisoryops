@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T21:21:16.944089+00:00",
-  "total_records": 19729,
-  "vendor_evidence_checked_at": "2026-12-13T21:21:01.013116+00:00",
-  "records_with_vendor_products": 8710,
-  "records_with_products": 9103,
+  "generated_at": "2026-12-15T00:39:27.242678+00:00",
+  "total_records": 19758,
+  "vendor_evidence_checked_at": "2026-12-15T00:39:10.606941+00:00",
+  "records_with_vendor_products": 8732,
+  "records_with_products": 9125,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -115199,6 +115199,29 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11"
     },
     {
+      "issue_id": "CVE-2024-29180",
+      "title": "CVE-2024-29180",
+      "priority": "P3",
+      "cves": [
+        "CVE-2024-29180"
+      ],
+      "vendor": "webpack.js",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Webpack.Js Webpack-Dev-Middleware"
+      ],
+      "product_vendors": [
+        {
+          "product": "Webpack.Js Webpack-Dev-Middleware",
+          "vendor": "webpack.js",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-29180"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506567"
+    },
+    {
       "issue_id": "CVE-2024-29510",
       "title": "CVE-2024-29510",
       "priority": "P3",
@@ -164671,6 +164694,21 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/484392"
     },
     {
+      "issue_id": "CVE-2026-102010",
+      "title": "Siemens SIMATIC S7-1500 Expired Pointer Dereference (CVE-2026-102010)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-102010"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506569"
+    },
+    {
       "issue_id": "CVE-2026-102073",
       "title": "CVE-2026-102073",
       "priority": "P3",
@@ -171521,6 +171559,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-202-07.json"
+    },
+    {
+      "issue_id": "CVE-2026-107161",
+      "title": "Siemens SIMATIC S7-1500 Heap-based Buffer Overflow (CVE-2026-107161)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-107161"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506594"
     },
     {
       "issue_id": "CVE-2026-107218",
@@ -183375,6 +183428,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/376790"
     },
     {
+      "issue_id": "CVE-2026-115456",
+      "title": "Siemens SIMATIC S7-1500 Out-of-bounds Read (CVE-2026-115456)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-115456"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506611"
+    },
+    {
       "issue_id": "CVE-2026-11546",
       "title": "CVE-2026-11546",
       "priority": "P3",
@@ -192413,11 +192481,19 @@
       "cves": [
         "CVE-2026-120792"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft aspire cli"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft aspire cli",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-120792"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120792"
     },
@@ -195846,11 +195922,37 @@
       "cves": [
         "CVE-2026-125144"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft windows 11 24h2",
+        "microsoft windows 11 25h2",
+        "microsoft windows 11 26h1",
+        "microsoft windows 11 26h2"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft windows 11 24h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
+        },
+        {
+          "product": "microsoft windows 11 25h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
+        },
+        {
+          "product": "microsoft windows 11 26h1",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
+        },
+        {
+          "product": "microsoft windows 11 26h2",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144"
     },
@@ -196178,6 +196280,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-12569"
+    },
+    {
+      "issue_id": "CVE-2026-125709",
+      "title": "Siemens SIMATIC S7-1500 Out-of-bounds Write (CVE-2026-125709)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-125709"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506568"
     },
     {
       "issue_id": "CVE-2026-125712",
@@ -200279,6 +200396,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/322483"
     },
     {
+      "issue_id": "CVE-2026-130134",
+      "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-130134"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134"
+    },
+    {
       "issue_id": "CVE-2026-13021",
       "title": "CVE-2026-13021",
       "priority": "P2",
@@ -204338,7 +204470,7 @@
     {
       "issue_id": "CVE-2026-136716",
       "title": "CVE-2026-136716",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-136716"
       ],
@@ -210570,12 +210702,25 @@
       "vendor": "Vite",
       "kev_vendor": "Vite",
       "kev_product": "Vite",
-      "affected_products": [],
+      "affected_products": [
+        "Vitejs Vite",
+        "Voidzero Vite\\+"
+      ],
       "product_vendors": [
         {
           "product": "Vite",
           "vendor": "Vite",
           "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Vitejs Vite",
+          "vendor": "vitejs",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+        },
+        {
+          "product": "Voidzero Vite\\+",
+          "vendor": "voidzero",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
         }
       ],
       "affected_versions": [],
@@ -237913,6 +238058,29 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/349615"
+    },
+    {
+      "issue_id": "CVE-2026-27171",
+      "title": "Siemens SIMATIC S7-1500 Improper Validation of Specified Quantity in Input (CVE-2026-27171)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-27171"
+      ],
+      "vendor": "zlib",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Zlib Zlib"
+      ],
+      "product_vendors": [
+        {
+          "product": "Zlib Zlib",
+          "vendor": "zlib",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-27171"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506598"
     },
     {
       "issue_id": "CVE-2026-27173",
@@ -271990,7 +272158,7 @@
     },
     {
       "issue_id": "CVE-2026-46266",
-      "title": "CVE-2026-46266",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-46266)",
       "priority": "P3",
       "cves": [
         "CVE-2026-46266"
@@ -272009,7 +272177,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/365532"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506585"
     },
     {
       "issue_id": "CVE-2026-46273",
@@ -289846,7 +290014,7 @@
     },
     {
       "issue_id": "CVE-2026-53361",
-      "title": "CVE-2026-53361",
+      "title": "Siemens SIMATIC S7-1500 Race Condition (CVE-2026-53361)",
       "priority": "P3",
       "cves": [
         "CVE-2026-53361"
@@ -289865,7 +290033,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/365522"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506599"
     },
     {
       "issue_id": "CVE-2026-53362",
@@ -314805,7 +314973,7 @@
     },
     {
       "issue_id": "CVE-2026-64294",
-      "title": "CVE-2026-64294",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-64294)",
       "priority": "P3",
       "cves": [
         "CVE-2026-64294"
@@ -314824,7 +314992,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/365522"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506586"
     },
     {
       "issue_id": "CVE-2026-64296",
@@ -319675,7 +319843,7 @@
     },
     {
       "issue_id": "CVE-2026-64563",
-      "title": "CVE-2026-64563",
+      "title": "Siemens SIMATIC S7-1500 Use After Free (CVE-2026-64563)",
       "priority": "P3",
       "cves": [
         "CVE-2026-64563"
@@ -319694,7 +319862,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506571"
     },
     {
       "issue_id": "CVE-2026-64564",
@@ -320020,7 +320188,7 @@
     },
     {
       "issue_id": "CVE-2026-64580",
-      "title": "CVE-2026-64580",
+      "title": "Siemens SIMATIC S7-1500 Double Free (CVE-2026-64580)",
       "priority": "P3",
       "cves": [
         "CVE-2026-64580"
@@ -320029,21 +320197,21 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "linux linux kernel"
+        "Linux Linux Kernel"
       ],
       "product_vendors": [
         {
-          "product": "linux linux kernel",
+          "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-64580"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506610"
     },
     {
       "issue_id": "CVE-2026-64581",
-      "title": "CVE-2026-64581",
+      "title": "Siemens SIMATIC S7-1500 Race Condition (CVE-2026-64581)",
       "priority": "P3",
       "cves": [
         "CVE-2026-64581"
@@ -320052,17 +320220,17 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "linux linux kernel"
+        "Linux Linux Kernel"
       ],
       "product_vendors": [
         {
-          "product": "linux linux kernel",
+          "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-64581"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506566"
     },
     {
       "issue_id": "CVE-2026-64582",
@@ -325985,7 +326153,7 @@
     },
     {
       "issue_id": "CVE-2026-68132",
-      "title": "CVE-2026-68132",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-68132)",
       "priority": "P3",
       "cves": [
         "CVE-2026-68132"
@@ -325994,17 +326162,17 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "linux linux kernel"
+        "Linux Linux Kernel"
       ],
       "product_vendors": [
         {
-          "product": "linux linux kernel",
+          "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-68132"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506570"
     },
     {
       "issue_id": "CVE-2026-68135",
@@ -326031,7 +326199,7 @@
     },
     {
       "issue_id": "CVE-2026-68136",
-      "title": "CVE-2026-68136",
+      "title": "Siemens SIMATIC S7-1500 NULL Pointer Dereference (CVE-2026-68136)",
       "priority": "P3",
       "cves": [
         "CVE-2026-68136"
@@ -326040,17 +326208,17 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "linux linux kernel"
+        "Linux Linux Kernel"
       ],
       "product_vendors": [
         {
-          "product": "linux linux kernel",
+          "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-68136"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506576"
     },
     {
       "issue_id": "CVE-2026-68137",
@@ -326874,7 +327042,7 @@
     },
     {
       "issue_id": "CVE-2026-68186",
-      "title": "CVE-2026-68186",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-68186)",
       "priority": "P3",
       "cves": [
         "CVE-2026-68186"
@@ -326883,17 +327051,17 @@
       "kev_vendor": "",
       "kev_product": "",
       "affected_products": [
-        "linux linux kernel"
+        "Linux Linux Kernel"
       ],
       "product_vendors": [
         {
-          "product": "linux linux kernel",
+          "product": "Linux Linux Kernel",
           "vendor": "linux",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-68186"
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506604"
     },
     {
       "issue_id": "CVE-2026-68187",
@@ -342445,7 +342613,7 @@
     },
     {
       "issue_id": "CVE-2026-72069",
-      "title": "CVE-2026-72069",
+      "title": "Siemens SIMATIC S7-1500 Use After Free (CVE-2026-72069)",
       "priority": "P3",
       "cves": [
         "CVE-2026-72069"
@@ -342456,7 +342624,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/365522"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506583"
     },
     {
       "issue_id": "CVE-2026-72070",
@@ -344365,7 +344533,7 @@
     },
     {
       "issue_id": "CVE-2026-72252",
-      "title": "CVE-2026-72252",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-72252)",
       "priority": "P3",
       "cves": [
         "CVE-2026-72252"
@@ -344376,11 +344544,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506577"
     },
     {
       "issue_id": "CVE-2026-72253",
-      "title": "CVE-2026-72253",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-72253)",
       "priority": "P3",
       "cves": [
         "CVE-2026-72253"
@@ -344391,7 +344559,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506607"
     },
     {
       "issue_id": "CVE-2026-72254",
@@ -345145,7 +345313,7 @@
     },
     {
       "issue_id": "CVE-2026-72323",
-      "title": "CVE-2026-72323",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-72323)",
       "priority": "P3",
       "cves": [
         "CVE-2026-72323"
@@ -345156,7 +345324,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506590"
     },
     {
       "issue_id": "CVE-2026-72324",
@@ -351074,7 +351242,7 @@
     },
     {
       "issue_id": "CVE-2026-74480",
-      "title": "CVE-2026-74480",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74480)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74480"
@@ -351085,7 +351253,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/365532"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506593"
     },
     {
       "issue_id": "CVE-2026-74481",
@@ -351119,7 +351287,7 @@
     },
     {
       "issue_id": "CVE-2026-74485",
-      "title": "CVE-2026-74485",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74485)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74485"
@@ -351130,11 +351298,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506601"
     },
     {
       "issue_id": "CVE-2026-74487",
-      "title": "CVE-2026-74487",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74487)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74487"
@@ -351145,7 +351313,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506582"
     },
     {
       "issue_id": "CVE-2026-74488",
@@ -351494,7 +351662,7 @@
     },
     {
       "issue_id": "CVE-2026-74564",
-      "title": "CVE-2026-74564",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74564)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74564"
@@ -351505,7 +351673,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506565"
     },
     {
       "issue_id": "CVE-2026-74565",
@@ -351569,7 +351737,7 @@
     },
     {
       "issue_id": "CVE-2026-74569",
-      "title": "CVE-2026-74569",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74569)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74569"
@@ -351580,7 +351748,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506603"
     },
     {
       "issue_id": "CVE-2026-74571",
@@ -351644,7 +351812,7 @@
     },
     {
       "issue_id": "CVE-2026-74579",
-      "title": "CVE-2026-74579",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74579)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74579"
@@ -351655,7 +351823,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506596"
     },
     {
       "issue_id": "CVE-2026-74580",
@@ -352079,8 +352247,8 @@
     },
     {
       "issue_id": "CVE-2026-74630",
-      "title": "CVE-2026-74630",
-      "priority": "P3",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74630)",
+      "priority": "P2",
       "cves": [
         "CVE-2026-74630"
       ],
@@ -352090,7 +352258,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506591"
     },
     {
       "issue_id": "CVE-2026-74632",
@@ -352139,7 +352307,7 @@
     },
     {
       "issue_id": "CVE-2026-74637",
-      "title": "CVE-2026-74637",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74637)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74637"
@@ -352150,7 +352318,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506605"
     },
     {
       "issue_id": "CVE-2026-74641",
@@ -352184,7 +352352,7 @@
     },
     {
       "issue_id": "CVE-2026-74656",
-      "title": "CVE-2026-74656",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74656)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74656"
@@ -352195,11 +352363,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506608"
     },
     {
       "issue_id": "CVE-2026-74657",
-      "title": "CVE-2026-74657",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74657)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74657"
@@ -352210,11 +352378,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506563"
     },
     {
       "issue_id": "CVE-2026-74658",
-      "title": "CVE-2026-74658",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74658)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74658"
@@ -352225,7 +352393,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506600"
     },
     {
       "issue_id": "CVE-2026-74660",
@@ -352244,7 +352412,7 @@
     },
     {
       "issue_id": "CVE-2026-74662",
-      "title": "CVE-2026-74662",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74662)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74662"
@@ -352255,7 +352423,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506606"
     },
     {
       "issue_id": "CVE-2026-74663",
@@ -352289,7 +352457,7 @@
     },
     {
       "issue_id": "CVE-2026-74666",
-      "title": "CVE-2026-74666",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74666)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74666"
@@ -352300,11 +352468,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/345814"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506564"
     },
     {
       "issue_id": "CVE-2026-74667",
-      "title": "CVE-2026-74667",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74667)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74667"
@@ -352315,11 +352483,11 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506579"
     },
     {
       "issue_id": "CVE-2026-74668",
-      "title": "CVE-2026-74668",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74668)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74668"
@@ -352330,7 +352498,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506572"
     },
     {
       "issue_id": "CVE-2026-74669",
@@ -352361,6 +352529,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+    },
+    {
+      "issue_id": "CVE-2026-74676",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74676)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-74676"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506562"
     },
     {
       "issue_id": "CVE-2026-74677",
@@ -352453,6 +352636,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
+      "issue_id": "CVE-2026-74696",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74696)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-74696"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506592"
+    },
+    {
       "issue_id": "CVE-2026-74700",
       "title": "CVE-2026-74700",
       "priority": "P3",
@@ -352484,7 +352682,7 @@
     },
     {
       "issue_id": "CVE-2026-74705",
-      "title": "CVE-2026-74705",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-74705)",
       "priority": "P3",
       "cves": [
         "CVE-2026-74705"
@@ -352495,7 +352693,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506597"
     },
     {
       "issue_id": "CVE-2026-74713",
@@ -354996,6 +355194,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/448153"
+    },
+    {
+      "issue_id": "CVE-2026-76844",
+      "title": "Siemens SIMATIC S7-1500 Path Traversal (CVE-2026-76844)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-76844"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506567"
     },
     {
       "issue_id": "CVE-2026-76879",
@@ -358991,9 +359204,24 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
-      "issue_id": "CVE-2026-80590",
-      "title": "CVE-2026-80590",
+      "issue_id": "CVE-2026-80589",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80589)",
       "priority": "P3",
+      "cves": [
+        "CVE-2026-80589"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506578"
+    },
+    {
+      "issue_id": "CVE-2026-80590",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80590)",
+      "priority": "P2",
       "cves": [
         "CVE-2026-80590"
       ],
@@ -359003,7 +359231,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506588"
     },
     {
       "issue_id": "CVE-2026-80591",
@@ -359951,8 +360179,23 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
     },
     {
+      "issue_id": "CVE-2026-80725",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80725)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80725"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506580"
+    },
+    {
       "issue_id": "CVE-2026-80731",
-      "title": "CVE-2026-80731",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80731)",
       "priority": "P3",
       "cves": [
         "CVE-2026-80731"
@@ -359963,7 +360206,22 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381863"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506574"
+    },
+    {
+      "issue_id": "CVE-2026-80733",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80733)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80733"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506587"
     },
     {
       "issue_id": "CVE-2026-80738",
@@ -360017,6 +360275,36 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/448013"
+    },
+    {
+      "issue_id": "CVE-2026-80742",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80742)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80742"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506609"
+    },
+    {
+      "issue_id": "CVE-2026-80744",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80744)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80744"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506584"
     },
     {
       "issue_id": "CVE-2026-80747",
@@ -360214,6 +360502,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
     },
     {
+      "issue_id": "CVE-2026-80793",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80793)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80793"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506602"
+    },
+    {
       "issue_id": "CVE-2026-80796",
       "title": "CVE-2026-80796",
       "priority": "P3",
@@ -360257,6 +360560,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/362907"
+    },
+    {
+      "issue_id": "CVE-2026-80808",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80808)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80808"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506595"
     },
     {
       "issue_id": "CVE-2026-80824",
@@ -360560,7 +360878,7 @@
     },
     {
       "issue_id": "CVE-2026-80844",
-      "title": "CVE-2026-80844",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80844)",
       "priority": "P3",
       "cves": [
         "CVE-2026-80844"
@@ -360571,7 +360889,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-834/"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506573"
     },
     {
       "issue_id": "CVE-2026-80845",
@@ -361075,6 +361393,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381536"
+    },
+    {
+      "issue_id": "CVE-2026-80906",
+      "title": "Siemens SIMATIC S7-1500 Improper Input Validation (CVE-2026-80906)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-80906"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506589"
     },
     {
       "issue_id": "CVE-2026-80907",
@@ -364416,11 +364749,37 @@
       "cves": [
         "CVE-2026-83381"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83381"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83381"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83381"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83381"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -364431,11 +364790,37 @@
       "cves": [
         "CVE-2026-83387"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83387"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83387"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83387"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83387"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -364446,11 +364831,37 @@
       "cves": [
         "CVE-2026-83395"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83395"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83395"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83395"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83395"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -364461,11 +364872,37 @@
       "cves": [
         "CVE-2026-83400"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83400"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83400"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83400"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-83400"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -368428,6 +368865,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/345797"
     },
     {
+      "issue_id": "CVE-2026-85091",
+      "title": "Siemens SIMATIC S7-1500 Out-of-bounds Write (CVE-2026-85091)",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-85091"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/ot/506581"
+    },
+    {
       "issue_id": "CVE-2026-85102",
       "title": "CVE-2026-85102",
       "priority": "P0",
@@ -371208,11 +371660,37 @@
       "cves": [
         "CVE-2026-87290"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87290"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87290"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87290"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87290"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -371238,11 +371716,37 @@
       "cves": [
         "CVE-2026-87292"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87292"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87292"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87292"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87292"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -371268,11 +371772,37 @@
       "cves": [
         "CVE-2026-87294"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87294"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87294"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87294"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87294"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -371283,11 +371813,37 @@
       "cves": [
         "CVE-2026-87367"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87367"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87367"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87367"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-87367"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -387420,11 +387976,37 @@
       "cves": [
         "CVE-2026-91332"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91332"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91332"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91332"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91332"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380037"
     },
@@ -387465,11 +388047,37 @@
       "cves": [
         "CVE-2026-91335"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91335"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91335"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91335"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91335"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -387495,11 +388103,37 @@
       "cves": [
         "CVE-2026-91374"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91374"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91374"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91374"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91374"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -387510,11 +388144,37 @@
       "cves": [
         "CVE-2026-91375"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91375"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91375"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91375"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91375"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380037"
     },
@@ -387962,11 +388622,37 @@
       "cves": [
         "CVE-2026-91451"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91451"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91451"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91451"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91451"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -387977,11 +388663,37 @@
       "cves": [
         "CVE-2026-91452"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91452"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91452"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91452"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91452"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -387992,11 +388704,37 @@
       "cves": [
         "CVE-2026-91453"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91453"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91453"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91453"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91453"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -388099,11 +388837,37 @@
       "cves": [
         "CVE-2026-91461"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91461"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91461"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91461"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91461"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -388155,11 +388919,37 @@
       "cves": [
         "CVE-2026-91463"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91463"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91463"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91463"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91463"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381493"
     },
@@ -388234,11 +389024,37 @@
       "cves": [
         "CVE-2026-91487"
       ],
-      "vendor": "",
+      "vendor": "oracle",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "oracle graalvm",
+        "oracle graalvm for jdk",
+        "oracle jdk",
+        "oracle jre"
+      ],
+      "product_vendors": [
+        {
+          "product": "oracle graalvm",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91487"
+        },
+        {
+          "product": "oracle graalvm for jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91487"
+        },
+        {
+          "product": "oracle jdk",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91487"
+        },
+        {
+          "product": "oracle jre",
+          "vendor": "oracle",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-91487"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/380037"
     },
@@ -399811,7 +400627,7 @@
     },
     {
       "issue_id": "CVE-2026-95619",
-      "title": "CVE-2026-95619",
+      "title": "Siemens SIMATIC S7-1500 Integer Overflow or Wraparound (CVE-2026-95619)",
       "priority": "P3",
       "cves": [
         "CVE-2026-95619"
@@ -399822,7 +400638,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/cloud-security/472566"
+      "canonical_link": "https://www.tenable.com/plugins/ot/506575"
     },
     {
       "issue_id": "CVE-2026-95622",
@@ -419243,6 +420059,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326369"
     },
     {
+      "issue_id": "UNK-06a0837fe98dc967",
+      "title": "ZDI-CAN-31463: Redland",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-06add2dd9676df5f",
       "title": "Z-0110-2025: Boston Scientific Corporation",
       "priority": "P1",
@@ -420869,6 +421698,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2020.html"
+    },
+    {
+      "issue_id": "UNK-0e9a37279f6f41d8",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     },
     {
       "issue_id": "UNK-0e9e8c31697fc84c",
@@ -429221,6 +430063,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-3455ae79638c8bb5",
+      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/"
+    },
+    {
       "issue_id": "UNK-345edb76a758e74d",
       "title": "Frangoteam FUXA SCADA/HMI",
       "priority": "P3",
@@ -434543,6 +435398,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-4d189bd37d1423b7",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
+    },
+    {
       "issue_id": "UNK-4d372cfdc0bb8697",
       "title": "Monitor, Fetal Doppler Ultrasound recall (Siemens Medical Solutions USA, Inc.)",
       "priority": "P1",
@@ -436926,6 +437794,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"98428\""
+    },
+    {
+      "issue_id": "UNK-561d7658ea719242",
+      "title": "GE Healthcare — Centricity Universal Viewer V7.X",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"100311\""
     },
     {
       "issue_id": "UNK-561f6cf2db8555d9",
@@ -446376,6 +447257,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-7dbee0cb23c5ebcc",
+      "title": "GE Healthcare — Centricity PACS-IW (PACS-IW)",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"100311\""
+    },
+    {
       "issue_id": "UNK-7dc6dc65f91e76dd",
       "title": "Multiple Vulnerabilities in SolarWinds Web Help Desk Could Allow for Authentication Bypass",
       "priority": "P3",
@@ -453619,6 +454513,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.fiercehealthcare.com/sponsored/moving-healthcare-ai-pilot-practice"
+    },
+    {
+      "issue_id": "UNK-9d42b3e3b9ad6b12",
+      "title": "GE Healthcare — Centricity Universal Viewer V6.X",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"100311\""
     },
     {
       "issue_id": "UNK-9d4ae5b7619415df",
@@ -462998,6 +463905,19 @@
       "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-fortiweb-could-allow-for-remote-code-execution_2025-107"
     },
     {
+      "issue_id": "UNK-c4927a22805e292e",
+      "title": "Cyber Security Notification - AC 800M MMS - Denial of Service Vulnerability in MMS communication",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=7PAA024186&LanguageCode=en&DocumentPartId=&Action=Launch"
+    },
+    {
       "issue_id": "UNK-c4b20016d6ae4db3",
       "title": "ZDI-26-941: (0Day) Meta fairseq FConvModel YAML File Parsing Code Injection Remote Code Execution Vulnerability",
       "priority": "P2",
@@ -469638,6 +470558,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.fiercehealthcare.com/resource/there-silver-bullet-improving-healthcare-outcomes"
+    },
+    {
+      "issue_id": "UNK-e1eba3df68921514",
+      "title": "Delegated Credentialing Without the Multi-Year Build: A New Path for Healthcare Organizations",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.fiercehealthcare.com/sponsored/delegated-credentialing-without-multi-year-build-new-path-healthcare-organizations"
     },
     {
       "issue_id": "UNK-e1f39e80547a7122",
@@ -476331,6 +477264,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2025-112"
+    },
+    {
+      "issue_id": "UNK-fa384b9c330eb201",
+      "title": "GE Healthcare — Centricity PACS-IW with Universal Viewer (Centricity Universal Viewer Software V",
+      "priority": "P1",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://api.fda.gov/device/recall.json?search=res_event_number:\"100311\""
     },
     {
       "issue_id": "UNK-fa58873cee6f0749",
