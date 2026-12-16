@@ -26008,111 +26008,6 @@
     ]
   },
   {
-    "issue_id": "CVE-2026-146700",
-    "issue_type": "cve",
-    "title": "CVE-2026-146700",
-    "summary": "The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time.",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-349-01.json",
-    "cves": [
-      "CVE-2026-146700"
-    ],
-    "sources": [
-      "cisa-icsma",
-      "cisa-ncas-alerts"
-    ],
-    "published_dates": [
-      "2026-12-15T06:00:00.000000Z",
-      "Tue, 15 Dec 26 12:00:00 +0000"
-    ],
-    "first_seen_at": "2026-12-16T02:17:09.764084+00:00",
-    "last_seen_at": "2026-12-16T02:17:10.983204+00:00",
-    "score": 100,
-    "priority": "P1",
-    "actions": [
-      "ingest",
-      "track"
-    ],
-    "why": [
-      "base: issue_type=cve (+10)",
-      "source-authority: tier-1 weight=1.0 (+30)",
-      "healthcare-source: tier-1 medical source (+50)",
-      "device: healthcare context (+10)",
-      "priority: P1 (score=100)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [
-        "CVEs: CVE-2026-146700",
-        "patch status: workaround",
-        "severity: critical, medium"
-      ],
-      "contradicted": [],
-      "unique_contributions": {
-        "cisa-icsma": [
-          "unique links (1)"
-        ],
-        "cisa-ncas-alerts": [
-          "unique links (1)"
-        ]
-      }
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "medium",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [
-      {
-        "type": "cve",
-        "value": "CVE-2026-146700",
-        "source": "cisa-icsma"
-      }
-    ],
-    "cvss_score": 5.3,
-    "cvss_severity": "MEDIUM",
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-    "cvss_attack_vector": "network",
-    "remotely_exploitable_no_auth": true,
-    "cwe_ids": [
-      "CWE-862"
-    ],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time.",
-    "source_summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time. Read More 1 Affected Product Advance Care IP Nurse Call System (web management interface) vers:all/* Product Status: known_affected Remediations None available Advance Care has not responded to requests to work with CISA to mitigate this vulnerability. User are encouraged to contact Advance Care customer support for additional information. https://www.advancecare.com.au/contact Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Souvik Kandar reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-15 Date Revision Summary 2026-12-15 1 Initial Publication Legal Notice and Terms of Use",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Isolate affected systems. Block untrusted inbound connections.",
-      "Apply vendor patch when available."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-16T02:49:45.437125+00:00"
-  },
-  {
     "actions": [
       "track"
     ],
@@ -26447,7 +26342,7 @@
       "2026-12-01T06:00:00.000000Z"
     ],
     "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
-    "last_seen_at": "2026-12-16T02:17:09.764084+00:00",
+    "last_seen_at": "2026-12-16T17:04:21.988796+00:00",
     "score": 97,
     "priority": "P2",
     "actions": [
@@ -26528,7 +26423,7 @@
       "2026-12-10T06:00:00.000000Z"
     ],
     "first_seen_at": "2026-12-11T23:14:40.267040+00:00",
-    "last_seen_at": "2026-12-16T02:17:09.764084+00:00",
+    "last_seen_at": "2026-12-16T17:04:21.988796+00:00",
     "score": 97,
     "priority": "P2",
     "actions": [
@@ -26860,7 +26755,7 @@
       "2026-12-01T06:00:00.000000Z"
     ],
     "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
-    "last_seen_at": "2026-12-16T02:17:09.764084+00:00",
+    "last_seen_at": "2026-12-16T17:04:21.988796+00:00",
     "score": 92,
     "priority": "P2",
     "actions": [
@@ -31616,6 +31511,86 @@
     ]
   },
   {
+    "issue_id": "UNK-4b1fbe0bedc2a053",
+    "issue_type": "unknown",
+    "title": "Advance Care IP Nurse Call System",
+    "summary": "Advance Care IP Nurse Call System",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-349-01.json",
+    "cves": [],
+    "sources": [
+      "cisa-icsma"
+    ],
+    "published_dates": [
+      "2026-12-15T06:00:00.000000Z"
+    ],
+    "first_seen_at": "2026-12-16T17:04:21.988796+00:00",
+    "last_seen_at": "2026-12-16T17:04:21.988796+00:00",
+    "score": 82,
+    "priority": "P2",
+    "actions": [
+      "track"
+    ],
+    "why": [
+      "base: issue_type!=cve (+2)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "priority: P2 (score=82)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [],
+      "contradicted": [],
+      "unique_contributions": {}
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [],
+    "cvss_score": 0,
+    "cvss_severity": "",
+    "cvss_vector": "",
+    "cvss_attack_vector": null,
+    "remotely_exploitable_no_auth": null,
+    "cwe_ids": [],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "",
+    "source_summary": "",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-16T17:12:49.209529+00:00"
+  },
+  {
     "actions": [
       "track"
     ],
@@ -33788,7 +33763,7 @@
       "Thu, 16 Dec 2021 16:24:31 +0000"
     ],
     "first_seen_at": "2026-03-24T02:56:12.404427+00:00",
-    "last_seen_at": "2026-12-16T02:17:11.524225+00:00",
+    "last_seen_at": "2026-12-16T17:04:22.754224+00:00",
     "score": 60,
     "priority": "P2",
     "actions": [
@@ -35587,7 +35562,7 @@
       "Thu, 15 Oct 2026 11:00:00 +0000"
     ],
     "first_seen_at": "2026-10-17T10:33:01.439192+00:00",
-    "last_seen_at": "2026-12-16T02:24:01.011119+00:00",
+    "last_seen_at": "2026-12-16T17:09:38.659459+00:00",
     "score": 48,
     "priority": "P3",
     "actions": [
@@ -42431,7 +42406,7 @@
       "Mon, 09 Nov 2026 11:25:49 +0000"
     ],
     "first_seen_at": "2026-11-09T15:16:36.120366+00:00",
-    "last_seen_at": "2026-12-16T02:19:09.206906+00:00",
+    "last_seen_at": "2026-12-16T17:04:45.998413+00:00",
     "score": 17,
     "priority": "P3",
     "actions": [
