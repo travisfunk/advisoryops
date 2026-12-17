@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T17:13:44.237634+00:00",
-  "total_records": 19971,
-  "vendor_evidence_checked_at": "2026-12-16T17:13:25.723223+00:00",
-  "records_with_vendor_products": 8804,
-  "records_with_products": 9197,
+  "generated_at": "2026-12-17T12:46:20.174965+00:00",
+  "total_records": 20056,
+  "vendor_evidence_checked_at": "2026-12-17T12:46:03.606108+00:00",
+  "records_with_vendor_products": 8828,
+  "records_with_products": 9221,
   "matching_policy": "product_identity_candidates_only",
   "issues": [
     {
@@ -76243,6 +76243,189 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-265688.json"
     },
     {
+      "issue_id": "CVE-2022-0342",
+      "title": "CVE-2022-0342",
+      "priority": "P0",
+      "cves": [
+        "CVE-2022-0342"
+      ],
+      "vendor": "Zyxel",
+      "kev_vendor": "Zyxel",
+      "kev_product": "Multiple Firewalls",
+      "affected_products": [
+        "Zyxel Atp100",
+        "Zyxel Atp100 Firmware",
+        "Zyxel Atp100W",
+        "Zyxel Atp100W Firmware",
+        "Zyxel Atp200",
+        "Zyxel Atp200 Firmware",
+        "Zyxel Atp500",
+        "Zyxel Atp500 Firmware",
+        "Zyxel Atp700",
+        "Zyxel Atp700 Firmware",
+        "Zyxel Atp800",
+        "Zyxel Atp800 Firmware",
+        "Zyxel Nsg300",
+        "Zyxel Nsg300 Firmware",
+        "Zyxel Usg Flex 100",
+        "Zyxel Usg Flex 100 Firmware",
+        "Zyxel Usg Flex 100W",
+        "Zyxel Usg Flex 100W Firmware",
+        "Zyxel Usg Flex 200",
+        "Zyxel Usg Flex 200 Firmware",
+        "Zyxel Usg Flex 500",
+        "Zyxel Usg Flex 500 Firmware",
+        "Zyxel Usg Flex 700",
+        "Zyxel Usg Flex 700 Firmware",
+        "Zyxel Usg40",
+        "Zyxel Usg40 Firmware",
+        "Zyxel Usg40W",
+        "Zyxel Usg40W Firmware",
+        "Zyxel Usg60",
+        "Zyxel Usg60 Firmware",
+        "Zyxel Usg60W",
+        "Zyxel Usg60W Firmware",
+        "Zyxel Vpn100",
+        "Zyxel Vpn100 Firmware",
+        "Zyxel Vpn1000",
+        "Zyxel Vpn1000 Firmware",
+        "Zyxel Vpn300",
+        "Zyxel Vpn300 Firmware",
+        "Zyxel Vpn50",
+        "Zyxel Vpn50 Firmware",
+        "Zyxel Zywall 110",
+        "Zyxel Zywall 110 Firmware",
+        "Zyxel Zywall 1100",
+        "Zyxel Zywall 1100 Firmware",
+        "Zyxel Zywall 310",
+        "Zyxel Zywall 310 Firmware"
+      ],
+      "product_vendors": [
+        {
+          "product": "Multiple Firewalls",
+          "vendor": "Zyxel",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Zyxel Atp100 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Atp100W Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Atp200 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Atp500 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Atp700 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Atp800 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Nsg300 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg Flex 100 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg Flex 100W Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg Flex 200 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg Flex 500 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg Flex 700 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg40 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg40W Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg60 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Usg60W Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Vpn100 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Vpn1000 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Vpn300 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Vpn50 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Zywall 110 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Zywall 1100 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        },
+        {
+          "product": "Zyxel Zywall 310 Firmware",
+          "vendor": "zyxel",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+    },
+    {
       "issue_id": "CVE-2022-0485",
       "title": "CVE-2022-0485",
       "priority": "P3",
@@ -81479,6 +81662,52 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-310038.json"
     },
     {
+      "issue_id": "CVE-2022-26771",
+      "title": "CVE-2022-26771",
+      "priority": "P0",
+      "cves": [
+        "CVE-2022-26771"
+      ],
+      "vendor": "Apple",
+      "kev_vendor": "Apple",
+      "kev_product": "Multiple Products",
+      "affected_products": [
+        "Apple Ipados",
+        "Apple Iphone Os",
+        "Apple Tvos",
+        "Apple Watchos"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Ipados",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+        },
+        {
+          "product": "Apple Iphone Os",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+        },
+        {
+          "product": "Apple Tvos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+        },
+        {
+          "product": "Apple Watchos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+        },
+        {
+          "product": "Multiple Products",
+          "vendor": "Apple",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
       "issue_id": "CVE-2022-26784",
       "title": "Microsoft Denial of Service Vulnerability on Cluster Shared Volumes (CVE-2022-26784)",
       "priority": "P3",
@@ -84763,6 +84992,64 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-22-263-01"
+    },
+    {
+      "issue_id": "CVE-2022-32793",
+      "title": "CVE-2022-32793",
+      "priority": "P0",
+      "cves": [
+        "CVE-2022-32793"
+      ],
+      "vendor": "Apple",
+      "kev_vendor": "Apple",
+      "kev_product": "Multiple Products",
+      "affected_products": [
+        "Apple Ipados",
+        "Apple Iphone Os",
+        "Apple Macos",
+        "Apple Tvos",
+        "Apple Watchos",
+        "Fedoraproject Fedora"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apple Ipados",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Apple Iphone Os",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Apple Macos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Apple Tvos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Apple Watchos",
+          "vendor": "apple",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+        },
+        {
+          "product": "Multiple Products",
+          "vendor": "Apple",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
     {
       "issue_id": "CVE-2022-33139",
@@ -104805,6 +105092,58 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/362902"
     },
     {
+      "issue_id": "CVE-2023-45648",
+      "title": "CVE-2023-45648",
+      "priority": "P0",
+      "cves": [
+        "CVE-2023-45648"
+      ],
+      "vendor": "Apache",
+      "kev_vendor": "Apache",
+      "kev_product": "Tomcat",
+      "affected_products": [
+        "Apache Tomcat",
+        "Debian Debian Linux",
+        "Netapp Bootstrap Os",
+        "Netapp Brocade San Navigator",
+        "Netapp Ontap Tools"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apache Tomcat",
+          "vendor": "apache",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+        },
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+        },
+        {
+          "product": "Netapp Bootstrap Os",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+        },
+        {
+          "product": "Netapp Brocade San Navigator",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+        },
+        {
+          "product": "Netapp Ontap Tools",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+        },
+        {
+          "product": "Tomcat",
+          "vendor": "Apache",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+    },
+    {
       "issue_id": "CVE-2023-45793",
       "title": "CVE-2023-45793",
       "priority": "P3",
@@ -114501,6 +114840,40 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-24-060-01"
     },
     {
+      "issue_id": "CVE-2024-25608",
+      "title": "CVE-2024-25608",
+      "priority": "P0",
+      "cves": [
+        "CVE-2024-25608"
+      ],
+      "vendor": "Liferay",
+      "kev_vendor": "Liferay",
+      "kev_product": "Portal and DXP",
+      "affected_products": [
+        "Liferay Digital Experience Platform",
+        "Liferay Liferay Portal"
+      ],
+      "product_vendors": [
+        {
+          "product": "Liferay Digital Experience Platform",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+        },
+        {
+          "product": "Liferay Liferay Portal",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+        },
+        {
+          "product": "Portal and DXP",
+          "vendor": "Liferay",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+    },
+    {
       "issue_id": "CVE-2024-26013",
       "title": "Siemens APE1808 Improper Restriction of Communication Channel to Intended Endpoints (CVE-2024-26013)",
       "priority": "P3",
@@ -118276,6 +118649,40 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/494899"
     },
     {
+      "issue_id": "CVE-2024-3157",
+      "title": "CVE-2024-3157",
+      "priority": "P0",
+      "cves": [
+        "CVE-2024-3157"
+      ],
+      "vendor": "Google",
+      "kev_vendor": "Google",
+      "kev_product": "Chromium",
+      "affected_products": [
+        "Fedoraproject Fedora",
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Chromium",
+          "vendor": "Google",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Fedoraproject Fedora",
+          "vendor": "fedoraproject",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+        },
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    },
+    {
       "issue_id": "CVE-2024-31853",
       "title": "CVE-2024-31853",
       "priority": "P3",
@@ -119582,6 +119989,34 @@
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/ransomware-ttps-shifting-threat-landscape/"
     },
     {
+      "issue_id": "CVE-2024-37152",
+      "title": "CVE-2024-37152",
+      "priority": "P0",
+      "cves": [
+        "CVE-2024-37152"
+      ],
+      "vendor": "Argo Project",
+      "kev_vendor": "Argo Project",
+      "kev_product": "Argo CD",
+      "affected_products": [
+        "Argoproj Argo Cd"
+      ],
+      "product_vendors": [
+        {
+          "product": "Argo CD",
+          "vendor": "Argo Project",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Argoproj Argo Cd",
+          "vendor": "argoproj",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+    },
+    {
       "issue_id": "CVE-2024-37998",
       "title": "CVE-2024-37998",
       "priority": "P2",
@@ -120274,6 +120709,40 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-170375.json"
+    },
+    {
+      "issue_id": "CVE-2024-38474",
+      "title": "CVE-2024-38474",
+      "priority": "P0",
+      "cves": [
+        "CVE-2024-38474"
+      ],
+      "vendor": "Apache",
+      "kev_vendor": "Apache",
+      "kev_product": "HTTP Server",
+      "affected_products": [
+        "Apache Http Server",
+        "Netapp Clustered Data Ontap"
+      ],
+      "product_vendors": [
+        {
+          "product": "Apache Http Server",
+          "vendor": "apache",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+        },
+        {
+          "product": "HTTP Server",
+          "vendor": "Apache",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Netapp Clustered Data Ontap",
+          "vendor": "netapp",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
     },
     {
       "issue_id": "CVE-2024-38517",
@@ -141219,18 +141688,23 @@
     },
     {
       "issue_id": "CVE-2025-29927",
-      "title": "Vercel Next.js Advisory (CVE-2025-29927)",
-      "priority": "P3",
+      "title": "CVE-2025-29927",
+      "priority": "P0",
       "cves": [
         "CVE-2025-29927"
       ],
-      "vendor": "vercel",
-      "kev_vendor": "",
-      "kev_product": "",
+      "vendor": "Vercel",
+      "kev_vendor": "Vercel",
+      "kev_product": "Next.js",
       "affected_products": [
         "Vercel Next.Js"
       ],
       "product_vendors": [
+        {
+          "product": "Next.js",
+          "vendor": "Vercel",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
         {
           "product": "Vercel Next.Js",
           "vendor": "vercel",
@@ -141238,7 +141712,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2025.html"
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
     {
       "issue_id": "CVE-2025-30033",
@@ -150249,6 +150723,34 @@
       "canonical_link": "https://cert-portal.siemens.com/productcert/csaf/ssa-083019.json"
     },
     {
+      "issue_id": "CVE-2025-4123",
+      "title": "CVE-2025-4123",
+      "priority": "P0",
+      "cves": [
+        "CVE-2025-4123"
+      ],
+      "vendor": "Grafana",
+      "kev_vendor": "Grafana",
+      "kev_product": "Grafana",
+      "affected_products": [
+        "Grafana Grafana"
+      ],
+      "product_vendors": [
+        {
+          "product": "Grafana",
+          "vendor": "Grafana",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Grafana Grafana",
+          "vendor": "grafana",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+    },
+    {
       "issue_id": "CVE-2025-41236",
       "title": "CVE-2025-41236",
       "priority": "P3",
@@ -151002,6 +151504,40 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsma-25-205-01.json"
     },
     {
+      "issue_id": "CVE-2025-4388",
+      "title": "CVE-2025-4388",
+      "priority": "P0",
+      "cves": [
+        "CVE-2025-4388"
+      ],
+      "vendor": "Liferay",
+      "kev_vendor": "Liferay",
+      "kev_product": "Portal and DXP",
+      "affected_products": [
+        "Liferay Digital Experience Platform",
+        "Liferay Liferay Portal"
+      ],
+      "product_vendors": [
+        {
+          "product": "Liferay Digital Experience Platform",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+        },
+        {
+          "product": "Liferay Liferay Portal",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+        },
+        {
+          "product": "Portal and DXP",
+          "vendor": "Liferay",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+    },
+    {
       "issue_id": "CVE-2025-4393",
       "title": "CVE-2025-4393",
       "priority": "P2",
@@ -151179,6 +151715,40 @@
       "canonical_link": "https://www.cisa.gov/news-events/analysis-reports/ar25-261a"
     },
     {
+      "issue_id": "CVE-2025-4576",
+      "title": "CVE-2025-4576",
+      "priority": "P0",
+      "cves": [
+        "CVE-2025-4576"
+      ],
+      "vendor": "Liferay",
+      "kev_vendor": "Liferay",
+      "kev_product": "Portal and DXP",
+      "affected_products": [
+        "Liferay Digital Experience Platform",
+        "Liferay Liferay Portal"
+      ],
+      "product_vendors": [
+        {
+          "product": "Liferay Digital Experience Platform",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+        },
+        {
+          "product": "Liferay Liferay Portal",
+          "vendor": "liferay",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+        },
+        {
+          "product": "Portal and DXP",
+          "vendor": "Liferay",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+    },
+    {
       "issue_id": "CVE-2025-4614",
       "title": "Siemens APE1808 Exposure of Sensitive System Information to an Unauthorized Control Sphere (CVE-2025-4614)",
       "priority": "P3",
@@ -151282,6 +151852,40 @@
       ],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-057/"
+    },
+    {
+      "issue_id": "CVE-2025-46337",
+      "title": "CVE-2025-46337",
+      "priority": "P0",
+      "cves": [
+        "CVE-2025-46337"
+      ],
+      "vendor": "ADOdb",
+      "kev_vendor": "ADOdb",
+      "kev_product": "ADOdb",
+      "affected_products": [
+        "Adodb Project Adodb",
+        "Debian Debian Linux"
+      ],
+      "product_vendors": [
+        {
+          "product": "ADOdb",
+          "vendor": "ADOdb",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Adodb Project Adodb",
+          "vendor": "adodb project",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
+        },
+        {
+          "product": "Debian Debian Linux",
+          "vendor": "debian",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
     },
     {
       "issue_id": "CVE-2025-46394",
@@ -152888,6 +153492,34 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54236"
+    },
+    {
+      "issue_id": "CVE-2025-54249",
+      "title": "CVE-2025-54249",
+      "priority": "P0",
+      "cves": [
+        "CVE-2025-54249"
+      ],
+      "vendor": "Adobe",
+      "kev_vendor": "Adobe",
+      "kev_product": "Experience Manager",
+      "affected_products": [
+        "Adobe Experience Manager"
+      ],
+      "product_vendors": [
+        {
+          "product": "Adobe Experience Manager",
+          "vendor": "adobe",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+        },
+        {
+          "product": "Experience Manager",
+          "vendor": "Adobe",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
     },
     {
       "issue_id": "CVE-2025-54253",
@@ -168609,11 +169241,37 @@
       "cves": [
         "CVE-2026-105544"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft .net sdk",
+        "microsoft microsoft.testplatform.cli",
+        "microsoft visual studio 2022",
+        "microsoft visual studio 2026"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft .net sdk",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105544"
+        },
+        {
+          "product": "microsoft microsoft.testplatform.cli",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105544"
+        },
+        {
+          "product": "microsoft visual studio 2022",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105544"
+        },
+        {
+          "product": "microsoft visual studio 2026",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-105544"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105544"
     },
@@ -192366,6 +193024,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/377571"
     },
     {
+      "issue_id": "CVE-2026-119787",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-119787",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-119787"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608156"
+    },
+    {
       "issue_id": "CVE-2026-11979",
       "title": "CVE-2026-11979",
       "priority": "P3",
@@ -192798,6 +193471,34 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120006"
+    },
+    {
+      "issue_id": "CVE-2026-120017",
+      "title": "CVE-2026-120017",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "vendor": "SAP",
+      "kev_vendor": "SAP",
+      "kev_product": "NetWeaver AS ABAP and ABAP Platform",
+      "affected_products": [
+        "Sap Netweaver Application Server Abap"
+      ],
+      "product_vendors": [
+        {
+          "product": "NetWeaver AS ABAP and ABAP Platform",
+          "vendor": "SAP",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Sap Netweaver Application Server Abap",
+          "vendor": "sap",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
     {
       "issue_id": "CVE-2026-120141",
@@ -199100,7 +199801,7 @@
     },
     {
       "issue_id": "CVE-2026-126882",
-      "title": "CVE-2026-126882",
+      "title": "Chromium CVE-2026-126882: Information leak",
       "priority": "P3",
       "cves": [
         "CVE-2026-126882"
@@ -199119,7 +199820,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/381547"
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882"
     },
     {
       "issue_id": "CVE-2026-126883",
@@ -200454,8 +201155,8 @@
     },
     {
       "issue_id": "CVE-2026-127507",
-      "title": "Oracle Database Server (December 2026 CSPU) (CVE-2026-127507)",
-      "priority": "P3",
+      "title": "CVE-2026-127507",
+      "priority": "P2",
       "cves": [
         "CVE-2026-127507"
       ],
@@ -203063,6 +203764,40 @@
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
     },
     {
+      "issue_id": "CVE-2026-131524",
+      "title": "CVE-2026-131524",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "vendor": "Cisco",
+      "kev_vendor": "Cisco",
+      "kev_product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "affected_products": [
+        "Cisco Adaptive Security Appliance Software",
+        "Cisco Secure Firewall Threat Defense"
+      ],
+      "product_vendors": [
+        {
+          "product": "Cisco Adaptive Security Appliance Software",
+          "vendor": "cisco",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+        },
+        {
+          "product": "Cisco Secure Firewall Threat Defense",
+          "vendor": "cisco",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+        },
+        {
+          "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+          "vendor": "Cisco",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+    },
+    {
       "issue_id": "CVE-2026-131530",
       "title": "CVE-2026-131530",
       "priority": "P0",
@@ -205230,6 +205965,29 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/385253"
     },
     {
+      "issue_id": "CVE-2026-134401",
+      "title": "Chromium CVE-2026-134401: Improper input validation",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-134401"
+      ],
+      "vendor": "google",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [
+        "Google Chrome"
+      ],
+      "product_vendors": [
+        {
+          "product": "Google Chrome",
+          "vendor": "google",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401"
+    },
+    {
       "issue_id": "CVE-2026-134586",
       "title": "CVE-2026-134586",
       "priority": "P2",
@@ -205757,11 +206515,19 @@
       "cves": [
         "CVE-2026-135333"
       ],
-      "vendor": "",
+      "vendor": "microsoft",
       "kev_vendor": "",
       "kev_product": "",
-      "affected_products": [],
-      "product_vendors": [],
+      "affected_products": [
+        "microsoft sharepoint server"
+      ],
+      "product_vendors": [
+        {
+          "product": "microsoft sharepoint server",
+          "vendor": "microsoft",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-135333"
+        }
+      ],
       "affected_versions": [],
       "canonical_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333"
     },
@@ -217035,6 +217801,34 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-211-01.json"
     },
     {
+      "issue_id": "CVE-2026-142383",
+      "title": "CVE-2026-142383",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "vendor": "Fortinet",
+      "kev_vendor": "Fortinet",
+      "kev_product": "FortiWeb",
+      "affected_products": [
+        "Fortinet Fortiweb"
+      ],
+      "product_vendors": [
+        {
+          "product": "FortiWeb",
+          "vendor": "Fortinet",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Fortinet Fortiweb",
+          "vendor": "fortinet",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+    },
+    {
       "issue_id": "CVE-2026-142447",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142447",
       "priority": "P3",
@@ -217078,6 +217872,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+    },
+    {
+      "issue_id": "CVE-2026-142560",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142560",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142560"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608195"
     },
     {
       "issue_id": "CVE-2026-14257",
@@ -219333,6 +220142,27 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326405"
     },
     {
+      "issue_id": "CVE-2026-145705",
+      "title": "CVE-2026-145705",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "vendor": "Microsoft",
+      "kev_vendor": "Microsoft",
+      "kev_product": "Windows",
+      "affected_products": [],
+      "product_vendors": [
+        {
+          "product": "Windows",
+          "vendor": "Microsoft",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+    },
+    {
       "issue_id": "CVE-2026-145709",
       "title": "CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability",
       "priority": "P2",
@@ -219495,6 +220325,186 @@
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
     {
+      "issue_id": "CVE-2026-145929",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145929",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145929"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608175"
+    },
+    {
+      "issue_id": "CVE-2026-145930",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145930",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608173"
+    },
+    {
+      "issue_id": "CVE-2026-145955",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145955",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145955"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608162"
+    },
+    {
+      "issue_id": "CVE-2026-145969",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145969",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145969"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608166"
+    },
+    {
+      "issue_id": "CVE-2026-145974",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145974",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145974"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608192"
+    },
+    {
+      "issue_id": "CVE-2026-145978",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145978",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145978"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608169"
+    },
+    {
+      "issue_id": "CVE-2026-145986",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145986",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145986"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608172"
+    },
+    {
+      "issue_id": "CVE-2026-145991",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-145991",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-145991"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608187"
+    },
+    {
+      "issue_id": "CVE-2026-146008",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146008",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146008"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608176"
+    },
+    {
+      "issue_id": "CVE-2026-146013",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146013",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146013"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608158"
+    },
+    {
+      "issue_id": "CVE-2026-146023",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146023",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146023"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608181"
+    },
+    {
+      "issue_id": "CVE-2026-146027",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146027",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146027"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608159"
+    },
+    {
       "issue_id": "CVE-2026-14604",
       "title": "CVE-2026-14604",
       "priority": "P3",
@@ -219508,6 +220518,126 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/362882"
+    },
+    {
+      "issue_id": "CVE-2026-146043",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146043",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146043"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608177"
+    },
+    {
+      "issue_id": "CVE-2026-146048",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146048",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146048"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608152"
+    },
+    {
+      "issue_id": "CVE-2026-146051",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146051",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-146051"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608151"
+    },
+    {
+      "issue_id": "CVE-2026-146055",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146055",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146055"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608183"
+    },
+    {
+      "issue_id": "CVE-2026-146068",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146068",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146068"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608167"
+    },
+    {
+      "issue_id": "CVE-2026-146071",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146071",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146071"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608170"
+    },
+    {
+      "issue_id": "CVE-2026-146078",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146078",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-146078"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608197"
+    },
+    {
+      "issue_id": "CVE-2026-146088",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146088",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146088"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608196"
     },
     {
       "issue_id": "CVE-2026-14610",
@@ -219525,6 +220655,81 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/362882"
     },
     {
+      "issue_id": "CVE-2026-146101",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146101",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146101"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608198"
+    },
+    {
+      "issue_id": "CVE-2026-146102",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146102",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146102"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608199"
+    },
+    {
+      "issue_id": "CVE-2026-146105",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146105",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146105"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608160"
+    },
+    {
+      "issue_id": "CVE-2026-146108",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146108",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-146108"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608189"
+    },
+    {
+      "issue_id": "CVE-2026-146119",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146119",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146119"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608179"
+    },
+    {
       "issue_id": "CVE-2026-14612",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-14612",
       "priority": "P3",
@@ -219538,6 +220743,51 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325064"
+    },
+    {
+      "issue_id": "CVE-2026-146120",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146120",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146120"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608182"
+    },
+    {
+      "issue_id": "CVE-2026-146121",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146121",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146121"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608174"
+    },
+    {
+      "issue_id": "CVE-2026-146123",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146123",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146123"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608150"
     },
     {
       "issue_id": "CVE-2026-14613",
@@ -219555,6 +220805,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/325335"
     },
     {
+      "issue_id": "CVE-2026-146130",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146130",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146130"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608180"
+    },
+    {
+      "issue_id": "CVE-2026-146137",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146137",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146137"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608154"
+    },
+    {
       "issue_id": "CVE-2026-14614",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-14614",
       "priority": "P3",
@@ -219568,6 +220848,51 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325330"
+    },
+    {
+      "issue_id": "CVE-2026-146141",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146141",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146141"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608178"
+    },
+    {
+      "issue_id": "CVE-2026-146148",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146148",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146148"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608186"
+    },
+    {
+      "issue_id": "CVE-2026-146149",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146149",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146149"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608185"
     },
     {
       "issue_id": "CVE-2026-14615",
@@ -219591,6 +220916,201 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325344"
+    },
+    {
+      "issue_id": "CVE-2026-146161",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146161",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146161"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608191"
+    },
+    {
+      "issue_id": "CVE-2026-146169",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146169",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146169"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608193"
+    },
+    {
+      "issue_id": "CVE-2026-146180",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146180",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146180"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608153"
+    },
+    {
+      "issue_id": "CVE-2026-146187",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146187",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146187"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608157"
+    },
+    {
+      "issue_id": "CVE-2026-146188",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146188",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146188"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608161"
+    },
+    {
+      "issue_id": "CVE-2026-146194",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146194",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146194"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608155"
+    },
+    {
+      "issue_id": "CVE-2026-146203",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146203",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146203"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608164"
+    },
+    {
+      "issue_id": "CVE-2026-146204",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146204",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146204"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608163"
+    },
+    {
+      "issue_id": "CVE-2026-146207",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146207",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146207"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608165"
+    },
+    {
+      "issue_id": "CVE-2026-146223",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146223",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146223"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608190"
+    },
+    {
+      "issue_id": "CVE-2026-146229",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146229",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146229"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608171"
+    },
+    {
+      "issue_id": "CVE-2026-146236",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146236",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146236"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608188"
+    },
+    {
+      "issue_id": "CVE-2026-146239",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-146239",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-146239"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608168"
     },
     {
       "issue_id": "CVE-2026-14643",
@@ -222979,6 +224499,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/606126"
     },
     {
+      "issue_id": "CVE-2026-152883",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-152883",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-152883"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608194"
+    },
+    {
       "issue_id": "CVE-2026-15307",
       "title": "CVE-2026-15307",
       "priority": "P3",
@@ -223275,6 +224810,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-15410"
+    },
+    {
+      "issue_id": "CVE-2026-154198",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-154198",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-154198"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/608184"
     },
     {
       "issue_id": "CVE-2026-15442",
@@ -257101,6 +258651,154 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/350829"
+    },
+    {
+      "issue_id": "CVE-2026-41225",
+      "title": "CVE-2026-41225",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-41225"
+      ],
+      "vendor": "F5",
+      "kev_vendor": "F5",
+      "kev_product": "BIG-IP",
+      "affected_products": [
+        "F5 Big-Ip Access Policy Manager",
+        "F5 Big-Ip Advanced Firewall Manager",
+        "F5 Big-Ip Advanced Web Application Firewall",
+        "F5 Big-Ip Analytics",
+        "F5 Big-Ip Application Acceleration Manager",
+        "F5 Big-Ip Application Security Manager",
+        "F5 Big-Ip Application Visibility And Reporting",
+        "F5 Big-Ip Automation Toolchain",
+        "F5 Big-Ip Carrier-Grade Nat",
+        "F5 Big-Ip Container Ingress Services",
+        "F5 Big-Ip Ddos Hybrid Defender",
+        "F5 Big-Ip Domain Name System",
+        "F5 Big-Ip Edge Gateway",
+        "F5 Big-Ip Fraud Protection Service",
+        "F5 Big-Ip Global Traffic Manager",
+        "F5 Big-Ip Link Controller",
+        "F5 Big-Ip Local Traffic Manager",
+        "F5 Big-Ip Policy Enforcement Manager",
+        "F5 Big-Ip Ssl Orchestrator",
+        "F5 Big-Ip Webaccelerator",
+        "F5 Big-Ip Websafe"
+      ],
+      "product_vendors": [
+        {
+          "product": "BIG-IP",
+          "vendor": "F5",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "F5 Big-Ip Access Policy Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Advanced Firewall Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Advanced Web Application Firewall",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Analytics",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Application Acceleration Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Application Security Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Application Visibility And Reporting",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Automation Toolchain",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Carrier-Grade Nat",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Container Ingress Services",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Ddos Hybrid Defender",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Domain Name System",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Edge Gateway",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Fraud Protection Service",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Global Traffic Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Link Controller",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Local Traffic Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Policy Enforcement Manager",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Ssl Orchestrator",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Webaccelerator",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        },
+        {
+          "product": "F5 Big-Ip Websafe",
+          "vendor": "f5",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
     },
     {
       "issue_id": "CVE-2026-41254",
@@ -299579,11 +301277,11 @@
     {
       "issue_id": "CVE-2026-56164",
       "title": "CVE-2026-56164",
-      "priority": "P0",
+      "priority": "P1",
       "cves": [
         "CVE-2026-56164"
       ],
-      "vendor": "Microsoft",
+      "vendor": "microsoft",
       "kev_vendor": "Microsoft",
       "kev_product": "SharePoint Server",
       "affected_products": [
@@ -299602,7 +301300,7 @@
         }
       ],
       "affected_versions": [],
-      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-56164"
+      "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
     },
     {
       "issue_id": "CVE-2026-56165",
@@ -303638,6 +305336,62 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/345808"
+    },
+    {
+      "issue_id": "CVE-2026-58072",
+      "title": "CVE-2026-58072",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-58072"
+      ],
+      "vendor": "Veeam",
+      "kev_vendor": "Veeam",
+      "kev_product": "Service Provider Console",
+      "affected_products": [
+        "Veeam Veeam Service Provider Console"
+      ],
+      "product_vendors": [
+        {
+          "product": "Service Provider Console",
+          "vendor": "Veeam",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Veeam Veeam Service Provider Console",
+          "vendor": "veeam",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+    },
+    {
+      "issue_id": "CVE-2026-58073",
+      "title": "CVE-2026-58073",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-58073"
+      ],
+      "vendor": "Veeam",
+      "kev_vendor": "Veeam",
+      "kev_product": "Service Provider Console",
+      "affected_products": [
+        "Veeam Veeam Service Provider Console"
+      ],
+      "product_vendors": [
+        {
+          "product": "Service Provider Console",
+          "vendor": "Veeam",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "product": "Veeam Veeam Service Provider Console",
+          "vendor": "veeam",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
     },
     {
       "issue_id": "CVE-2026-58080",
@@ -375515,6 +377269,34 @@
       "canonical_link": "https://kb.cert.org/vuls/id/754548"
     },
     {
+      "issue_id": "CVE-2026-86934",
+      "title": "CVE-2026-86934",
+      "priority": "P0",
+      "cves": [
+        "CVE-2026-86934"
+      ],
+      "vendor": "Claris",
+      "kev_vendor": "Claris",
+      "kev_product": "FileMaker Server",
+      "affected_products": [
+        "Claris Filemaker Server"
+      ],
+      "product_vendors": [
+        {
+          "product": "Claris Filemaker Server",
+          "vendor": "claris",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+        },
+        {
+          "product": "FileMaker Server",
+          "vendor": "Claris",
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "affected_versions": [],
+      "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+    },
+    {
       "issue_id": "CVE-2026-86950",
       "title": "CVE-2026-86950",
       "priority": "P0",
@@ -427436,6 +429218,19 @@
       "canonical_link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-2026-threat-hunting-report/"
     },
     {
+      "issue_id": "UNK-151e1ba57c3d2290",
+      "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://kb.cert.org/vuls/id/234332"
+    },
+    {
       "issue_id": "UNK-152d8bcfebb2d573",
       "title": "NCipher Security survey: Consumers Wary on Medical Device Security",
       "priority": "P3",
@@ -432012,6 +433807,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use/"
+    },
+    {
+      "issue_id": "UNK-2a52da177cd926e9",
+      "title": "Grail's Galleri wins FDA nod, but questions remain",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.bioworld.com/articles/735942-grails-galleri-wins-fda-nod-but-questions-remain"
     },
     {
       "issue_id": "UNK-2a548ec15fe11517",
@@ -436623,6 +438431,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/325084"
+    },
+    {
+      "issue_id": "UNK-3dd9fc904320cf54",
+      "title": "ZDI-CAN-37156: BlueZ",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-3de1fad60e08ce63",
@@ -456988,6 +458809,19 @@
       "canonical_link": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A7497&LanguageCode=en&DocumentPartId=&Action=Launch&_ga=2.245556806.396132145.1721027000-141379670.1701144964"
     },
     {
+      "issue_id": "UNK-93dac5892a7c1342",
+      "title": "ZDI-CAN-37346: BlueZ",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-93e48a889889b7cb",
       "title": "t:slim X2 Insulin Pump with Control-IQ+ Technology — Obstruction of Flow",
       "priority": "P1",
@@ -457038,6 +458872,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/381481"
+    },
+    {
+      "issue_id": "UNK-93f6a56576578765",
+      "title": "ZDI-CAN-37103: BlueZ",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-94081ee4d747039f",
@@ -458285,6 +460132,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": ""
+    },
+    {
+      "issue_id": "UNK-99597bab106f1e16",
+      "title": "ZDI-CAN-34429: SGLang",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
       "issue_id": "UNK-997344b1c53f1cea",
@@ -467726,6 +469586,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-c0ad8e86644384df",
+      "title": "ZDI-CAN-35170: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-c0b489a4e052056d",
       "title": "DAVINCI XI — Output Problem",
       "priority": "P2",
@@ -470741,6 +472614,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1184/"
     },
     {
+      "issue_id": "UNK-cdc1da8c1b6d2195",
+      "title": "ZDI-CAN-37113: BlueZ",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-cdda6251ec35c092",
       "title": "FreeStyle Libre 3 Plus — Detachment of Device or Device Component",
       "priority": "P2",
@@ -472510,6 +474396,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-d59a44236547ffcf",
+      "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160"
+    },
+    {
       "issue_id": "UNK-d59adcfb436c8341",
       "title": "State of Ransomware in Healthcare 2025: Exploited Vulnerabilities Top Cause, Staff Capacity Biggest Weakness",
       "priority": "P3",
@@ -473447,6 +475346,19 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/344989"
     },
     {
+      "issue_id": "UNK-da3521125fa0ebc1",
+      "title": "ZDI-CAN-36815: MariaDB",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-da4a30f7dd84748a",
       "title": "Gardyn IoT Hub",
       "priority": "P3",
@@ -473994,6 +475906,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.philips.com/a-w/security/security-advisories/product-security-2019.html"
+    },
+    {
+      "issue_id": "UNK-dc6d4e3afc03cc47",
+      "title": "NSPM-19 and the Devices You Can’t Patch",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://asimily.com/blog/nspm-19-ot-iot-devices/"
     },
     {
       "issue_id": "UNK-dc7e06f4431df8e6",
@@ -482773,6 +484698,19 @@
       "canonical_link": "https://www.securitymagazine.com/articles/100292-generative-ai-and-iga-three-considerations"
     },
     {
+      "issue_id": "UNK-fceabc4505b2c992",
+      "title": "ZDI-CAN-34305: NVIDIA",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
+    },
+    {
       "issue_id": "UNK-fd1685c8faf30279",
       "title": "Siemens Teamcenter Visualization",
       "priority": "P3",
@@ -483535,6 +485473,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.bioworld.com/articles/734700-vaccine-trial-starts-as-bundibugyo-virus-outbreak-intensifies-in-drc"
+    },
+    {
+      "issue_id": "UNK-fffd88c92384de56",
+      "title": "ZDI-CAN-36695: OpenPrinting",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     }
   ]
 }
