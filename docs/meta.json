@@ -18,10 +18,10 @@
   "counts": {
     "validated_sources": 54,
     "candidate_sources": 1,
-    "issues_public": 20056,
+    "issues_public": 20372,
     "alerts_public": 100,
-    "latest": 20056,
-    "healthcare": 487,
+    "latest": 20372,
+    "healthcare": 491,
     "packets": 0,
     "sources_enabled": 64,
     "kev_medical_device": 0
@@ -38,15 +38,15 @@
     "dashboard_html": "outputs/community_public/dashboard.html",
     "packets_dir": null
   },
-  "generated_at": "2026-12-17T12:45:46+00:00",
+  "generated_at": "2026-12-18T12:38:23+00:00",
   "methodology_stats": {
-    "total_issues": 20056,
-    "medical_device_issues": 487,
+    "total_issues": 20372,
+    "medical_device_issues": 491,
     "fda_risk_class_populated": 382,
     "fda_derived_medical_device": 378,
     "fda_md_vendor_populated": 376,
     "fda_md_products_populated": 376,
-    "kev_enriched": 504,
+    "kev_enriched": 507,
     "kev_md_cve_overlap": 0,
     "kev_md_vendor_overlap": 0,
     "pharmaceutical_leaks": 0,
@@ -56,25 +56,25 @@
     "kev_medical_device_score_bonuses_removed": 0,
     "kev_medical_device_reconciled": true,
     "kev_medical_device_definition": "healthcare_category == medical_device AND exact structured CVE ID is present in the full CISA Known Exploited Vulnerabilities catalog",
-    "kev_medical_device_catalog_unique_cves": 1850,
-    "kev_medical_device_reconciled_at": "2026-12-17T12:45:57.948415+00:00",
-    "kev_catalog_records": 1850,
-    "kev_catalog_unique_cves": 1850,
-    "medical_device_unique_cves": 83,
+    "kev_medical_device_catalog_unique_cves": 1853,
+    "kev_medical_device_reconciled_at": "2026-12-18T12:38:35.549597+00:00",
+    "kev_catalog_records": 1853,
+    "kev_catalog_unique_cves": 1853,
+    "medical_device_unique_cves": 87,
     "kev_md_cve_overlap_ids": [],
     "kev_md_vendor_partial_overlap": 2,
     "kev_comparison_scope": "full_cisa_kev_catalog",
     "kev_comparison_key": "exact_cve_id",
-    "kev_comparison_generated_at": "2026-12-17T12:46:01.508107+00:00"
+    "kev_comparison_generated_at": "2026-12-18T12:38:39.206814+00:00"
   },
   "publication": {
     "strategy": "bounded_latest_plus_stable_hash_jsonl",
-    "total_records": 20056,
+    "total_records": 20372,
     "latest_records": 750,
     "archive_shards": 32,
     "archive_manifest": "feed_archive/manifest.json",
-    "largest_shard_bytes": 12945499,
-    "latest_bytes": 2413426,
-    "generated_at": "2026-12-17T12:46:20.174965+00:00"
+    "largest_shard_bytes": 13156643,
+    "latest_bytes": 2426346,
+    "generated_at": "2026-12-18T12:38:58.122017+00:00"
   }
 }

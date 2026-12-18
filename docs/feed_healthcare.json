@@ -1005,6 +1005,218 @@
     ]
   },
   {
+    "issue_id": "CVE-2026-155310",
+    "issue_type": "cve",
+    "title": "CVE-2026-155310",
+    "summary": "A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file.",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-351-02.json",
+    "cves": [
+      "CVE-2026-155310"
+    ],
+    "sources": [
+      "cisa-icsma",
+      "cisa-ncas-alerts"
+    ],
+    "published_dates": [
+      "2026-12-17T06:00:00.000000Z",
+      "Thu, 17 Dec 26 12:00:00 +0000"
+    ],
+    "first_seen_at": "2026-12-18T12:22:44.379802+00:00",
+    "last_seen_at": "2026-12-18T12:22:46.333892+00:00",
+    "score": 125,
+    "priority": "P1",
+    "actions": [
+      "ingest",
+      "track"
+    ],
+    "why": [
+      "base: issue_type=cve (+10)",
+      "keyword: code execution (+25)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: healthcare context (+10)",
+      "priority: P1 (score=125)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [
+        "CVEs: CVE-2026-155310, CVE-2026-155311",
+        "patch status: workaround",
+        "severity: critical, high"
+      ],
+      "contradicted": [],
+      "unique_contributions": {
+        "cisa-icsma": [
+          "unique links (1)"
+        ],
+        "cisa-ncas-alerts": [
+          "unique links (1)"
+        ]
+      }
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "high",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-155310",
+        "source": "cisa-icsma"
+      }
+    ],
+    "cvss_score": 7.8,
+    "cvss_severity": "HIGH",
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cvss_attack_vector": "local",
+    "remotely_exploitable_no_auth": false,
+    "cwe_ids": [
+      "CWE-824"
+    ],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file.",
+    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl reported these vulnerabilities to CISA Legal Notice and Terms of Use This product is provided subject to this Notification (https://www.cisa.gov/notification) and this Privacy & Use policy (https://www.cisa.gov/privacy-policy). Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-18T12:38:12.734436+00:00"
+  },
+  {
+    "issue_id": "CVE-2026-155311",
+    "issue_type": "cve",
+    "title": "CVE-2026-155311",
+    "summary": "A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file.",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-351-02.json",
+    "cves": [
+      "CVE-2026-155311"
+    ],
+    "sources": [
+      "cisa-icsma",
+      "cisa-ncas-alerts"
+    ],
+    "published_dates": [
+      "2026-12-17T06:00:00.000000Z",
+      "Thu, 17 Dec 26 12:00:00 +0000"
+    ],
+    "first_seen_at": "2026-12-18T12:22:44.379802+00:00",
+    "last_seen_at": "2026-12-18T12:22:46.333892+00:00",
+    "score": 125,
+    "priority": "P1",
+    "actions": [
+      "ingest",
+      "track"
+    ],
+    "why": [
+      "base: issue_type=cve (+10)",
+      "keyword: code execution (+25)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: healthcare context (+10)",
+      "priority: P1 (score=125)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [
+        "CVEs: CVE-2026-155310, CVE-2026-155311",
+        "patch status: workaround",
+        "severity: critical, high"
+      ],
+      "contradicted": [],
+      "unique_contributions": {
+        "cisa-icsma": [
+          "unique links (1)"
+        ],
+        "cisa-ncas-alerts": [
+          "unique links (1)"
+        ]
+      }
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "high",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-155311",
+        "source": "cisa-icsma"
+      }
+    ],
+    "cvss_score": 7.8,
+    "cvss_severity": "HIGH",
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cvss_attack_vector": "local",
+    "remotely_exploitable_no_auth": false,
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file.",
+    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl reported these vulnerabilities to CISA Legal Notice and Terms of Use This product is provided subject to this Notification (https://www.cisa.gov/notification) and this Privacy & Use policy (https://www.cisa.gov/privacy-policy). Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-18T12:38:12.734436+00:00"
+  },
+  {
     "actions": [
       "ingest",
       "track"
@@ -1119,6 +1331,223 @@
       "device: healthcare context (+10)",
       "priority: P1 (score=115)"
     ]
+  },
+  {
+    "issue_id": "CVE-2026-125131",
+    "issue_type": "cve",
+    "title": "CVE-2026-125131",
+    "summary": "Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memory consumption over time.",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-351-01.json",
+    "cves": [
+      "CVE-2026-125131"
+    ],
+    "sources": [
+      "cisa-icsma",
+      "cisa-ncas-alerts"
+    ],
+    "published_dates": [
+      "2026-12-17T06:00:00.000000Z",
+      "Thu, 17 Dec 26 12:00:00 +0000"
+    ],
+    "first_seen_at": "2026-12-18T12:22:44.379802+00:00",
+    "last_seen_at": "2026-12-18T12:22:46.333892+00:00",
+    "score": 115,
+    "priority": "P1",
+    "actions": [
+      "ingest",
+      "track"
+    ],
+    "why": [
+      "base: issue_type=cve (+10)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: medical imaging/PACS (+15)",
+      "device: healthcare context (+10)",
+      "priority: P1 (score=115)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [
+        "CVEs: CVE-2026-125131, CVE-2026-44031",
+        "patch status: workaround",
+        "severity: critical, high, medium"
+      ],
+      "contradicted": [],
+      "unique_contributions": {
+        "cisa-icsma": [
+          "unique links (1)"
+        ],
+        "cisa-ncas-alerts": [
+          "unique links (1)"
+        ]
+      }
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "medium",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-125131",
+        "source": "cisa-icsma"
+      }
+    ],
+    "cvss_score": 5.3,
+    "cvss_severity": "MEDIUM",
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+    "cvss_attack_vector": "network",
+    "remotely_exploitable_no_auth": true,
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memory consumption over time.",
+    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memory consumption over time. Read More 2 Affected Products OFFIS DCMTK Toolkit <3.6.9 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. OFFIS DCMTK Toolkit <3.7.1 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-44031 Affected versions of DCMTK fail to limit the nesting depth of sequences within a DICOM dataset. A remote, unauthenticated attacker who can open an association to a DCMTK-based Storage SCP could send a specially crafted C-STORE dataset containing deeply nested sequences, causing recursive parsing to exhaust the process stack and terminate the service. Successful exploitation results in a denial-of-service condition. Read More 2 Affected Products OFFIS DCMTK Toolkit <3.6.9 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. OFFIS DCMTK Toolkit <3.7.1 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Samuel Paschuan (4nt1) reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-18T12:38:12.734436+00:00"
+  },
+  {
+    "issue_id": "CVE-2026-44031",
+    "issue_type": "cve",
+    "title": "CVE-2026-44031",
+    "summary": "Uncontrolled recursion in DcmSequenceOfItems::read() and DcmItem::read() in the dcmdata library of OFFIS DCMTK 3.7.0 allows a remote, unauthenticated attacker to cause a denial of service (stack exhaustion and process crash) via a DICOM dataset containing deeply nested sequences (SQ elements). The dataset can be sent in a C-STORE request to storescp, dcmrecv, dcmqrscp, or any other DICOM service built on DCMTK, because the received dataset is parsed before any authentication takes place. Local tools such as dcmdump also crash when opening such a file. The issue is fixed in commit 885ff0f10372bd589b5f44cea974f28a3964cb0f, which adds a configurable sequence nesting depth limit (default 64).",
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-351-01.json",
+    "cves": [
+      "CVE-2026-44031"
+    ],
+    "sources": [
+      "cisa-icsma",
+      "cisa-ncas-alerts"
+    ],
+    "published_dates": [
+      "2026-12-17T06:00:00.000000Z",
+      "Thu, 17 Dec 26 12:00:00 +0000"
+    ],
+    "first_seen_at": "2026-12-18T12:22:44.379802+00:00",
+    "last_seen_at": "2026-12-18T12:22:46.333892+00:00",
+    "score": 115,
+    "priority": "P1",
+    "actions": [
+      "ingest",
+      "track"
+    ],
+    "why": [
+      "base: issue_type=cve (+10)",
+      "source-authority: tier-1 weight=1.0 (+30)",
+      "healthcare-source: tier-1 medical source (+50)",
+      "device: medical imaging/PACS (+15)",
+      "device: healthcare context (+10)",
+      "priority: P1 (score=115)"
+    ],
+    "handling_warnings": [],
+    "evidence_gaps": [],
+    "unknowns": [],
+    "source_consensus": {
+      "agreed": [
+        "CVEs: CVE-2026-125131, CVE-2026-44031",
+        "patch status: workaround",
+        "severity: critical, high, medium"
+      ],
+      "contradicted": [],
+      "unique_contributions": {
+        "cisa-icsma": [
+          "unique links (1)"
+        ],
+        "cisa-ncas-alerts": [
+          "unique links (1)"
+        ]
+      }
+    },
+    "source_authority_weight": 1.0,
+    "highest_authority_source": "cisa-icsma",
+    "healthcare_category": "medical_device",
+    "classification": {},
+    "severity": "high",
+    "affected_versions": [],
+    "vendor": "",
+    "generated_by": "deterministic",
+    "extracted_facts": {},
+    "inferred_facts": {},
+    "confidence_by_field": {},
+    "evidence_sources": [],
+    "insufficient_evidence": false,
+    "non_applicability": [],
+    "source_mitigations": [],
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-44031",
+        "source": "cisa-icsma"
+      },
+      {
+        "type": "hash_sha1",
+        "value": "885ff0f10372bd589b5f44cea974f28a3964cb0f",
+        "source": "cisa-icsma"
+      }
+    ],
+    "cvss_score": 7.5,
+    "cvss_severity": "HIGH",
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cvss_attack_vector": "network",
+    "remotely_exploitable_no_auth": true,
+    "cwe_ids": [
+      "CWE-674"
+    ],
+    "affected_products": [],
+    "source_product_identities": [],
+    "nvd_description": "Uncontrolled recursion in DcmSequenceOfItems::read() and DcmItem::read() in the dcmdata library of OFFIS DCMTK 3.7.0 allows a remote, unauthenticated attacker to cause a denial of service (stack exhaustion and process crash) via a DICOM dataset containing deeply nested sequences (SQ elements). The dataset can be sent in a C-STORE request to storescp, dcmrecv, dcmqrscp, or any other DICOM service built on DCMTK, because the received dataset is parsed before any authentication takes place. Local tools such as dcmdump also crash when opening such a file. The issue is fixed in commit 885ff0f10372bd589b5f44cea974f28a3964cb0f, which adds a configurable sequence nesting depth limit (default 64).",
+    "source_summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memory consumption over time. Read More 2 Affected Products OFFIS DCMTK Toolkit <3.6.9 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. OFFIS DCMTK Toolkit <3.7.1 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-44031 Affected versions of DCMTK fail to limit the nesting depth of sequences within a DICOM dataset. A remote, unauthenticated attacker who can open an association to a DCMTK-based Storage SCP could send a specially crafted C-STORE dataset containing deeply nested sequences, causing recursive parsing to exhaust the process stack and terminate the service. Successful exploitation results in a denial-of-service condition. Read More 2 Affected Products OFFIS DCMTK Toolkit <3.6.9 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. OFFIS DCMTK Toolkit <3.7.1 Product Status: known_affected Remediations Vendor fix The maintainer was notified of these vulnerabilities and has provided a fix. Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Samuel Paschuan (4nt1) reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use",
+    "kev_required_action": "",
+    "kev_due_date": "",
+    "kev_vendor": "",
+    "kev_product": "",
+    "kev_vulnerability_name": "",
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "healthcare_relevant": true,
+    "fda_risk_class": null,
+    "is_kev_medical_device": false,
+    "epss_score": null,
+    "epss_percentile": null,
+    "recommended_patterns": [],
+    "tasks_by_role": {},
+    "reasoning": "",
+    "citations": [],
+    "first_published_to_feed": "2026-12-18T12:38:12.734436+00:00"
   },
   {
     "actions": [
@@ -26329,85 +26758,85 @@
     ]
   },
   {
-    "issue_id": "UNK-7c387fbefae51419",
-    "issue_type": "unknown",
-    "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
-    "summary": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
-    "cves": [],
-    "sources": [
-      "cisa-icsma"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z"
-    ],
-    "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
-    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
-    "score": 97,
-    "priority": "P2",
     "actions": [
       "track"
     ],
+    "affected_products": [],
+    "affected_versions": [],
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
+    "citations": [],
+    "classification": {},
+    "confidence_by_field": {},
+    "cves": [],
+    "cvss_attack_vector": null,
+    "cvss_score": 0,
+    "cvss_severity": "",
+    "cvss_vector": "",
+    "cwe_ids": [],
+    "epss_percentile": null,
+    "epss_score": null,
+    "evidence_gaps": [],
+    "evidence_sources": [],
+    "extracted_facts": {},
+    "fda_risk_class": null,
+    "first_published_to_feed": "2026-12-10T22:24:12.849917+00:00",
+    "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
+    "generated_by": "deterministic",
+    "handling_warnings": [],
+    "healthcare_category": "medical_device",
+    "healthcare_relevant": true,
+    "highest_authority_source": "cisa-icsma",
+    "inferred_facts": {},
+    "insufficient_evidence": false,
+    "iocs": [],
+    "is_kev_medical_device": false,
+    "issue_id": "UNK-7c387fbefae51419",
+    "issue_type": "unknown",
+    "kev_due_date": "",
+    "kev_product": "",
+    "kev_required_action": "",
+    "kev_vendor": "",
+    "kev_vulnerability_name": "",
+    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
+    "non_applicability": [],
+    "nvd_description": "",
+    "priority": "P2",
+    "published_dates": [
+      "2026-12-01T06:00:00.000000Z"
+    ],
+    "reasoning": "",
+    "recommended_patterns": [],
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "remotely_exploitable_no_auth": null,
+    "score": 97,
+    "severity": "",
+    "source_authority_weight": 1.0,
+    "source_consensus": {
+      "agreed": [],
+      "contradicted": [],
+      "unique_contributions": {}
+    },
+    "source_mitigations": [],
+    "source_product_identities": [],
+    "source_summary": "",
+    "sources": [
+      "cisa-icsma"
+    ],
+    "summary": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+    "tasks_by_role": {},
+    "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+    "unknowns": [],
+    "vendor": "",
     "why": [
       "base: issue_type!=cve (+2)",
       "source-authority: tier-1 weight=1.0 (+30)",
       "healthcare-source: tier-1 medical source (+50)",
       "device: medical imaging/PACS (+15)",
       "priority: P2 (score=97)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [],
-      "contradicted": [],
-      "unique_contributions": {}
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [],
-    "cvss_score": 0,
-    "cvss_severity": "",
-    "cvss_vector": "",
-    "cvss_attack_vector": null,
-    "remotely_exploitable_no_auth": null,
-    "cwe_ids": [],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "",
-    "source_summary": "",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-10T22:24:12.849917+00:00"
+    ]
   },
   {
     "issue_id": "UNK-ce3b40754eefd598",
@@ -26423,7 +26852,7 @@
       "2026-12-10T06:00:00.000000Z"
     ],
     "first_seen_at": "2026-12-11T23:14:40.267040+00:00",
-    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
+    "last_seen_at": "2026-12-18T12:22:44.379802+00:00",
     "score": 97,
     "priority": "P2",
     "actions": [
@@ -26742,85 +27171,85 @@
     ]
   },
   {
-    "issue_id": "UNK-62167c9de22e1946",
-    "issue_type": "unknown",
-    "title": "Nextgen Healthcare Mirth Connect (Update A)",
-    "summary": "Nextgen Healthcare Mirth Connect (Update A)",
-    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
-    "cves": [],
-    "sources": [
-      "cisa-icsma"
-    ],
-    "published_dates": [
-      "2026-12-01T06:00:00.000000Z"
-    ],
-    "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
-    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
-    "score": 92,
-    "priority": "P2",
     "actions": [
       "track"
     ],
+    "affected_products": [],
+    "affected_versions": [],
+    "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
+    "citations": [],
+    "classification": {},
+    "confidence_by_field": {},
+    "cves": [],
+    "cvss_attack_vector": null,
+    "cvss_score": 0,
+    "cvss_severity": "",
+    "cvss_vector": "",
+    "cwe_ids": [],
+    "epss_percentile": null,
+    "epss_score": null,
+    "evidence_gaps": [],
+    "evidence_sources": [],
+    "extracted_facts": {},
+    "fda_risk_class": null,
+    "first_published_to_feed": "2026-12-10T22:24:12.849917+00:00",
+    "first_seen_at": "2026-12-10T22:15:29.931108+00:00",
+    "generated_by": "deterministic",
+    "handling_warnings": [],
+    "healthcare_category": "medical_device",
+    "healthcare_relevant": true,
+    "highest_authority_source": "cisa-icsma",
+    "inferred_facts": {},
+    "insufficient_evidence": false,
+    "iocs": [],
+    "is_kev_medical_device": false,
+    "issue_id": "UNK-62167c9de22e1946",
+    "issue_type": "unknown",
+    "kev_due_date": "",
+    "kev_product": "",
+    "kev_required_action": "",
+    "kev_vendor": "",
+    "kev_vulnerability_name": "",
+    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
+    "non_applicability": [],
+    "nvd_description": "",
+    "priority": "P2",
+    "published_dates": [
+      "2026-12-01T06:00:00.000000Z"
+    ],
+    "reasoning": "",
+    "recommended_patterns": [],
+    "remediation_steps": [
+      "Review vendor advisory for mitigation guidance.",
+      "Monitor for exploitation indicators."
+    ],
+    "remotely_exploitable_no_auth": null,
+    "score": 92,
+    "severity": "",
+    "source_authority_weight": 1.0,
+    "source_consensus": {
+      "agreed": [],
+      "contradicted": [],
+      "unique_contributions": {}
+    },
+    "source_mitigations": [],
+    "source_product_identities": [],
+    "source_summary": "",
+    "sources": [
+      "cisa-icsma"
+    ],
+    "summary": "Nextgen Healthcare Mirth Connect (Update A)",
+    "tasks_by_role": {},
+    "title": "Nextgen Healthcare Mirth Connect (Update A)",
+    "unknowns": [],
+    "vendor": "",
     "why": [
       "base: issue_type!=cve (+2)",
       "source-authority: tier-1 weight=1.0 (+30)",
       "healthcare-source: tier-1 medical source (+50)",
       "device: healthcare context (+10)",
       "priority: P2 (score=92)"
-    ],
-    "handling_warnings": [],
-    "evidence_gaps": [],
-    "unknowns": [],
-    "source_consensus": {
-      "agreed": [],
-      "contradicted": [],
-      "unique_contributions": {}
-    },
-    "source_authority_weight": 1.0,
-    "highest_authority_source": "cisa-icsma",
-    "healthcare_category": "medical_device",
-    "classification": {},
-    "severity": "",
-    "affected_versions": [],
-    "vendor": "",
-    "generated_by": "deterministic",
-    "extracted_facts": {},
-    "inferred_facts": {},
-    "confidence_by_field": {},
-    "evidence_sources": [],
-    "insufficient_evidence": false,
-    "non_applicability": [],
-    "source_mitigations": [],
-    "iocs": [],
-    "cvss_score": 0,
-    "cvss_severity": "",
-    "cvss_vector": "",
-    "cvss_attack_vector": null,
-    "remotely_exploitable_no_auth": null,
-    "cwe_ids": [],
-    "affected_products": [],
-    "source_product_identities": [],
-    "nvd_description": "",
-    "source_summary": "",
-    "kev_required_action": "",
-    "kev_due_date": "",
-    "kev_vendor": "",
-    "kev_product": "",
-    "kev_vulnerability_name": "",
-    "remediation_steps": [
-      "Review vendor advisory for mitigation guidance.",
-      "Monitor for exploitation indicators."
-    ],
-    "healthcare_relevant": true,
-    "fda_risk_class": null,
-    "is_kev_medical_device": false,
-    "epss_score": null,
-    "epss_percentile": null,
-    "recommended_patterns": [],
-    "tasks_by_role": {},
-    "reasoning": "",
-    "citations": [],
-    "first_published_to_feed": "2026-12-10T22:24:12.849917+00:00"
+    ]
   },
   {
     "actions": [
@@ -31524,7 +31953,7 @@
       "2026-12-15T06:00:00.000000Z"
     ],
     "first_seen_at": "2026-12-16T17:04:21.988796+00:00",
-    "last_seen_at": "2026-12-17T12:37:16.256074+00:00",
+    "last_seen_at": "2026-12-18T12:22:44.379802+00:00",
     "score": 82,
     "priority": "P2",
     "actions": [
@@ -33763,7 +34192,7 @@
       "Thu, 16 Dec 2021 16:24:31 +0000"
     ],
     "first_seen_at": "2026-03-24T02:56:12.404427+00:00",
-    "last_seen_at": "2026-12-17T12:37:17.013825+00:00",
+    "last_seen_at": "2026-12-18T12:22:47.097041+00:00",
     "score": 60,
     "priority": "P2",
     "actions": [
@@ -35562,7 +35991,7 @@
       "Thu, 15 Oct 2026 11:00:00 +0000"
     ],
     "first_seen_at": "2026-10-17T10:33:01.439192+00:00",
-    "last_seen_at": "2026-12-17T12:42:31.018660+00:00",
+    "last_seen_at": "2026-12-18T12:29:32.854691+00:00",
     "score": 48,
     "priority": "P3",
     "actions": [
@@ -42406,7 +42835,7 @@
       "Mon, 09 Nov 2026 11:25:49 +0000"
     ],
     "first_seen_at": "2026-11-09T15:16:36.120366+00:00",
-    "last_seen_at": "2026-12-17T12:37:39.560622+00:00",
+    "last_seen_at": "2026-12-18T12:24:42.603915+00:00",
     "score": 17,
     "priority": "P3",
     "actions": [
