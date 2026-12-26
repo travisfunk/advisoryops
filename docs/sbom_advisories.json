@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T13:34:13.726840+00:00",
-  "total_records": 21872,
-  "vendor_evidence_checked_at": "2026-12-25T13:33:57.195595+00:00",
+  "generated_at": "2026-12-26T12:53:00.240432+00:00",
+  "total_records": 21912,
+  "vendor_evidence_checked_at": "2026-12-26T12:52:23.664503+00:00",
   "records_with_vendor_products": 9220,
   "records_with_products": 9613,
   "matching_policy": "product_identity_candidates_only",
@@ -214073,7 +214073,7 @@
       "affected_products": [],
       "product_vendors": [],
       "affected_versions": [],
-      "canonical_link": "https://www.tenable.com/plugins/nessus/610314"
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614404"
     },
     {
       "issue_id": "CVE-2026-136513",
@@ -221203,6 +221203,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/326415"
     },
     {
+      "issue_id": "CVE-2026-139945",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-139945",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-139945"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614427"
+    },
+    {
       "issue_id": "CVE-2026-13995",
       "title": "CVE-2026-13995",
       "priority": "P3",
@@ -226232,6 +226247,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/606113"
     },
     {
+      "issue_id": "CVE-2026-142183",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142183",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142183"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614438"
+    },
+    {
+      "issue_id": "CVE-2026-142189",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142189",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142189"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614439"
+    },
+    {
       "issue_id": "CVE-2026-142207",
       "title": "CVE-2026-142207",
       "priority": "P3",
@@ -226433,6 +226478,21 @@
       "canonical_link": "https://kb.cert.org/vuls/id/734812"
     },
     {
+      "issue_id": "CVE-2026-142612",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142612",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142612"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614407"
+    },
+    {
       "issue_id": "CVE-2026-142621",
       "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142621",
       "priority": "P2",
@@ -226446,6 +226506,96 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/614230"
+    },
+    {
+      "issue_id": "CVE-2026-142623",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142623",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142623"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614418"
+    },
+    {
+      "issue_id": "CVE-2026-142638",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142638",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142638"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614429"
+    },
+    {
+      "issue_id": "CVE-2026-142643",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142643",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142643"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614410"
+    },
+    {
+      "issue_id": "CVE-2026-142644",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142644",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142644"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614414"
+    },
+    {
+      "issue_id": "CVE-2026-142645",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142645",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142645"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614430"
+    },
+    {
+      "issue_id": "CVE-2026-142648",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142648",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-142648"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614421"
     },
     {
       "issue_id": "CVE-2026-14266",
@@ -229962,6 +230112,21 @@
       ],
       "affected_versions": [],
       "canonical_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+    },
+    {
+      "issue_id": "CVE-2026-144473",
+      "title": "CVE-2026-144473",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-144473"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/cloud-security/427186"
     },
     {
       "issue_id": "CVE-2026-144494",
@@ -234753,6 +234918,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+    },
+    {
+      "issue_id": "CVE-2026-147464",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-147464",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-147464"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614422"
     },
     {
       "issue_id": "CVE-2026-147468",
@@ -245211,6 +245391,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/348241"
     },
     {
+      "issue_id": "CVE-2026-154061",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-154061",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-154061"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614425"
+    },
+    {
       "issue_id": "CVE-2026-15409",
       "title": "CVE-2026-15409",
       "priority": "P1",
@@ -245731,6 +245926,21 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/612321"
+    },
+    {
+      "issue_id": "CVE-2026-155129",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155129",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-155129"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614408"
     },
     {
       "issue_id": "CVE-2026-155242",
@@ -246515,6 +246725,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/330022"
     },
     {
+      "issue_id": "CVE-2026-157059",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-157059",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-157059"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614417"
+    },
+    {
       "issue_id": "CVE-2026-15709",
       "title": "CVE-2026-15709",
       "priority": "P3",
@@ -246689,6 +246914,21 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/614217"
     },
     {
+      "issue_id": "CVE-2026-158952",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-158952",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-158952"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614416"
+    },
+    {
       "issue_id": "CVE-2026-15899",
       "title": "Chromium: CVE-2026-15899 Use after free in CameraCapture",
       "priority": "P3",
@@ -246819,6 +247059,81 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/614218"
     },
     {
+      "issue_id": "CVE-2026-159032",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159032",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159032"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614415"
+    },
+    {
+      "issue_id": "CVE-2026-159035",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159035",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159035"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614419"
+    },
+    {
+      "issue_id": "CVE-2026-159036",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159036",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159036"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614403"
+    },
+    {
+      "issue_id": "CVE-2026-159037",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159037",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159037"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614404"
+    },
+    {
+      "issue_id": "CVE-2026-159039",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159039",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159039"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614406"
+    },
+    {
       "issue_id": "CVE-2026-15904",
       "title": "Chromium: CVE-2026-15904 Use after free in Ozone",
       "priority": "P3",
@@ -246880,6 +247195,66 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/614219"
     },
     {
+      "issue_id": "CVE-2026-159123",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159123",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159123"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614431"
+    },
+    {
+      "issue_id": "CVE-2026-159134",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159134",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159134"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614402"
+    },
+    {
+      "issue_id": "CVE-2026-159160",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159160",
+      "priority": "P2",
+      "cves": [
+        "CVE-2026-159160"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614424"
+    },
+    {
+      "issue_id": "CVE-2026-159170",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159170",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159170"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614405"
+    },
+    {
       "issue_id": "CVE-2026-15920",
       "title": "CVE-2026-15920",
       "priority": "P2",
@@ -246903,6 +247278,36 @@
       "canonical_link": "https://www.tenable.com/plugins/cloud-security/445846"
     },
     {
+      "issue_id": "CVE-2026-159220",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159220",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159220"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614420"
+    },
+    {
+      "issue_id": "CVE-2026-159231",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159231",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159231"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614423"
+    },
+    {
       "issue_id": "CVE-2026-15928",
       "title": "CVE-2026-15928",
       "priority": "P3",
@@ -246916,6 +247321,66 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://www.tenable.com/plugins/nessus/612352"
+    },
+    {
+      "issue_id": "CVE-2026-159352",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159352",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159352"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614409"
+    },
+    {
+      "issue_id": "CVE-2026-159354",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159354",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159354"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614411"
+    },
+    {
+      "issue_id": "CVE-2026-159355",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159355",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159355"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614426"
+    },
+    {
+      "issue_id": "CVE-2026-159424",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159424",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159424"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614435"
     },
     {
       "issue_id": "CVE-2026-159445",
@@ -246948,6 +247413,36 @@
       "canonical_link": "https://www.tenable.com/plugins/nessus/614213"
     },
     {
+      "issue_id": "CVE-2026-159506",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159506",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159506"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614413"
+    },
+    {
+      "issue_id": "CVE-2026-159507",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159507",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159507"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614428"
+    },
+    {
       "issue_id": "CVE-2026-15952",
       "title": "CVE-2026-15952",
       "priority": "P3",
@@ -246976,6 +247471,66 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-274-03.json"
+    },
+    {
+      "issue_id": "CVE-2026-159622",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159622",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159622"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614432"
+    },
+    {
+      "issue_id": "CVE-2026-159625",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159625",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159625"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614434"
+    },
+    {
+      "issue_id": "CVE-2026-159627",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159627",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159627"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614433"
+    },
+    {
+      "issue_id": "CVE-2026-159628",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159628",
+      "priority": "P3",
+      "cves": [
+        "CVE-2026-159628"
+      ],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614412"
     },
     {
       "issue_id": "CVE-2026-15969",
@@ -474330,6 +474885,19 @@
       "canonical_link": "http://www.zerodayinitiative.com/advisories/upcoming/"
     },
     {
+      "issue_id": "UNK-4ce28c7f9e90e36a",
+      "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+      "priority": "P2",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165"
+    },
+    {
       "issue_id": "UNK-4ce95243f57ba4bc",
       "title": "Unity Linux 20.1060a / 20.1070a Security Update: mariadb (UTSA-2026-166749)",
       "priority": "P3",
@@ -506509,6 +507077,19 @@
       "canonical_link": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-344-01.json"
     },
     {
+      "issue_id": "UNK-ce51719731413100",
+      "title": "Unity Linux 20.1070a Security Update: python3.11 (UTSA-2026-207368)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614437"
+    },
+    {
       "issue_id": "UNK-ce5716e9701f2cad",
       "title": "ZDI-CAN-29240: Apple",
       "priority": "P3",
@@ -517953,6 +518534,19 @@
       "product_vendors": [],
       "affected_versions": [],
       "canonical_link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1022/"
+    },
+    {
+      "issue_id": "UNK-fa9ea173dbcbf510",
+      "title": "Unity Linux 20.1070a Security Update: python3.11 (UTSA-2026-207367)",
+      "priority": "P3",
+      "cves": [],
+      "vendor": "",
+      "kev_vendor": "",
+      "kev_product": "",
+      "affected_products": [],
+      "product_vendors": [],
+      "affected_versions": [],
+      "canonical_link": "https://www.tenable.com/plugins/nessus/614436"
     },
     {
       "issue_id": "UNK-fab51bf1db1ce08b",
